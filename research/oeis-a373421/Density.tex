@@ -1,0 +1,191 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\title{A density-one theorem for sums of a practical number and a pentagonal number}
+\author{Krgrocon}
+\date{28 November 2026}
+\begin{document}
+\maketitle
+Write \(P(k)=k(3k-1)/2\) for \(k\geq0\). An integer \(m>0\) is practical if every integer from \(1\) to \(m\) is a sum of distinct positive divisors of \(m\). Somu and Tran conjectured that only finitely many positive integers cannot be expressed as a practical number plus one pentagonal number \cite{st,oeis}.
+
+\begin{theorem}
+Fix a prime \(p\geq5\). Every sufficiently large \(n\) for which \(24n+1\) is a nonzero square modulo \(p\) admits a representation \(n=t+P(k)\) with \(t\) practical and \(k\geq0\). In particular the set of exceptions to this representation has natural density zero.
+\end{theorem}
+
+\begin{proof}
+Fix one admissible residue class of \(n\bmod p\). As \(24P(k)+1=(6k-1)^2\), there are two distinct residues \(u,v\) solving \(P(k)\equiv n\bmod p\). Write \(S=2^a3^b\), \(M=pS\). We choose \(b\equiv0\bmod (p-1)\) and a congruence class for \(a\bmod (p-1)\) such that the least nonnegative representative of
+\[
+  (u-v)(2S)^{-1}\pmod p
+\]
+lies between \(p/3\) and \(2p/3\). To see this, let \(j\neq0\) be a residue and put \(d=\min(j,p-j)\), with representatives from \(0\) to \(p-1\). If \(d<p/3\), repeatedly double \(d\) until its value first lies between \(p/3\) and \(2p/3\). The same property holds for the negative of the resulting residue. The powers of \(2^{-1}\) and \(2\) have the same orbit modulo \(p\).
+
+For every \(n\), the polynomial \(3k^2-k-2n\) has a simple root modulo \(2\), since its derivative \(6k-1\) is odd. It has a simple root modulo \(3\), where it is linear with nonzero slope. Lift the roots to \(2^{a+1}\) and \(3^b\) and combine by the Chinese remainder theorem. We obtain a class \(k_0\bmod 2S\) with \(P(k_0)\equiv n\bmod S\). Among the \(p\) classes \(k_0+2Sj\bmod 2M\), exactly two satisfy the remaining requirement \(k\equiv u\) or \(v\bmod p\). Our choice of exponents makes both circular gaps between those two points at most \(4M/3\). Taking the first point at or after zero gives
+\[
+  0\leq k\leq 4M/3,\qquad P(k)\equiv n\pmod M.
+\]
+
+For all sufficiently large \(n\) we can choose \(a,b\) in the prescribed classes, both exceeding any fixed lower bounds, and satisfying
+\[
+  \tfrac83 M^2<n<\tfrac{11}{4}M^2.
+\]
+Indeed \(\log 2/\log 3\) is irrational by unique factorization. For any tolerance, a finite set of nonnegative multiples of \((p-1)\log2\) gives a net of this tolerance modulo \((p-1)\log3\). Adding a sufficiently large nonnegative multiple of \((p-1)\log3\) thus places \(\log M\) in every sufficiently far interval of the fixed positive length \(\frac12\log(33/32)\). The initial exponents can first be increased in their prescribed classes, giving the asserted lower bounds. A net of strictly smaller mesh than the interval length handles its open endpoints.
+
+The practical multiplier lemma states that \(s\,j\) is practical if \(s\) is practical and \(1\leq j\leq \sigma(s)+1\), where \(\sigma\) sums the positive divisors \cite[Lemma 4]{st}. Powers of two are practical. Adjoin the factors \(3\) one at a time, then \(p\), using this lemma and taking \(a\) sufficiently large. Thus \(M\) is practical. Moreover
+\[
+ \sigma(M)/M=(2-2^{-a})(3-3^{-b})(1+1/p)/2
+   \longrightarrow 3(1+1/p)>11/4
+\]
+as both exponents grow. Now \(P(k)\leq 3k^2/2\leq 8M^2/3<n\), and \(1\leq (n-P(k))/M<11M/4<\sigma(M)\). Another application of the multiplier lemma proves the representation. Taking the largest of finitely many thresholds covers every admissible class modulo \(p\).
+
+For any finite collection of distinct primes \(p\geq5\), only finitely many exceptions can lie in a good class for any of those primes. Modulo each \(p\), exactly \((p-1)/2\) classes are good, since \(24\) is invertible. The Chinese remainder theorem bounds the upper density of all exceptions by the product of \((p+1)/(2p)\) over the collection. Each factor is at most \(3/5\); letting the number of primes grow proves the density assertion.
+\end{proof}
+
+\begin{theorem}
+Let \(E(X)\) count the positive integers at most \(X\) that are not the sum of a practical number and an ordinary pentagonal number. There are absolute constants \(c,\delta>0\) such that, for all sufficiently large \(X\),
+\[
+  E(X)\ \leq\ X\exp\bigl(-c(\log X)^\delta\bigr).
+\]
+In particular \(E(X)=o(X/(\log X)^h)\) for each fixed \(h>0\).
+\end{theorem}
+
+\begin{proof}
+We first make the threshold in the preceding theorem uniform. Write
+\(\alpha=\log 2/\log 3\) and \(\|v\|=\min_{j\in\mathbb Z}|v-j|\).
+Matveev's lower bound for a nonzero linear form in the two fixed logarithms
+\(\log 2,\log 3\) gives constants \(c_0>0\), \(H\ge1\) such that
+\(\|t\alpha\|\ge c_0 t^{-H}\) for every integer \(t\ge1\) \cite{matveev}.
+Indeed the nearest integer to \(t\alpha\) is \(O(t)\), and unique
+factorization ensures the form is nonzero.
+
+For an integer \(Q\ge2\), Dirichlet approximation supplies \(1\le t\le Q\)
+with \(c_0 Q^{-H}\le\epsilon=\|t\alpha\|\le Q^{-1}\).
+The fractional parts of \(jt\alpha\) for \(0\le j\le\lfloor1/\epsilon\rfloor\)
+have all circular gaps at most \(\epsilon\), in either orientation. Each of
+their indices is \(O(Q^{H+1})\).
+
+Fix any splitting prime \(p\ge5\) as in the first theorem and put \(R=p-1\).
+Take \(a_0\) in the required class modulo \(R\) with \(R\le a_0<2R\),
+and take \(b_0=R\). The earlier conditions \(p\le\sigma(2^{a_0})+1\)
+and \(\sigma(M)/M>11/4\) hold uniformly even at \(a_0=b_0=4\).
+In the last inequality one may omit \(1+1/p\), since
+\((2-2^{-4})(3-3^{-4})/2>11/4\).
+Write \(M=p2^{a_0+Ri}3^{b_0+Rj}\), \(i,j\ge0\).
+The desired interval for \(\log M\) has fixed length
+\(\eta=\tfrac12\log(33/32)>0\).
+In units of \(R\log3\) its length is \(\eta/(R\log3)\).
+Taking \(Q=\lceil 2R\log3/\eta\rceil\), the net just constructed
+gives an \(i=O(R^{H+1})\) whose residue \(i\alpha\bmod1\) lies in
+the required open interval after the constant shift
+\(\log(p2^{a_0}3^{b_0})/(R\log3)\). Translating by an integer \(j\)
+places the logarithm itself inside that interval. The translation is
+nonnegative once \(\log n\ge C p^{H+2}\) for a sufficiently large
+absolute \(C\), since its lower endpoint in the original units is
+\(\tfrac12\log(4n/11)\).
+The first proof now applies to all such \(n\) with \(24n+1\) a nonzero
+square modulo \(p\).
+
+Put \(Y=(\log X/(2C))^{1/(H+2)}\). Every exceptional \(n\in[\sqrt X,X]\)
+avoids all the \((p-1)/2\) good classes at every prime \(5\le p\le Y\).
+For \(L=\prod_{5\le p\le Y}p\), CRT gives at most
+\(L(3/5)^{\pi(Y)-2}\) remaining classes modulo \(L\).
+Since \(\log L\le Y\log Y=o(\log X)\), one has \(L\le X\) for large \(X\).
+Each class has at most \(X/L+1\) representatives up to \(X\).
+Thus \(E(X)\le\sqrt X+2X(3/5)^{\pi(Y)-2}\).
+Chebyshev's bound \(\pi(Y)\gg Y/\log Y\) proves the assertion with,
+for instance, \(\delta=1/(2(H+2))\).
+\end{proof}
+
+\begin{theorem}
+Assume the generalized Riemann hypothesis for Dirichlet \(L\)-functions.
+Every sufficiently large positive integer is the sum of a practical
+number and an ordinary pentagonal number.
+\end{theorem}
+\begin{proof}
+Write \(D=24n+1\), \(B=\log(4D)\), and let \(\chi\) be the primitive
+quadratic character of the squarefree kernel of \(D\), taking the
+principal character of conductor one when \(D\) is a square.
+Its conductor divides \(4D\). For any odd prime \(\ell\nmid D\)
+we have \(\chi(\ell)=(D/\ell)\).
+The uniform GRH estimate for a Dirichlet character \(\xi\) modulo \(q\) is
+\[
+ \sum_{\ell\le x,\ \ell\ {\rm prime}}\xi(\ell)\log\ell
+ ={\bf1}_{\xi\ {\rm principal}}x+O(\sqrt{x}\log^2(2qx)).
+\]
+This is the twisted Chebyshev estimate from the explicit formula
+\cite{cheb}. Replacing the von Mangoldt sum by the prime sum costs
+\(O(\sqrt{x}\log^2(2x))\). Passing to an imprimitive character removes
+only primes dividing its modulus, of total prime weight at most \(\log q\).
+
+Apply this estimate to \(1\) and \(\chi\) at \(x=B^8\).
+After removing divisors of \(6D\), of total prime weight \(O(B)\),
+there is a prime \(5\le p\le B^8\) with \(p\nmid D\) and
+\(\chi(p)=1\). Indeed the sum weighted by \((1+\chi)/2\) has main
+term at least \(B^8/2\) and error \(O(B^6)\).
+Fix \(J=\lceil\log_2p\rceil+2\) and \(\eta=\frac12\log(33/32)\).
+Take \(T=2^t\) in \([B^{24},2B^{24}]\). There is a prime
+\[
+ T(1-\eta/(8J))<r\le T,\quad
+ r\equiv T/2\pmod p,\quad r\nmid6pD,\quad \chi(r)=1.
+\]
+To see this, expand the progression indicator using characters
+\(\psi\bmod p\), and multiply by \((1+\chi)/2\) outside \(6pD\).
+If \(\chi\) is nonprincipal, none of the products \(\psi\chi\) is
+principal because the conductors of \(\chi\) and \(\psi\) are coprime.
+The interval main term is at least \(\eta T/(16J(p-1))\), including the
+case of principal \(\chi\). The normalization \(1/(p-1)\) in
+orthogonality bounds the total error by \(O(\sqrt T\log^2(8DpT)+B)\).
+The main term dominates uniformly since \(p\le B^8\), \(J=O(\log B)\)
+and \(\sqrt T\ge B^{12}\).
+
+For \(0\le j\le J\) put \(S_j=U r^{J-j}T^j\), \(M_j=pS_j\), where
+\(U=2^a3^b\) will be chosen with \(a,b\ge4\).
+All the \(M_j\) can be made to satisfy
+\[
+ \sqrt{4n/11}<M_j<\sqrt{3n/8}.
+\]
+In fact \(J\log(T/r)\le\eta/4\) so the common interval for \(\log U\)
+has length at least \(3\eta/4\). Its left endpoint is
+\(\frac12\log n-O((\log B)^2)\). The irrationality argument of the
+first theorem places an admissible \(U\) in every such interval
+once \(n\) is large. In particular \(U>\max(p,r)\) uniformly.
+Start from \(2^a\), adjoining the \(3\)'s, and then adjoin each
+factor of \(r^{J-j}T^jp\). Each added prime is at most the current
+practical number plus one, so the multiplier lemma proves that
+\(M_j\) is practical. By the divisor-sum product formula,
+\(\sigma(M_j)/M_j\ge(2-2^{-4})(3-3^{-4})/2>11/4\).
+
+Let \(u,v\) be the distinct roots of \(3k^2-k-2n=0\bmod p\).
+For every \(j\) there is also a root modulo \(2S_j\): the polynomial
+has simple roots modulo \(2,3\), and modulo \(r\) its discriminant
+is the nonzero square \(D\bmod r\). Lift and combine by CRT.
+The relative spacing of the two extensions of this root to modulus
+\(2M_j\), in units of \(2S_j\), is \(w_j=(u-v)/(2S_j)\bmod p\).
+Since \(T/r\equiv2\bmod p\), we have \(w_{j-1}=2w_j\).
+Starting with the least absolute residue of \(w_J\), of absolute
+value \(d\in[1,p/2]\), double until \(d\ge p/3\). At that step
+\(d\le2p/3\); if no doubling is needed then \(d\le p/2\).
+At most \(\lceil\log_2p\rceil\) steps suffice, and the same middle
+third works for both signs. Thus for some \(j\) both circular gaps
+are at most \(4M_j/3\). The least nonnegative index \(k\) from the two
+classes satisfies \(k\le4M_j/3\) and \(M_j\mid n-P(k)\).
+The chosen size of \(M_j\) gives
+\[
+  P(k)\le8M_j^2/3<n,\qquad
+ 1\le(n-P(k))/M_j<11M_j/4<\sigma(M_j).
+\]
+The multiplier lemma applied once more makes \(n-P(k)\) practical.
+\end{proof}
+
+Unconditional finiteness and the proposed maximum \(2671\) remain open here.
+\begin{thebibliography}{9}
+\bibitem{st} S. T. Somu and D. V. K. Tran, \emph{On sums of practical numbers and polygonal numbers}, Journal of Integer Sequences 27 (2024), Article 24.5.1. \url{https://cs.uwaterloo.ca/journals/JIS/VOL27/Somu/somu5.pdf}.
+\bibitem{oeis} OEIS Foundation, \emph{A373421}. \url{https://oeis.org/A373421}.
+\bibitem{matveev} E. M. Matveev, \emph{An explicit lower bound for a homogeneous rational linear form in the logarithms of algebraic numbers. II}, Izvestiya: Mathematics 64 (2000), 1217--1269. \url{https://doi.org/10.1070/IM2000v064n06ABEH000314}.
+\bibitem{cheb} E. S. Lee, \emph{The prime number theorem for primes in arithmetic
+progressions at large values}, Quarterly Journal of Mathematics 74 (2023),
+1505--1533, section on bounds for twisted Chebyshev functions.
+\url{https://doi.org/10.1093/qmath/haad031}.
+\end{thebibliography}
+\end{document}
