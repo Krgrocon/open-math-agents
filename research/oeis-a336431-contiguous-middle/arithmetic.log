@@ -1,0 +1,2 @@
+Every integer in [156250000000, 2500000000000] is covered. Independently rechecked 4939207 CRT candidates, 16260 nonempty intervals and two explicit practical decompositions for each of 39 surviving inputs.
+Arithmetic certificates passed.
