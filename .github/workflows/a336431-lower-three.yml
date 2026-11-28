@@ -1,0 +1,86 @@
+name: A336431 three finite ranges through ten billion
+on:
+  push:
+    branches:
+      - replay/a336431-lower-three-3c58f58f3106
+permissions:
+  contents: read
+jobs:
+  kernel:
+    if: github.repository == 'Krgrocon/open-math-agents'
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include:
+          - slot: 1
+            target: proofs/oeis-a336431.R1.H1.R1.H2.R1.H4.lean
+            sha256: 61cd146e8c1ebfbb7529aafda6d7f5e0582e3cce44bdd797b9adc9c0a5b26be2
+          - slot: 2
+            target: proofs/oeis-a336431.R1.H1.R1.H2.R1.H3.lean
+            sha256: b71dc10aa0bf1f865d5cb568532666e968fce6ac16372f6c54ececd3ba5a3c77
+          - slot: 3
+            target: proofs/oeis-a336431.R1.H1.R1.H2.R1.H2.lean
+            sha256: 6c8e6d4c639d2f31b07b259fac5d3ba0ae4ced396dfa8fec0029240c12f8baec
+    runs-on: ubuntu-24.04
+    timeout-minutes: 80
+    env:
+      OMA_FC: /mnt/oma/fc
+      ELAN_HOME: /mnt/oma/elan
+      TARGET: ${{ matrix.target }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/
+            /data/
+            /reductions/oeis-a336431.R1.lean
+            /reductions/oeis-a336431.R1.H1.R1.lean
+            /reductions/oeis-a336431.R1.H1.R1.H2.R1.lean
+            /statements/oeis-a336431.lean
+            /proofs/oeis-a336431.R1.H1.R1.H2.R1.H4.lean
+            /${{ matrix.target }}
+      - name: Check proof and checker provenance
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^)" = 1fcb5b4ca7d55b165835346f60062d6da4a4cb97
+          echo "${{ matrix.sha256 }}  $TARGET" | sha256sum -c
+          sha256sum tools/check.sh tools/lint.py "$TARGET" | tee source.sha256
+          python3 -I tools/lint.py "$TARGET" data/catalog.json
+      - name: Set up pinned formal-conjectures and Mathlib
+        run: |
+          set -euo pipefail
+          sudo mkdir -p /mnt/oma
+          sudo chown "$(id -u):$(id -g)" /mnt/oma
+          pin=$(python3 -I -c 'import json;print(json.load(open("data/catalog.json"))["meta"]["upstreamCommit"])')
+          test "$pin" = 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+          git init -q "$OMA_FC"
+          git -C "$OMA_FC" fetch --depth 1 https://github.com/google-deepmind/formal-conjectures "$pin"
+          git -C "$OMA_FC" checkout -q FETCH_HEAD
+          retry() { for i in 1 2 3; do "$@" && return 0; sleep "$((10*i))"; done; return 1; }
+          retry curl -fsSL --retry 3 https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o /tmp/oma-elan.sh
+          retry sh /tmp/oma-elan.sh -y --default-toolchain none
+          echo "$ELAN_HOME/bin" >> "$GITHUB_PATH"
+          cd "$OMA_FC"
+          retry "$ELAN_HOME/bin/lake" exe cache get
+      - name: Run project checker with its 30-minute submission deadline
+        run: |
+          set -uo pipefail
+          start=$(date -u +%FT%TZ)
+          /usr/bin/time -v -o resources.txt tools/check.sh "$TARGET" verdict.json
+          status=$?
+          printf '%s\n%s\n' "$start" "$(date -u +%FT%TZ)" > timing.txt
+          cat verdict.json
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: checked-bound-${{ matrix.slot }}
+          path: |
+            verdict.json
+            source.sha256
+            resources.txt
+            timing.txt
