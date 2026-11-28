@@ -1,0 +1,36 @@
+name: Heptagonal CRT arithmetic
+on:
+  push:
+    branches: [replay/a336431-crt-e82d64d0515b]
+permissions:
+  contents: read
+jobs:
+  arithmetic:
+    if: github.repository == 'Krgrocon/open-math-agents'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: research/heptagonal-crt-replay
+      - name: Install the pinned kernel
+        run: |
+          set -eu
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 https://github.com/leanprover/lean4/releases/download/v4.33.1/lean-4.33.1-linux.tar.zst -o lean.tar.zst
+          echo "890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235  lean.tar.zst" | sha256sum -c
+          tar --zstd -xf lean.tar.zst
+          echo "$RUNNER_TEMP/lean-4.33.1-linux/bin" >> "$GITHUB_PATH"
+      - name: Verify the submitted sources and rebuild the numerical proofs
+        run: |
+          set -eu
+          echo "e82d64d0515be56e0051f3e886315d5daf1df2c1c3a76b7170dcd5af097dccd5  research/heptagonal-crt-replay/arithmetic.zip" | sha256sum -c
+          python3 -m zipfile -e research/heptagonal-crt-replay/arithmetic.zip kernel
+          cd kernel
+          python3 -I -B pure_replay.py --jobs 2
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: arithmetic-verdicts
+          path: kernel/checked.json
