@@ -1,0 +1,4 @@
+'Erdos101Secants.card_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos101Secants.disjoint_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos101Secants.next_twice_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos101Secants.incident_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

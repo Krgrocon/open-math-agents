@@ -1,0 +1,2 @@
+'Erdos101Secants.each_chord_has_two_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos101Secants.each_extra_has_two_disjoint_chords' depends on axioms: [propext, Classical.choice, Quot.sound]
