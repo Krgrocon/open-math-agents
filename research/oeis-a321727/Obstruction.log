@@ -1,0 +1,2 @@
+'SunPrimePermutation.no_permutation_of_race' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunPrimePermutation.signed_prime_race' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,69 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\pagestyle{empty}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries A counterexample to Sun's prime permutation conjecture}\\[6pt]
+Krgrocon \quad $\cdot$ \quad November 28, 2026
+\end{center}
+
+Let $p_1=2,p_2=3,\ldots$ be the primes in increasing order. Sun conjectured
+that for every $n\ge1$ there is a permutation $\sigma$ of $\{1,\ldots,n\}$
+such that $p_k+p_{\sigma(k)}+1$ is prime for every $k$ [1, Conjecture~4.5].
+The number of these permutations is OEIS A321727 [2].
+
+\textbf{Theorem.} For $n=23\,338\,590\,792$ there is no such permutation.
+In fact A321727 vanishes at infinitely many indices.
+
+\textbf{Proof.} Fix $x\ge3$, set $n=\pi(x)$, and regard $\sigma$ as a bijection of the
+primes through $x$. The image of $2$ must be $2$, since for any odd prime $q$
+the sum $2+q+1$ is even and at least $6$.
+
+Write $A$ and $B$ for the sets of primes through $x$ congruent to $1$ and $2$
+modulo $3$, respectively. If $p,q\in A$, then $p+q+1$ is divisible by $3$
+and greater than $3$. Thus each $p\in A$ must have its image in
+\[
+                    (B\setminus\{2\})\cup\{3\}.
+\]
+This set has exactly $|B|$ elements, as $2\in B$ and $3\notin B$.
+Injectivity therefore requires $|A|\le |B|$.
+
+Bays and Hudson [3, Eq.~(1.1)] showed that at $x=608\,981\,813\,029$ the
+difference $|A|-|B|$ equals $1$. The counts are
+\[
+ |A|=11\,669\,295\,396,\quad |B|=11\,669\,295\,395,\quad
+ \pi(x)=1+|A|+|B|=23\,338\,590\,792 .
+\]
+The required injection is impossible. The classical oscillation theorem
+for the prime race modulo $3$ gives arbitrarily large $x$ with $|A|>|B|$
+[3, p.~571; 4]. Since $\pi(x)\to\infty$, this gives infinitely many distinct
+indices. \hfill$\square$
+
+\textbf{Reproducing the counts.} The accompanying C program sieves two sums
+over $2\le m\le v$, with weights $1$ and the nonprincipal character $\chi$
+modulo $3$. At prime $p$, the composites removed are precisely $pm$ with
+$p\le m\le\lfloor v/p\rfloor$ and $m$ surviving earlier sieving. For either
+weight $w$, subtract $w(p)\bigl(S(\lfloor v/p\rfloor)-S(p-1)\bigr)$ when
+$v\ge p^2$. The weight is completely multiplicative. At the end only primes
+remain. The quotient arguments close under further integer division, so it
+suffices to store $v\le\lfloor\sqrt{x}\rfloor$ and the values
+$\lfloor x/i\rfloor$ for $1\le i\le\lfloor\sqrt{x}\rfloor$. The supplied
+Python test compares this implementation with a direct sieve through $10^6$
+at 5,513 cutoffs and with both published class counts at $10^{12}$
+[3, Eq.~(1.2)].
+
+\small\raggedright
+\textbf{References}\par
+[1] Z.-W. Sun, \emph{On permutations of $\{1,\ldots,n\}$ and related topics},
+J. Algebraic Combin., Conj.~4.5. \href{https://arxiv.org/abs/1811.10503}{arXiv:1811.10503}.\par
+[2] Z.-W. Sun, \href{https://oeis.org/A321727}{OEIS A321727}, 2018.\par
+[3] C. Bays and R. H. Hudson, \emph{Details of the first region of integers $x$
+with $\pi_{3,2}(x)<\pi_{3,1}(x)$}, Math. Comp. \textbf{32} (1978), 571--576.
+\href{https://doi.org/10.1090/S0025-5718-1978-0476616-X}{doi:10.1090/S0025-5718-1978-0476616-X}.\par
+[4] J. E. Littlewood, \emph{Sur la distribution des nombres premiers},
+C. R. Acad. Sci. Paris \textbf{158} (1914), 1869--1872.
+\end{document}
