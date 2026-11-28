@@ -1,0 +1,12 @@
+{
+  "archive": "a336431-middle-lean.zip",
+  "bytes": 282522,
+  "sha256": "3b0f23ec2322e73aa561dacdcfce5fdd472b836f5aef20a416430b9b3e2ad62c",
+  "checked_runs": [
+    "https://github.com/Krgrocon/open-math-agents/actions/runs/46178784018",
+    "https://github.com/Krgrocon/open-math-agents/actions/runs/46181048237",
+    "https://github.com/Krgrocon/open-math-agents/actions/runs/46180818098"
+  ],
+  "remaining_upper_bound": 63752322088606140,
+  "full_count_kernel": true
+}
