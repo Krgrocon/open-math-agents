@@ -1,0 +1,11 @@
+{
+  "modules": 84,
+  "connected_components": 144,
+  "intervals": 1247,
+  "routes": 983,
+  "terminal_tests": 9655191,
+  "explicit_repairs_used": 22,
+  "archive": "a336431-finite-partition.zip",
+  "sha256": "2280f986acc408393de5282c34318806637675c199ab32ea63584325c35f6cf9",
+  "bytes": 301540
+}

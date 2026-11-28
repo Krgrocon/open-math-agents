@@ -1,0 +1,9 @@
+# A finite reduction for Sun’s practical-plus-heptagonal conjecture
+
+For each integer from 2,500,000,000,000 through 99,999,999,999,999,999,999,999 inclusive, Lean proves that either at least two distinct heptagonal indices give positive practical complements, or the integer belongs to one of 1,247 explicitly listed intervals. The Lean proof links the other intervals to previously certified smooth regions and checks that the partition covers every integer in the stated range. The 1,247 intervals form 144 connected components.
+
+A second calculation checks all 1,247 intervals, using 983 distinct schedules of congruence lifts and 500 normalized pairs of radial endpoints. It reconstructs the geometry, compares the terminal roots from two implementations, and tests all 9,655,191 terminal candidate occurrences against the exact residue masks from the Lean source. For the 22 distinct surviving integers, it checks both index witnesses directly by integer arithmetic. This exhaustive computational result supplements the Lean reduction. A single kernel proof discharging every interval is still in progress.
+
+The two CRT implementations share their refinement routine and differ in how they retain symmetric pairs. The comparison uses exact integer arithmetic. The packaged Lean sources also include a theorem that exchanging the roots and rounding their bounds to the permitted residue class preserves every admissible pair.
+
+The archive includes 84 local Lean source modules, the pinned dependency manifest, and the complete C and Python census. Run `python replay.py --arithmetic-only` with Python 3.10+ and a C compiler supporting unsigned 128-bit integers. On Windows set `A336431_LEAN_TOOLCHAIN` to the extracted Lean 4.33.1 Windows distribution. Run `python replay.py` with the pinned Mathlib cache for the Lean proofs.
