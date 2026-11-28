@@ -1,0 +1,34 @@
+{
+  "through": 752073813481,
+  "crt_period": 742073813481,
+  "complement_count": 269438400,
+  "parts": [
+    {
+      "lo": 10000000001,
+      "hi": 40000000000,
+      "base": 8192,
+      "checked": 10892977,
+      "sum_mod_2_64": 272325045494126669,
+      "fallback": 2,
+      "max_fallback_position": 527
+    },
+    {
+      "lo": 40000000001,
+      "hi": 160000000000,
+      "base": 16384,
+      "checked": 43570294,
+      "sum_mod_2_64": 4357030638366434507,
+      "fallback": 2,
+      "max_fallback_position": 251
+    },
+    {
+      "lo": 160000000001,
+      "hi": 752073813481,
+      "base": 32768,
+      "checked": 214975129,
+      "sum_mod_2_64": 5802759609024618561,
+      "fallback": 2,
+      "max_fallback_position": 269
+    }
+  ]
+}

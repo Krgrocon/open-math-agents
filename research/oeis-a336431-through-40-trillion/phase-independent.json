@@ -1,0 +1,25 @@
+{
+  "first": 10000000001,
+  "last": 40000000000000,
+  "covered_normalized_radii": [
+    62500,
+    125000
+  ],
+  "exponent_range": [
+    0,
+    5
+  ],
+  "band_count": 1500,
+  "unique_residuals": 23074,
+  "count_by_exponent": [
+    12,
+    75,
+    136,
+    1246,
+    2075,
+    19530
+  ],
+  "verified_witness_pairs": 23074,
+  "witnesses_sha256": "c348f9b30d617a6f81d377b6b233c516fbb72b04315a20de7c783dd361d33c30",
+  "seconds": 66.04
+}
