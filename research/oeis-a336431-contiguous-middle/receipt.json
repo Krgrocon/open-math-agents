@@ -1,0 +1,20 @@
+{
+  "archive": "a336431-contiguous-1681000000000-lean.zip",
+  "sha256": "7ca1558eb94b186bb8754c4810d68221fda6a6205e52e9b5d588d966e0bac9bb",
+  "bytes": 1891844,
+  "interval": [
+    156250000000,
+    1681000000000
+  ],
+  "root": "CatalogTriage.A336431.Closure.JoinedLean.HighBatch.Portable.Range20",
+  "symbols": [
+    "HeptagonalAnnulus.Joined.HighBatch.Portable.Range20.two_practical",
+    "HeptagonalAnnulus.Joined.HighBatch.Portable.Range20.at_least_two_indices"
+  ],
+  "modules": 191,
+  "local_root_kernel": true,
+  "isolated_archive_root_kernel": true,
+  "extracted_root_audit_sha256": "ad84e410979314fcc906b7f8f320902b6843ffd0547b8f08aaf6177a5d7f1315",
+  "independent_archive_arithmetic": true,
+  "locked_environment_checked": true
+}

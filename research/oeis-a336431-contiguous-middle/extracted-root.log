@@ -1,0 +1,6 @@
+'HeptagonalAnnulus.Joined.HighBatch.Portable.Range20.two_practical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HeptagonalAnnulus.Joined.HighBatch.Portable.Range20.at_least_two_indices' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
