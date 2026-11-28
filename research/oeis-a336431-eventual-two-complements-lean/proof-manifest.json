@@ -1,0 +1,28 @@
+{
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "modules": [
+    "PracticalComplements.Defs",
+    "PracticalComplements.Prefix",
+    "PracticalComplements.Core",
+    "CatalogTriage.A373687.PentagonalLifting",
+    "CatalogTriage.A336431.Closure.Lean.AnnulusCore",
+    "CatalogTriage.A336431.Closure.Lean.AnnulusRoots",
+    "CatalogTriage.A336431.Closure.Lean.Eventual"
+  ],
+  "arithmetic": [
+    "examples.py",
+    "check_step.py"
+  ],
+  "theorems_by_module": {
+    "CatalogTriage.A336431.Closure.Lean.AnnulusRoots": [
+      "HeptagonalAnnulus.annulus_witnesses",
+      "HeptagonalAnnulus.distinct_complements"
+    ],
+    "CatalogTriage.A336431.Closure.Lean.Eventual": [
+      "HeptagonalAnnulus.smooth_annuli",
+      "HeptagonalAnnulus.two_practical_of_large",
+      "HeptagonalAnnulus.eventual_two_practical"
+    ]
+  }
+}

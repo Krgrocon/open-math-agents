@@ -1,0 +1,33 @@
+n=1028100096000, tuples (signed index, complement, divisor): [(256000, 864260480000, 640000), (630375, 34669440000, 640000)]
+Constructed both parity witnesses in 175 annular examples.
+Used divisor M in 293 witnesses and M/2 in 57.
+Two integer comparisons and all 8193 exponent identities passed.
+Arithmetic certificates passed.
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Compiling PracticalComplements.Defs
+Compiling PracticalComplements.Prefix
+Compiling PracticalComplements.Core
+'PracticalComplements.practical_mul_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PracticalComplements.practical_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PracticalComplements.not_practical_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling CatalogTriage.A373687.PentagonalLifting
+CatalogTriage\A373687\PentagonalLifting.lean:55:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Compiling CatalogTriage.A336431.Closure.Lean.AnnulusCore
+'HeptagonalAnnulus.centered_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptagonalAnnulus.two_representations' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling CatalogTriage.A336431.Closure.Lean.AnnulusRoots
+'HeptagonalAnnulus.annulus_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptagonalAnnulus.G_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptagonalAnnulus.distinct_complements' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel checked HeptagonalAnnulus.annulus_witnesses
+Kernel checked HeptagonalAnnulus.distinct_complements
+Compiling CatalogTriage.A336431.Closure.Lean.Eventual
+'HeptagonalAnnulus.smooth_annuli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptagonalAnnulus.two_practical_of_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptagonalAnnulus.eventual_two_practical' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel checked HeptagonalAnnulus.smooth_annuli
+Kernel checked HeptagonalAnnulus.two_practical_of_large
+Kernel checked HeptagonalAnnulus.eventual_two_practical
+Rebuilt 7 local Lean modules in isolation.

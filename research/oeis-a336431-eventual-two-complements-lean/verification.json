@@ -1,0 +1,22 @@
+{
+  "archive": "eventual-heptagonal-complements-lean.zip",
+  "sha256": "518b237757bfba1b611c2e49ee2fed10e8d49a55e889378c6348209f3d1184b7",
+  "bytes": 22755,
+  "fresh_extraction": true,
+  "modules": 7,
+  "theorems": [
+    "HeptagonalAnnulus.annulus_witnesses",
+    "HeptagonalAnnulus.distinct_complements",
+    "HeptagonalAnnulus.smooth_annuli",
+    "HeptagonalAnnulus.two_practical_of_large",
+    "HeptagonalAnnulus.eventual_two_practical"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "archive_replay_sha256": "7bab6ee2f6ae32f1eacc4eae8b781535c2dfbe739aecfe3610a322c9554ece50"
+}
