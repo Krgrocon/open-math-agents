@@ -1,0 +1,29 @@
+{
+  "order": 5,
+  "limit": 10000000000,
+  "quick_indices": 320,
+  "exceptions": [
+    10,
+    15,
+    22,
+    27,
+    103,
+    114,
+    186,
+    244,
+    494,
+    619,
+    1154,
+    1854,
+    2671
+  ],
+  "exception_count": 13,
+  "fallbacks": 238033,
+  "largest_late_least_index": 1275,
+  "oeis": "A373421",
+  "claimed_maximum": 2671,
+  "above_claimed_maximum": [],
+  "independent_exception_remainders": 206,
+  "practical_bitmap_sha256": "572c2a3e99efee51d1d97f272ed140b5d16c1947b26651f3449a6775c29a98b5",
+  "c_source_sha256": "401e607fa93ef641f58fa23c7bee3b9e0ef57664991fefafa03adf26979fe357"
+}
