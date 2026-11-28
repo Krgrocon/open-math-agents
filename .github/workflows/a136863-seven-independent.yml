@@ -1,0 +1,38 @@
+name: Independent seven-digit square exclusion
+on:
+  push:
+    branches: [replay/a136863-seven-a48068f0fe87]
+permissions:
+  contents: read
+jobs:
+  exhaust:
+    if: github.repository == 'Krgrocon/open-math-agents'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        digit: ['1','4','7']
+    env:
+      DIGIT: ${{ matrix.digit }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: research/a136863-seven-independent
+      - name: Compile with integer-overflow and bounds checks
+        run: |
+          set -eu
+          cd research/a136863-seven-independent
+          sha256sum -c SHA256SUMS.txt
+          cc -std=c11 -O3 -Wall -Wextra -Werror -fsanitize=undefined -fno-sanitize-recover=all independent_affine.c -o search
+      - name: Exhaust all remaining exponent possibilities through 960
+        run: |
+          set -eu
+          cd research/a136863-seven-independent
+          python3 -I -B replay_seven.py --binary ./search --group "$DIGIT" --out verdicts.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verdicts-${{ matrix.digit }}
+          path: research/a136863-seven-independent/verdicts.json
