@@ -1,0 +1,409 @@
+{
+  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "modules": [
+    {
+      "module": "QuarticPrimeCounts.NetPairs",
+      "source_sha256": "ab91deb263f1d022e8d7d96ff4c6c9f39c12f5294e223236c216419a38831a7d"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo00",
+      "source_sha256": "e3ea48c822719f7197e1a33d15358ec67dfac200f5bb149285d99afd4e925231"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo01",
+      "source_sha256": "c0c8d42f3c6d3b1985a3dc2b03ecac1035cfa1e0cb950df3bc6e40aea5f0be96"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo02",
+      "source_sha256": "6f2d2805a1bbcbd4f0f3e7a507edd26796fbd99d7e930fb3ab505a970a761031"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo03",
+      "source_sha256": "6bffd4ce7a2a21ed12483f9feeb6cbc364e11f34527cbe32c7a4108d0fcfaca4"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo04",
+      "source_sha256": "a51450b07d52360316617e5824178294a71c53e3a82af72f8d2f9b474071abce"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo05",
+      "source_sha256": "7f5b8ec49c30990ba2f48b6f0fb7685f9d491bc77d19d35e750cb1d8da0891b8"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo06",
+      "source_sha256": "c2e6e01548c3015b11fab7191f6962d43e517908d912b97722d1187a570583cf"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo07",
+      "source_sha256": "da5b972f52ba219ed37304558fd601a7dc52dcfa73d633ff3702013fe7ee9284"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo08",
+      "source_sha256": "6d4c1914aa258ef5852c9da0baf5cda8c3a0754d33b24246a98a6fb7ba5fdccb"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo09",
+      "source_sha256": "a8689581d633e997f1a247c35d048b57da5586232adf94a57e40c3937cbb4900"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo10",
+      "source_sha256": "58057d0cc42dcc1e03ff7a186cc60ba7b81e388e4b8f1478eaa63e099a1c819c"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo11",
+      "source_sha256": "c6ad8b31c2640f8985617aba016410b682b08e8dc834984dadfda7e1fbb65f17"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo12",
+      "source_sha256": "795eb164d5c175b00f163564b6c3b8f774cc21be6b1bd6b7386f135f28658ff9"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo13",
+      "source_sha256": "df243b8cb31a59eb326f80289c6499963e043c9769503d95f9cf8040d129c61f"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo14",
+      "source_sha256": "6847d05fb15e3edea89b892216943c284aa39a6ac5c88e9b77582af6692de226"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo15",
+      "source_sha256": "f209873e157e3c4dd4585fcbb131288839a74d8377b209250a0d0a3fb545ba4c"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo16",
+      "source_sha256": "877086e4aa2768c1902c6f0205c8c42e4f3118e3778d428ef5038fa632d8e806"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo17",
+      "source_sha256": "b5498b4656c374149b1a54c71a12237b0afa0de4155cb6fb3860dfa92252767f"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo18",
+      "source_sha256": "c35afbbf413776309fb697238c3355552f605c5d4ec4fb1950a007d07a1afe70"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo19",
+      "source_sha256": "ab3321df1f52a815a27d8142bfef5ec1ef84c853f29fae3cc929ab8538b86506"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo20",
+      "source_sha256": "4242395fa60d2e7207fdd27a3622fda1e8038f06256dfe9afe73ddec6bfd7b22"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo21",
+      "source_sha256": "01c0fceebfc018cbcd044374abaed613025a784df8697e1e2cd88d1f42c93df5"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo22",
+      "source_sha256": "91a2e5ad474f710426779c52f9bae344016238b6afb93878ab36c14f4f64bdc0"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo23",
+      "source_sha256": "bffea6b24d6bb9b6389450a83d1c1cd5052ddb81b125b0c3a05907ecaad2c7ff"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo24",
+      "source_sha256": "17c84683ef05524d865261569caee268e8c9a8edbd878ab3091dd9f6c9ab5f3c"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo25",
+      "source_sha256": "5d1eb5cf0e5d0a3e1597028791423e06afd59c4edae7a0a245c2d21e7c506518"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo26",
+      "source_sha256": "e94e043a8053386256b9de1ba7d0a0c5cb04b6eeece7eb08bd7d3774a592e681"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo27",
+      "source_sha256": "51f50de4cd7a051f730bafda76960d267b22117310251bf6698a156bf1eb154b"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo28",
+      "source_sha256": "fc19c56976eb4c051275353c220c9d7cc32dcedf357775fc7be4370a67618c22"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo29",
+      "source_sha256": "e9dddaa6f547da9fbc0cb5407976daebe6b5e0f97024bf3cec3660c8603ca379"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo30",
+      "source_sha256": "534234986b64a497cca2d74a8a3e9b7f5769b461906c857a6d0a8a912794c5af"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo31",
+      "source_sha256": "53aeff98f54818e60e439fbfa33dbb80116a4996a20f3053f17db23a6ab24788"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo32",
+      "source_sha256": "0d9f90f20fdb4270ec185492b21ba2ed2afd1159984d46f9d9a7e8dfa83e7421"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo33",
+      "source_sha256": "548044ee9611f236102d717abcd0d276aafd3fbd4d781268e15b966e72ef5043"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo34",
+      "source_sha256": "f2d3e2d178a46447dcd67ffa41c13ee16c2a0b87e0c619b8d748021c3b1d5140"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo35",
+      "source_sha256": "a913942e13a17862215a03be3c131080c684cbb265b71000fe0f4c31033da1c8"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo36",
+      "source_sha256": "9cf8053169f91f37be516926a9198ff01eb8ad482eb47b539311fae4894ff5cf"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo37",
+      "source_sha256": "db833039f769adf10e21c67fb0f3f3d1b2de0d5b57bcbbcce24749f4b0387e66"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo38",
+      "source_sha256": "8244477e6af82db0163d05860b7abaa179187101a663b19cf8cd1a9dc5ef05f4"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo39",
+      "source_sha256": "cd3d75a822e4d818a7b8220a19b5f3941eeae585aae61480aff24cf303b67d2a"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo40",
+      "source_sha256": "aa9b82abab053975c0538d4575984eb1e234405103d1c05ff9ae22d33a297196"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo41",
+      "source_sha256": "71fb4ee86ebb7a8ae8f0defe94851f56a2475e750a8529f8b9f8914b16f9beb2"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo42",
+      "source_sha256": "21d129029e20d03013275311350abd12de69c06e7a534f14875793f0c13f60ac"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo43",
+      "source_sha256": "e2d7ea8ef61283a67aa33c377f8bf74970b8fbf7c88d68361a9a94c65a2fcd3f"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo44",
+      "source_sha256": "c719ba583bba911a5104e2bcbf43e0e73b0e8ff15069ca64443cd6de6c7f2b82"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo45",
+      "source_sha256": "d3742d52c143cbaf1f630c6cc257b9c5e0c53b27fb6e19297bd5075b87c0e7ba"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo46",
+      "source_sha256": "101a05522fae3048e827498b0b8d969e0538869676373adb1c4393b8e0a61e75"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo47",
+      "source_sha256": "32f48016d1fd19411e9aeb1578af870f57975405ae3bebf8a80f502f2086da0c"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo48",
+      "source_sha256": "ede06a4b65b1305c2949fd3f7ad7946d29f5862b88caecd17013d3116a96804c"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo49",
+      "source_sha256": "2dc02b0019b5e15edc95c1baea961c99f18839d5eac6b71a03700724716fecd4"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo50",
+      "source_sha256": "7b1e840efde2bb51246b639a907a8e56966dadacb2b78fa1b778201d76740113"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo51",
+      "source_sha256": "65b6e6e7d7c40918620ae7aa7e493828a115ae3e47b25086041ca5258578f6a5"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo52",
+      "source_sha256": "5da14ac69bd3f05e44380b4eb07f643cd80453d4dfc51e3d3e588ae6e1670f5d"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo53",
+      "source_sha256": "ec24a2c0a2f83baa134ee5409a74ab43ff7c864980ce52d01239ab1f2e1bff1b"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo54",
+      "source_sha256": "498e32f77140733c256f1be14f3b960fc6c0a3de8f492ddf50bd4e0a360bfa4e"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo55",
+      "source_sha256": "d1710264c257a7dc015f698a890ea625e3bc19d9af95339400ea237a43752d23"
+    },
+    {
+      "module": "QuarticPrimeCounts.Net.Geo56",
+      "source_sha256": "8685476d1cf9133774a77a71bd2c84b7519e29ad41c9c3827c5080a011dab3c3"
+    },
+    {
+      "module": "QuarticPrimeCounts.Wheel",
+      "source_sha256": "0d8a1b7cb20fa49f08db375e40267982834968b9ae4025ede2978c9f2e7a6c68"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelGroups",
+      "source_sha256": "eae4cc205a59c793d2dc6ce3ce436e87a34bd2a9d8aed69623612a537a95ccf0"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Den00",
+      "source_sha256": "2c0ea967552b4934279cf5d6e65f411fd04c95026afa1f3d9d692c44187c03e4"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Den01",
+      "source_sha256": "683524f4383914f8381a3907d00457a9de071cfaa2cc588a66c593050b8a3075"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Den02",
+      "source_sha256": "9b731fb65208b03f242163606a81c2af0c4f27438f0be7d2a16fd71e962e67da"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Den03",
+      "source_sha256": "2f84951cb4397bdeff7e0dd6bda63cb68e266ea54d11352472917acaf59eb3ac"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Den04",
+      "source_sha256": "a6148ae4c60d778d395bbd5ceb22ad01268f466c39310ad65a8652587d3e38a5"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Den05",
+      "source_sha256": "c71281a360483c0c25cccd7aac4eadcf05ad1481005fb431a127ea1f6cc81368"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Den06",
+      "source_sha256": "e8973ddbc73db4c728d1bf80347844e84ae61ce0ba082eef5892d1ff398ff226"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Den07",
+      "source_sha256": "0c876ae76ce80dcd129c08a64273ded1c881415ea70029574ed852d8f6f8bdba"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.DenJoined",
+      "source_sha256": "ae2ad172427718e87c76cbedc5bea4861a06a5c87885a620906c7282efe88646"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Num00",
+      "source_sha256": "db0107e84a14083bb6826bab8362d77f44e199cbfa5d516484350f38afce0407"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Num01",
+      "source_sha256": "ef9fd7ab480559ccb44f0d9d3d590608ec2ef57a8b0e3a92abc6ced15def4c90"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Num02",
+      "source_sha256": "1796a8678756dd616652cdc0e620e4492c997c9a4a3106dd2e3e12e4331c8201"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Num03",
+      "source_sha256": "ac0a99eb09ec55bcd3b123b57f6ae1c1c37f00dce18656f54cb871af2c2f7e46"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Num04",
+      "source_sha256": "af583f1a09489de8babbc2ed628c3de58abb88cba609d6da37c78b70709060b5"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Num05",
+      "source_sha256": "bbf29f7672459185019c94d867b7069275403a93ad44e82e8e786bb617b46821"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Num06",
+      "source_sha256": "c014197c2f66053d5cf387135ab46bef5588caa1f7c606f34574dfb8a7a71b35"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Num07",
+      "source_sha256": "b41290947070c63336a724a11ecebc73d1c4455512593a1266a1ec1384342187"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.NumJoined",
+      "source_sha256": "0e23ce5e40175c1f6d2a66a79d0b12948f2e3c899b70e538a0522803fe93b607"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.BezX00",
+      "source_sha256": "4194060cb684538c27862789b358d2cae2a5ae7431769ff898d7b54b7eb576ed"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.BezX01",
+      "source_sha256": "f5ee1199cbaab14c8172671d6e51e5507f060828923f83fec146b66b34d5962f"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.BezX02",
+      "source_sha256": "8de102bf08c1264c2569312f3ff51be5714d7910a930e7d9637bbadfb9a4056b"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.BezX03",
+      "source_sha256": "df7734a3d32b0b39002219165badcb0bd6f8edb57ea6e11e287550479718bba3"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.BezX04",
+      "source_sha256": "e4eae42fad6205f5f3242c73fa777e1b4941651aa8ce82d80766b8e57a2500cd"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.BezX05",
+      "source_sha256": "1b84ef581f92a5e7f43bf3a9579dd47280258f71314f34e3c7819b9d7ed62a55"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.BezX06",
+      "source_sha256": "2b396b89b4a4795dc84dedca2a655682ed9e4e956de24408cfb9e35c3dae0752"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.BezXJoined",
+      "source_sha256": "c159063aa99e91bf3071162a46ebf6192394926bcbcb0e51a68a1e28ae8c6b3d"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.BezY00",
+      "source_sha256": "49015f9db8a988e32419a58ebaa84dd614914322c245500dd03b53320c084e6d"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.BezY01",
+      "source_sha256": "b4cd4158b1c80a87cddadeecb95705c22026074914507a91ba47309d6b51dbe6"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.BezY02",
+      "source_sha256": "20a3284ea68f9544a016e09cae1ee090d4eef3bd876cd3b2a07e3c4551474686"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.BezYJoined",
+      "source_sha256": "786ff87fe3b7945a92dd0f61c90f957d9e42109d16cc8aac1993178400016ec6"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Bezout",
+      "source_sha256": "735628f6256a7d222c50d27bf04531af0048e22e91012700f7318ddb3274740f"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.CoprimeParts",
+      "source_sha256": "0c43f12e0386b71f54cad7da4867bb323252e7cce1fa9c0403b511a1e1545cd5"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Cover00",
+      "source_sha256": "d77bde467d34e906c91d952b9b05f7d8028d408d523d10f6a216ce42a65312fa"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Cover01",
+      "source_sha256": "186edfcc8293939c84fd599b5a1f89bbe58b6971ec72ab0999d50fe8561eb165"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Cover02",
+      "source_sha256": "c0820845a9c6d3319683c29c88e8b4002d0c267a7db975cc558d1856f42322dd"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Cover03",
+      "source_sha256": "851e4de1aa71adc0c91d5ff10499f6f264d522e0e364245dbffdee1dfea1d64b"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Cover04",
+      "source_sha256": "f22b4490e850a86950c808626f96e1e4de5b9d3ef5fcd08993e0dbc0195a351c"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Cover05",
+      "source_sha256": "e8d5fc771fdf2287c90bc4ca8e8b04a600e3f93aa91cdb14f979f541b344ded7"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Cover06",
+      "source_sha256": "a5a6998bad63a6b979aef401f49690dacf0875ed8542321dfa7072b04fd453f3"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Cover07",
+      "source_sha256": "6e767398009921d3e4d461931061751f83727ad352e5ddf65895852b20345fdf"
+    },
+    {
+      "module": "QuarticPrimeCounts.WheelBundle.Complete",
+      "source_sha256": "0aa780397bd68af08b3113502d79b625e16549f19497bfa24e9c8eb953a715b2"
+    }
+  ]
+}
