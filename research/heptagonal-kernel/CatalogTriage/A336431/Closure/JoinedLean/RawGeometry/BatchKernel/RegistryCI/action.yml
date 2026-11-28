@@ -1,0 +1,21 @@
+name: Pinned Lean kernel
+description: Restore and authenticate the Lean 4.33.1 Linux distribution
+inputs:
+  save-cache:
+    description: Save the authenticated release after preparation
+    default: 'false'
+runs:
+  using: composite
+  steps:
+    - uses: actions/cache/restore@v4
+      id: cache
+      with:
+        path: ${{ runner.temp }}/registry-lean-4.33.1.tar.zst
+        key: a336431-lean-linux-v4.33.1-890afd185370f856
+    - shell: bash
+      run: bash "$GITHUB_ACTION_PATH/install.sh"
+    - uses: actions/cache/save@v4
+      if: inputs.save-cache == 'true' && steps.cache.outputs.cache-hit != 'true'
+      with:
+        path: ${{ runner.temp }}/registry-lean-4.33.1.tar.zst
+        key: a336431-lean-linux-v4.33.1-890afd185370f856

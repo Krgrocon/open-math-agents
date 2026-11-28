@@ -1,0 +1,127 @@
+name: Verify 500 normalized windows of Sun's heptagonal conjecture
+on:
+  push:
+    branches: ['replay/a336431-registry-d556bd0f94e48033']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  prepare:
+    if: github.repository == 'Krgrocon/open-math-agents'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: research/heptagonal-kernel
+      - uses: ./research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI
+        with:
+          save-cache: 'true'
+      - run: python3 research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI/registry_ci.py prepare
+      - uses: actions/upload-artifact@v4
+        with:
+          name: registry-prepared
+          path: |
+            research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI/out/prepared.zip
+            research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI/out/reconstruction.json
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
+  banks:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        id: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: research/heptagonal-kernel
+      - uses: ./research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI
+      - uses: actions/download-artifact@v4
+        with:
+          name: registry-prepared
+          path: research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI/out
+
+      - run: python3 research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI/registry_ci.py banks --shard ${{ matrix.id }} --workers 3
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: registry-banks-${{ matrix.id }}
+          path: |
+            research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI/out/banks-${{ matrix.id }}.zip
+          if-no-files-found: warn
+          retention-days: 7
+          compression-level: 0
+  checks:
+    needs: banks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        id: [0, 1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: research/heptagonal-kernel
+      - uses: ./research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI
+      - uses: actions/download-artifact@v4
+        with:
+          name: registry-prepared
+          path: research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI/out
+      - uses: actions/download-artifact@v4
+        with:
+          name: registry-banks-${{ matrix.id }}
+          path: research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI/out
+      - run: python3 research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI/registry_ci.py checks --shard ${{ matrix.id }} --workers 2
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: registry-checks-${{ matrix.id }}
+          path: |
+            research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI/out/checks-${{ matrix.id }}.zip
+          if-no-files-found: warn
+          retention-days: 7
+          compression-level: 0
+  join:
+    needs: checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: research/heptagonal-kernel
+      - uses: ./research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI
+      - uses: actions/download-artifact@v4
+        with:
+          name: registry-prepared
+          path: research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI/out
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: registry-banks-*
+          merge-multiple: true
+          path: research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI/out
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: registry-checks-*
+          merge-multiple: true
+          path: research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI/out
+      - run: python3 research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI/registry_ci.py join
+      - uses: actions/upload-artifact@v4
+        with:
+          name: registry-final
+          path: |
+            research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI/out/registry-final.zip
+            research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI/out/registry-verdict.json
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
