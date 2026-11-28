@@ -1,0 +1,12 @@
+{
+  "small_rows": 1200,
+  "small_last": 1187275,
+  "large_rows": 460277,
+  "large_last": 281475001129609,
+  "required": 281474976972799,
+  "sha256": {
+    "small-net.txt.zlib": "16f3a78a19d7bfd90b1cd6ca86a0469ca588b76e68bd95990d4e07a4e86b7131",
+    "large-net.txt.zlib": "64c7f6b198f0946c085523a3031b2d517443e84a13e00b5e6b8310a18334758b",
+    "generic-factors.txt.zlib": "43f385ef5522195f3bd800cf56b224cd81718997e8a9ea2cb1c21f97a23cb760"
+  }
+}

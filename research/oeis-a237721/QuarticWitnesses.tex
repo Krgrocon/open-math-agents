@@ -1,0 +1,143 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\newcommand{\fl}[1]{\lfloor#1\rfloor}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Two prime witnesses for a square}\\[2pt]
+{\LARGE\bfseries integer square root}\\[8pt]
+Krgrocon \quad$\cdot$\quad November 28, 2026
+\end{center}
+
+Let $a(n)$ count the primes $p\le n$ for which $\fl{\sqrt{n-p}}$
+is a perfect square, including zero. In 2014 Sun conjectured the
+following characterization in OEIS A237721 [1].
+
+\textbf{Theorem.} One has $a(n)>0$ for every integer $n>1$. For
+$n\ge0$, one has $a(n)=1$ exactly when
+\[
+                   n\in\{2,9,10,11,12,15,16,17\}.
+\]
+Every $n\ge18$ has two distinct prime witnesses.
+
+The large-range proof uses the explicit Schoenfeld estimate for
+$\psi$ stated on page 2. Schoenfeld proved the estimate under the
+Riemann hypothesis [2]. We use its standalone Lean theorem, for which
+Sutherland provides an independent verification and pinned sources [3].
+The finite ranges use integer interval certificates.
+
+\section*{Intervals that give two witnesses}
+For $0\le p\le n$ and any nonnegative integer $t$,
+\[
+ \fl{\sqrt{n-p}}=t^2
+ \quad\Longleftrightarrow\quad t^4\le n-p\le t^4+2t^2.
+\]
+For $n\ge33^4$ set $t=\fl{n^{1/4}}-1$ and $X=n-t^4$. Then $t\ge32$ and
+\[
+  (t+1)^4-t^4\ \le X <\ (t+2)^4-t^4 .
+\]
+Write $Y=X-2t^2$. It suffices to find two different primes in $[Y,X]$.
+The upper endpoint satisfies
+\[
+ X < 8t^3+24t^2+32t+16\le 9t^3 \qquad(t\ge32).
+\]
+The lower endpoint satisfies $Y\ge4t^3+4t^2+4t+1$. In particular
+$Y>74$. These estimates hold on the full range including the fourth
+powers, where the definition of $t$ changes.
+
+\newpage
+\section*{An explicit cutoff for the prime interval}
+Assume $t\ge32768$. Write
+$\theta(z)=\sum_{p\le z}\log p$ and
+$\psi(z)=\sum_{p^m\le z,\,m\ge1}\log p$. Our analytic input [2,3] is
+\[
+ |\psi(z)-z|<\frac{\sqrt z\,(\log z)^2}{8\pi}
+ \qquad(z\ge73.2).
+\]
+We also use $0\le\psi(z)-\theta(z)\le17\sqrt z$ for $z\ge1$.
+For completeness, Costa Pereira's inequality bounds this difference by
+$\psi(\sqrt z)+\psi(z^{1/3})+\psi(z^{1/5})$. Applying
+$\psi(w)\le(\log4+4)w$ gives at most $3(\log4+4)\sqrt z<17\sqrt z$.
+Both auxiliary inequalities and this choice of constant are recorded
+in Mathlib's Chebyshev development [4].
+
+Let $Q=\log(9t^3)$. Put $u=t^{1/4}/13\ge1$. The inequalities
+$\log9<9/4$, $\log13<13/5$, and $\log u\le u-1$ give
+\[
+ Q=\log9+12\log13+12\log u
+   \le (169/5)u=(13/5)t^{1/4}.
+\]
+The two numerical logarithm bounds follow, for example, by summing
+the positive exponential series through degree six at $9/4$ and
+through degree eight at $13/5$. Since $Y\le X\le9t^3$, we get
+\[
+\begin{aligned}
+ \theta(X)-\theta(Y)
+ &>2t^2-\sqrt X\left(\frac{Q^2}{4\pi}+17\right)\\
+ &\ge 2t^2-\left(\frac{169}{100}+\frac{51}{180}\right)t^2
+  >\frac{t^2}{40}>\log X .
+\end{aligned}
+\]
+Here $\pi>3$, $\sqrt X\le3t^{3/2}$, and $\sqrt t\ge180$ account for
+the constants. The last inequality follows from
+$\log X\le(13/5)t^{1/4}$ and $t\ge32768$. An interval $(Y,X]$ with at
+most one prime contributes at most $\log X$ to the difference of the two
+$\theta$ values. Thus the preceding inequality proves the assertion on
+the entire large range.
+
+\section*{A finite certificate for the remaining values of \(X\)}
+For $32\le t<32768$ it suffices to cover every integer in
+\[
+ 131072 \le X \le 32769^4-32767^4-1
+      =281{,}474{,}976{,}972{,}799 .
+\]
+The lower bound follows from $X\ge4t^3$ and the upper bound from the
+monotonicity of $(t+2)^4-t^4$.
+
+\newpage
+Start at the left endpoint $u=131072$ and put
+$b=\fl{\sqrt[3]{\fl{u/9}}}$. A row gives primes $p<q\le u$
+with $p+2b^2\ge u$. It certifies every integer
+$X\in[u,p+2b^2]$. Indeed $9b^3\le u\le X<9t^3$, so $b\le t$.
+Both $p$ and $q$ lie in $[X-2t^2,X]$. Continue from
+$u=p+2b^2+1$. The 460,277 rows cover through
+$281{,}475{,}001{,}129{,}609$, exceeding the required upper endpoint.
+
+For $18\le n<33^4$, each row gives two pairs $(p,t)$ and $(q,s)$
+with distinct primes. Their two closed witness intervals are
+\[
+ [p+t^4,p+t^4+2t^2],\qquad[q+s^4,q+s^4+2s^2].
+\]
+The checker requires both intervals to contain the first uncovered
+integer and continues immediately after their common right endpoint.
+The 1,200 rows cover the whole range. Direct enumeration of $a(n)$
+from $n=0$ through $17$ gives, in order,
+\[
+ 0,0,1,2,2,3,2,2,2,1,1,1,1,2,2,1,1,1.
+\]
+This completes both assertions.
+
+\textbf{Reproduction.} Run \texttt{python verify.py} alongside the three
+compressed certificate files. The checker uses only the Python 3 standard
+library. For the larger net it checks every prime with an elementary
+sieve or Pocklington's criterion, using the supplied factorizations as
+certificates. It checks all interval endpoints by integer arithmetic.
+The certificate generator and the verifier use different primality
+algorithms. The argument and code were developed with OpenAI Codex.
+
+\section*{References}
+\small
+[1] Z.-W. Sun, \href{https://oeis.org/A237721}{OEIS A237721}, February 12, 2014.
+
+[2] L. Schoenfeld, \href{https://doi.org/10.1090/S0025-5718-1976-0457374-X}{Sharper bounds for the Chebyshev functions $\theta(x)$ and $\psi(x)$. II},
+Math. Comp. 30 (1976), 337--360, Theorem 10.
+
+[3] A. V. Sutherland, \href{https://math.mit.edu/~drew/shortgrh/#schoenfeld}{Verification files for the shorter Lean proof of RH and of GRH for Dirichlet $L$-functions}, November 27, 2026, section on Schoenfeld's bound. The audited standalone theorem is
+\texttt{schoenfeld\_strict\_bound}.
+
+[4] The Mathlib Community, \href{https://github.com/leanprover-community/mathlib4/blob/0df444a360eaa60ab8c11dca51a86af692955474/Mathlib/NumberTheory/Chebyshev.lean}{Chebyshev functions in Mathlib}, proof of
+\texttt{psi\_sub\_theta\_le\_mul\_sqrt}.
+\end{document}
