@@ -1,0 +1,241 @@
+{
+  "commit": "c577eade75f31628d2f76759e0de3ae7a01c99c5",
+  "run": "https://github.com/Krgrocon/open-math-agents/actions/runs/46193337846",
+  "source_sha256": "7c922c659aa74739348fabe274f22cb6689fb6ddee9f6e2a00523e6592858d92",
+  "artifacts": [
+    {
+      "group": "1",
+      "sha256": "62b7366d3f8a516cd323dd7d0138332f51fbe4c20fa7d300d9aa25b46257d848",
+      "rows": [
+        {
+          "pattern": "111",
+          "cap": 960,
+          "nodes": 3978621,
+          "concrete": 0,
+          "solutions": 0,
+          "seconds": 7.412
+        },
+        {
+          "pattern": "114",
+          "cap": 960,
+          "nodes": 4111054,
+          "concrete": 0,
+          "solutions": 0,
+          "seconds": 8.159
+        },
+        {
+          "pattern": "117",
+          "cap": 960,
+          "nodes": 5348918,
+          "concrete": 0,
+          "solutions": 0,
+          "seconds": 9.139
+        },
+        {
+          "pattern": "141",
+          "cap": 960,
+          "nodes": 4117475,
+          "concrete": 0,
+          "solutions": 0,
+          "seconds": 8.159
+        },
+        {
+          "pattern": "144",
+          "cap": 960,
+          "nodes": 4224545,
+          "concrete": 0,
+          "solutions": 0,
+          "seconds": 8.782
+        },
+        {
+          "pattern": "147",
+          "cap": 960,
+          "nodes": 5514245,
+          "concrete": 0,
+          "solutions": 0,
+          "seconds": 9.97
+        },
+        {
+          "pattern": "171",
+          "cap": 960,
+          "nodes": 5814587,
+          "concrete": 249,
+          "solutions": 0,
+          "seconds": 9.763
+        },
+        {
+          "pattern": "174",
+          "cap": 960,
+          "nodes": 5927460,
+          "concrete": 0,
+          "solutions": 0,
+          "seconds": 10.629
+        },
+        {
+          "pattern": "177",
+          "cap": 960,
+          "nodes": 8853768,
+          "concrete": 508,
+          "solutions": 0,
+          "seconds": 13.446
+        }
+      ]
+    },
+    {
+      "group": "4",
+      "sha256": "7a6d8a7fe2f9adb3a347c73b552cbbb7c4607bda1fcc1713c96b930dccec1764",
+      "rows": [
+        {
+          "pattern": "411",
+          "cap": 960,
+          "nodes": 4089163,
+          "concrete": 0,
+          "solutions": 0,
+          "seconds": 10.056
+        },
+        {
+          "pattern": "414",
+          "cap": 960,
+          "nodes": 4126293,
+          "concrete": 0,
+          "solutions": 0,
+          "seconds": 10.724
+        },
+        {
+          "pattern": "417",
+          "cap": 960,
+          "nodes": 5370831,
+          "concrete": 0,
+          "solutions": 0,
+          "seconds": 12.176
+        },
+        {
+          "pattern": "441",
+          "cap": 960,
+          "nodes": 4177215,
+          "concrete": 4744,
+          "solutions": 0,
+          "seconds": 10.821
+        },
+        {
+          "pattern": "444",
+          "cap": 960,
+          "nodes": 4251149,
+          "concrete": 8706,
+          "solutions": 0,
+          "seconds": 11.476
+        },
+        {
+          "pattern": "447",
+          "cap": 960,
+          "nodes": 5654545,
+          "concrete": 3994,
+          "solutions": 0,
+          "seconds": 13.24
+        },
+        {
+          "pattern": "471",
+          "cap": 960,
+          "nodes": 5878872,
+          "concrete": 249,
+          "solutions": 0,
+          "seconds": 13.104
+        },
+        {
+          "pattern": "474",
+          "cap": 960,
+          "nodes": 5987672,
+          "concrete": 0,
+          "solutions": 0,
+          "seconds": 14.082
+        },
+        {
+          "pattern": "477",
+          "cap": 960,
+          "nodes": 9279837,
+          "concrete": 508,
+          "solutions": 0,
+          "seconds": 18.418
+        }
+      ]
+    },
+    {
+      "group": "7",
+      "sha256": "67df83fd54add9935d252af076083ea4add126902929a2994cd1ca8119c3de9f",
+      "rows": [
+        {
+          "pattern": "711",
+          "cap": 960,
+          "nodes": 5773891,
+          "concrete": 20108,
+          "solutions": 0,
+          "seconds": 10.675
+        },
+        {
+          "pattern": "714",
+          "cap": 960,
+          "nodes": 5939489,
+          "concrete": 23494,
+          "solutions": 0,
+          "seconds": 11.789
+        },
+        {
+          "pattern": "717",
+          "cap": 960,
+          "nodes": 9026663,
+          "concrete": 1045,
+          "solutions": 0,
+          "seconds": 14.63
+        },
+        {
+          "pattern": "741",
+          "cap": 960,
+          "nodes": 5726512,
+          "concrete": 0,
+          "solutions": 0,
+          "seconds": 11.42
+        },
+        {
+          "pattern": "744",
+          "cap": 960,
+          "nodes": 5960534,
+          "concrete": 0,
+          "solutions": 0,
+          "seconds": 12.641
+        },
+        {
+          "pattern": "747",
+          "cap": 960,
+          "nodes": 9164548,
+          "concrete": 216,
+          "solutions": 0,
+          "seconds": 15.834
+        },
+        {
+          "pattern": "771",
+          "cap": 960,
+          "nodes": 9122061,
+          "concrete": 810,
+          "solutions": 0,
+          "seconds": 14.972
+        },
+        {
+          "pattern": "774",
+          "cap": 960,
+          "nodes": 9306814,
+          "concrete": 174,
+          "solutions": 0,
+          "seconds": 16.496
+        },
+        {
+          "pattern": "777",
+          "cap": 960,
+          "nodes": 19945455,
+          "concrete": 228190,
+          "solutions": 0,
+          "seconds": 25.625
+        }
+      ]
+    }
+  ]
+}

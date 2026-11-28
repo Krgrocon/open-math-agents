@@ -1,0 +1,27 @@
+{"digits": [1, 7, 1, 1, 1, 7, 1], "cap": 768, "counts": {"nodes": 38954}, "solutions": [], "seconds": 1.687}
+{"digits": [1, 7, 1, 1, 4, 7, 1], "cap": 768, "counts": {"nodes": 41147}, "solutions": [], "seconds": 1.984}
+{"digits": [1, 7, 1, 1, 7, 7, 1], "cap": 768, "counts": {"nodes": 52785}, "solutions": [], "seconds": 2.954}
+{"digits": [1, 7, 1, 4, 1, 7, 1], "cap": 768, "counts": {"nodes": 175436}, "solutions": [], "seconds": 11.344}
+{"digits": [1, 7, 1, 4, 4, 7, 1], "cap": 768, "counts": {"nodes": 282286}, "solutions": [], "seconds": 20.796}
+{"digits": [1, 7, 1, 4, 7, 7, 1], "cap": 768, "counts": {"nodes": 298277}, "solutions": [], "seconds": 20.234}
+{"digits": [1, 7, 1, 7, 1, 7, 1], "cap": 768, "counts": {"nodes": 692428}, "solutions": [], "seconds": 43.579}
+{"digits": [1, 7, 1, 7, 4, 7, 1], "cap": 768, "counts": {"nodes": 905459}, "solutions": [], "seconds": 61.859}
+{"digits": [1, 7, 1, 7, 7, 7, 1], "cap": 768, "counts": {"nodes": 1221573}, "solutions": [], "seconds": 78.39}
+{"digits": [1, 7, 4, 1, 1, 7, 1], "cap": 768, "counts": {"nodes": 46644}, "solutions": [], "seconds": 3.078}
+{"digits": [1, 7, 4, 1, 4, 7, 1], "cap": 768, "counts": {"nodes": 63963}, "solutions": [], "seconds": 4.797}
+{"digits": [1, 7, 4, 1, 7, 7, 1], "cap": 768, "counts": {"nodes": 57505}, "solutions": [], "seconds": 3.813}
+{"digits": [1, 7, 4, 4, 1, 7, 1], "cap": 768, "counts": {"nodes": 235410}, "solutions": [], "seconds": 16.187}
+{"digits": [1, 7, 4, 4, 4, 7, 1], "cap": 768, "counts": {"nodes": 375463}, "solutions": [], "seconds": 31.109}
+{"digits": [1, 7, 4, 4, 7, 7, 1], "cap": 768, "counts": {"nodes": 379696}, "solutions": [], "seconds": 29.938}
+{"digits": [1, 7, 4, 7, 1, 7, 1], "cap": 768, "counts": {"nodes": 807655}, "solutions": [], "seconds": 55.391}
+{"digits": [1, 7, 4, 7, 4, 7, 1], "cap": 768, "counts": {"nodes": 980742, "concrete": 1}, "solutions": [], "seconds": 75.453}
+{"digits": [1, 7, 4, 7, 7, 7, 1], "cap": 768, "counts": {"nodes": 1726494}, "solutions": [], "seconds": 112.859}
+{"digits": [1, 7, 7, 1, 1, 7, 1], "cap": 768, "counts": {"nodes": 80770}, "solutions": [], "seconds": 5.281}
+{"digits": [1, 7, 7, 1, 4, 7, 1], "cap": 768, "counts": {"nodes": 89897}, "solutions": [], "seconds": 6.469}
+{"digits": [1, 7, 7, 1, 7, 7, 1], "cap": 768, "counts": {"nodes": 111879}, "solutions": [], "seconds": 7.375}
+{"digits": [1, 7, 7, 4, 1, 7, 1], "cap": 768, "counts": {"nodes": 371047}, "solutions": [], "seconds": 24.187}
+{"digits": [1, 7, 7, 4, 4, 7, 1], "cap": 768, "counts": {"nodes": 492646, "concrete": 4}, "solutions": [], "seconds": 37.516}
+{"digits": [1, 7, 7, 4, 7, 7, 1], "cap": 768, "counts": {"nodes": 301949}, "solutions": [], "seconds": 22.141}
+{"digits": [1, 7, 7, 7, 1, 7, 1], "cap": 768, "counts": {"nodes": 1198408, "concrete": 39}, "solutions": [], "seconds": 74.547}
+{"digits": [1, 7, 7, 7, 4, 7, 1], "cap": 768, "counts": {"nodes": 384019}, "solutions": [], "seconds": 27.203}
+{"digits": [1, 7, 7, 7, 7, 7, 1], "cap": 768, "counts": {"nodes": 5234137, "concrete": 68}, "solutions": [], "seconds": 305.563}
