@@ -1,0 +1,4 @@
+{"nonzero_digits": 2, "patterns": 1, "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"nonzero_digits": 3, "patterns": 3, "search": {"nodes": 20, "infeasible": 13, "impossible_square": 2, "leading_decimal_exclusion": 2}, "remaining": [[[1, 7, 1], [1, [[0], [1], [3]]]]]}
+{"nonzero_digits": 4, "patterns": 9, "search": {"nodes": 1012, "infeasible": 762, "impossible_square": 111, "leading_decimal_exclusion": 5}, "remaining": []}
+{"nonzero_digits": 5, "patterns": 27, "search": {"nodes": 54056, "infeasible": 45197, "impossible_square": 3563, "leading_decimal_exclusion": 15}, "remaining": []}

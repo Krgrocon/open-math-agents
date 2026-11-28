@@ -1,0 +1,81 @@
+{"digits": [1, 7, 1, 1, 1, 1], "search": {"nodes": 5215, "infeasible": 4705, "impossible_square": 200}, "remaining": []}
+{"digits": [1, 7, 1, 1, 1, 4], "search": {"nodes": 7109, "infeasible": 6117, "impossible_square": 523}, "remaining": []}
+{"digits": [1, 7, 1, 1, 1, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 1, 1, 4, 1], "search": {"nodes": 122691, "infeasible": 105195, "impossible_square": 10444}, "remaining": []}
+{"digits": [1, 7, 1, 1, 4, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 1, 1, 4, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 1, 1, 7, 1], "search": {"nodes": 158002, "infeasible": 138812, "impossible_square": 11025}, "remaining": []}
+{"digits": [1, 7, 1, 1, 7, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 1, 1, 7, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 1, 4, 1, 1], "search": {"nodes": 152598, "infeasible": 135593, "impossible_square": 7697}, "remaining": []}
+{"digits": [1, 7, 1, 4, 1, 4], "search": {"nodes": 9733, "infeasible": 8339, "impossible_square": 560}, "remaining": []}
+{"digits": [1, 7, 1, 4, 1, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 1, 4, 4, 1], "search": {"nodes": 208595, "infeasible": 178618, "impossible_square": 16761}, "remaining": []}
+{"digits": [1, 7, 1, 4, 4, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 1, 4, 4, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 1, 4, 7, 1], "search": {"nodes": 245944, "infeasible": 210495, "impossible_square": 20887}, "remaining": []}
+{"digits": [1, 7, 1, 4, 7, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 1, 4, 7, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 1, 7, 1, 1], "search": {"nodes": 147563, "infeasible": 133928, "impossible_square": 6018}, "remaining": []}
+{"digits": [1, 7, 1, 7, 1, 4], "search": {"nodes": 10267, "infeasible": 9027, "impossible_square": 485}, "remaining": []}
+{"digits": [1, 7, 1, 7, 1, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 1, 7, 4, 1], "search": {"nodes": 215605, "infeasible": 188056, "impossible_square": 14450}, "remaining": []}
+{"digits": [1, 7, 1, 7, 4, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 1, 7, 4, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 1, 7, 7, 1], "search": {"nodes": 249507, "infeasible": 218497, "impossible_square": 17051}, "remaining": []}
+{"digits": [1, 7, 1, 7, 7, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 1, 7, 7, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 4, 1, 1, 1], "search": {"nodes": 82540, "infeasible": 75764, "impossible_square": 2264}, "remaining": []}
+{"digits": [1, 7, 4, 1, 1, 4], "search": {"nodes": 7394, "infeasible": 6584, "impossible_square": 286}, "remaining": []}
+{"digits": [1, 7, 4, 1, 1, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 4, 1, 4, 1], "search": {"nodes": 148609, "infeasible": 131593, "impossible_square": 7322}, "remaining": []}
+{"digits": [1, 7, 4, 1, 4, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 4, 1, 4, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 4, 1, 7, 1], "search": {"nodes": 171861, "infeasible": 153713, "impossible_square": 7930}, "remaining": []}
+{"digits": [1, 7, 4, 1, 7, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 4, 1, 7, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 4, 4, 1, 1], "search": {"nodes": 167507, "infeasible": 150433, "impossible_square": 6744}, "remaining": []}
+{"digits": [1, 7, 4, 4, 1, 4], "search": {"nodes": 9103, "infeasible": 7500, "impossible_square": 561}, "remaining": []}
+{"digits": [1, 7, 4, 4, 1, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 4, 4, 4, 1], "search": {"nodes": 219328, "infeasible": 185615, "impossible_square": 16807}, "remaining": []}
+{"digits": [1, 7, 4, 4, 4, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 4, 4, 4, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 4, 4, 7, 1], "search": {"nodes": 236255, "infeasible": 199158, "impossible_square": 19740}, "remaining": []}
+{"digits": [1, 7, 4, 4, 7, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 4, 4, 7, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 4, 7, 1, 1], "search": {"nodes": 177558, "infeasible": 161882, "impossible_square": 5860}, "remaining": []}
+{"digits": [1, 7, 4, 7, 1, 4], "search": {"nodes": 9375, "infeasible": 7749, "impossible_square": 574}, "remaining": []}
+{"digits": [1, 7, 4, 7, 1, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 4, 7, 4, 1], "search": {"nodes": 229084, "infeasible": 194251, "impossible_square": 17413}, "remaining": []}
+{"digits": [1, 7, 4, 7, 4, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 4, 7, 4, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 4, 7, 7, 1], "search": {"nodes": 246941, "infeasible": 208527, "impossible_square": 20961}, "remaining": []}
+{"digits": [1, 7, 4, 7, 7, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 4, 7, 7, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 7, 1, 1, 1], "search": {"nodes": 83147, "infeasible": 74682, "impossible_square": 4459}, "remaining": []}
+{"digits": [1, 7, 7, 1, 1, 4], "search": {"nodes": 7593, "infeasible": 6693, "impossible_square": 401}, "remaining": []}
+{"digits": [1, 7, 7, 1, 1, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 7, 1, 4, 1], "search": {"nodes": 165151, "infeasible": 144031, "impossible_square": 10741}, "remaining": []}
+{"digits": [1, 7, 7, 1, 4, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 7, 1, 4, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 7, 1, 7, 1], "search": {"nodes": 191487, "infeasible": 167684, "impossible_square": 12930}, "remaining": []}
+{"digits": [1, 7, 7, 1, 7, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 7, 1, 7, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 7, 4, 1, 1], "search": {"nodes": 179910, "infeasible": 159534, "impossible_square": 9967}, "remaining": []}
+{"digits": [1, 7, 7, 4, 1, 4], "search": {"nodes": 9198, "infeasible": 7519, "impossible_square": 620}, "remaining": []}
+{"digits": [1, 7, 7, 4, 1, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 7, 4, 4, 1], "search": {"nodes": 226680, "infeasible": 190023, "impossible_square": 19458}, "remaining": []}
+{"digits": [1, 7, 7, 4, 4, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 7, 4, 4, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 7, 4, 7, 1], "search": {"nodes": 249304, "infeasible": 207389, "impossible_square": 23958}, "remaining": []}
+{"digits": [1, 7, 7, 4, 7, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 7, 4, 7, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 7, 7, 1, 1], "search": {"nodes": 191724, "infeasible": 169958, "impossible_square": 11910}, "remaining": []}
+{"digits": [1, 7, 7, 7, 1, 4], "search": {"nodes": 9499, "infeasible": 7756, "impossible_square": 674}, "remaining": []}
+{"digits": [1, 7, 7, 7, 1, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 7, 7, 4, 1], "search": {"nodes": 237353, "infeasible": 198596, "impossible_square": 21120}, "remaining": []}
+{"digits": [1, 7, 7, 7, 4, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 7, 7, 4, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 7, 7, 7, 1], "search": {"nodes": 261524, "infeasible": 216980, "impossible_square": 26338}, "remaining": []}
+{"digits": [1, 7, 7, 7, 7, 4], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
+{"digits": [1, 7, 7, 7, 7, 7], "search": {"leading_decimal_exclusion": 1}, "remaining": []}
