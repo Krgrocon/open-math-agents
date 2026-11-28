@@ -1,0 +1,14 @@
+{
+  "powers": [
+    13,
+    21
+  ],
+  "nominal_bands": 2250,
+  "identical_subdivisions": 2248,
+  "differently_subdivided": 2,
+  "common_refinement_leaves_replayed": 4,
+  "progression_integers": 3245430,
+  "unique_residuals": 24,
+  "common_numerical_trace_sha256": "9c5a177878f2fa46cbfa49b68dd57bf84d89bb454b3ddaff46cc30b5ac7ee205",
+  "seconds": 36.28
+}

@@ -1,0 +1,52 @@
+39 listed inputs
+303 certified practical summands, 94 signed shifts, 5552 unlisted inputs
+Listed.lean d709c8b17c0744abb12eb478df7024b08a0ab8e0ed2ce08509c21e58515761f5 verified (LF text)
+Positive.lean 48fa81e7b5f557a3096eb1b40c8f663d065dbc8becba865ac9789af26775c7bb verified (LF text)
+39 inputs, 78 witnesses, 123 distinct prime factors checked by trial division
+Arithmetic certificates passed.
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Compiling PracticalComplements.Defs
+Compiling PracticalComplements.FiniteCore
+Compiling OMAStatements.S_oeis_a336431
+OMAStatements\S_oeis_a336431.lean:33:8: warning: declaration uses `sorry`
+Compiling CatalogTriage.A336431.Closure.Singletons.Core
+Compiling CatalogTriage.A336431.Closure.Singletons.Listed
+'HeptagonalSingletons.all_listed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel checked HeptagonalSingletons.all_listed
+Compiling CatalogTriage.A336431.Closure.UniversalTail.Arc
+Compiling PracticalComplements.Prefix
+Compiling PracticalComplements.Core
+'PracticalComplements.practical_mul_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PracticalComplements.practical_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PracticalComplements.not_practical_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling CatalogTriage.A373687.PentagonalLifting
+CatalogTriage\A373687\PentagonalLifting.lean:55:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Compiling CatalogTriage.A336431.Closure.Lean.AnnulusCore
+'HeptagonalAnnulus.centered_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptagonalAnnulus.two_representations' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling CatalogTriage.A336431.Closure.Lean.AnnulusRoots
+'HeptagonalAnnulus.annulus_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptagonalAnnulus.G_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptagonalAnnulus.distinct_complements' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling CatalogTriage.A336431.Closure.UniversalTail.Arithmetic
+Compiling CatalogTriage.A336431.Closure.Lean.Eventual
+'HeptagonalAnnulus.smooth_annuli' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptagonalAnnulus.two_practical_of_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptagonalAnnulus.eventual_two_practical' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling CatalogTriage.A336431.Closure.UniversalTail.Sound
+'HeptagonalAnnulus.tail_band_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling CatalogTriage.A336431.Closure.UniversalTail.Octave
+'HeptagonalAnnulus.octave_to_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling CatalogTriage.A336431.Closure.UniversalTail.Count
+'HeptagonalAnnulus.heptagonalIndices_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptagonalAnnulus.large_c1_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling CatalogTriage.A336431.Closure.Singletons.PositiveCore
+Compiling CatalogTriage.A336431.Closure.Singletons.Positive
+'HeptagonalSingletons.two_unlisted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel checked HeptagonalSingletons.two_unlisted
+Compiling CatalogTriage.A336431.Closure.Singletons.Small
+'HeptagonalSingletons.all_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel checked HeptagonalSingletons.all_small
+Rebuilt 19 local Lean modules in isolation.

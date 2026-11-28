@@ -1,0 +1,40 @@
+{
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "modules": [
+    "PracticalComplements.Defs",
+    "PracticalComplements.FiniteCore",
+    "OMAStatements.S_oeis_a336431",
+    "CatalogTriage.A336431.Closure.Singletons.Core",
+    "CatalogTriage.A336431.Closure.Singletons.Listed",
+    "CatalogTriage.A336431.Closure.UniversalTail.Arc",
+    "PracticalComplements.Prefix",
+    "PracticalComplements.Core",
+    "CatalogTriage.A373687.PentagonalLifting",
+    "CatalogTriage.A336431.Closure.Lean.AnnulusCore",
+    "CatalogTriage.A336431.Closure.Lean.AnnulusRoots",
+    "CatalogTriage.A336431.Closure.UniversalTail.Arithmetic",
+    "CatalogTriage.A336431.Closure.Lean.Eventual",
+    "CatalogTriage.A336431.Closure.UniversalTail.Sound",
+    "CatalogTriage.A336431.Closure.UniversalTail.Octave",
+    "CatalogTriage.A336431.Closure.UniversalTail.Count",
+    "CatalogTriage.A336431.Closure.Singletons.PositiveCore",
+    "CatalogTriage.A336431.Closure.Singletons.Positive",
+    "CatalogTriage.A336431.Closure.Singletons.Small"
+  ],
+  "theorems_by_module": {
+    "CatalogTriage.A336431.Closure.Singletons.Listed": [
+      "HeptagonalSingletons.all_listed"
+    ],
+    "CatalogTriage.A336431.Closure.Singletons.Positive": [
+      "HeptagonalSingletons.two_unlisted"
+    ],
+    "CatalogTriage.A336431.Closure.Singletons.Small": [
+      "HeptagonalSingletons.all_small"
+    ]
+  },
+  "arithmetic": [
+    "rebuild_rows.py",
+    "audits/check_joined_factors.py"
+  ]
+}

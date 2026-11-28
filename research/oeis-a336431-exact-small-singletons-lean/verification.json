@@ -1,0 +1,20 @@
+{
+  "archive": "heptagonal-singletons-5591-lean.zip",
+  "sha256": "b4126e196a367553c35d49ca6ae22c0aeeef256321c2d6fb6ee57b54e6e57afd",
+  "bytes": 54101,
+  "fresh_extraction": true,
+  "modules": 19,
+  "theorems": [
+    "HeptagonalSingletons.all_listed",
+    "HeptagonalSingletons.two_unlisted",
+    "HeptagonalSingletons.all_small"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "archive_replay_sha256": "24c17d75ecf8ad7ff40a7091ad786700a93860ea6534e074bc231a8cf9913f9c"
+}
