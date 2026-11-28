@@ -1,0 +1,5 @@
+Passed the 39-node linear test and 72-node exact low-suffix search.
+Reproduced the supplementary integer grade classification.
+scan {"bound":960,"a":[2,480],"early_bottom_hit":1,"prefixes":[460,106487,16223049,48247783,69037269,24027370],"solutions":0}
+seven {"bound":960,"a":[2,480],"prefixes":[460,106487,16223049,48247783],"endpoint_trials":105390537,"six_squares":7296179,"full_squares":606909,"solutions":0}
+Both full seven-digit searches passed.

@@ -1,0 +1,27 @@
+{
+  "archive": "a136863-seven-physical-search.zip",
+  "bytes": 42478,
+  "sha256": "718156177f2e15920e39501f4b6e4d06d96246e9b3ba4204e19333b6fc7c866d",
+  "archive_replay_sha256": "167c35958c463dd79a08269011bc206ad8f9716c9ab7009a149ae9ef9854b614",
+  "source_sha256": {
+    "README.md": "cac3c433a30f2c12f0cb3361ee27775b4dc5237446d3f2b8b908e6a1a4c2dd6c",
+    "replay.py": "9fd0dfb5261fc4e1aff5655d96968d13cae57179a0f62433ad163b6e3c6d0ca0",
+    "LeadingOne/Seven.md": "f9f1185220158fb932bb123169d60983cb27a765d3200fc943b1522f7635278a",
+    "LeadingOne/Proof.md": "65d5f8dcd695579bc0196261f86163382241c85f122ee7c442b5d30f8ecbf58a",
+    "LeadingOne/tangent.py": "98cff3201b467382cc2469b14d89a2d0b7294f91635f67a5b771a00b515d0d70",
+    "LeadingOne/slopes.py": "63007df266e358c83299c56f3c7d3f0a6b8acf7d1d13d5747b6c9bed874c7e69",
+    "LeadingOne/units.py": "f2b307b6275abeba45862909a2d68e37dd55ad0d44d7acc958142d8d7efa39b8",
+    "LeadingOne/scan.c": "40876c3e29528a521543c03da7330a08f8d104fd833ea9e1464fc9675ad8229a",
+    "LeadingOne/seven.c": "a14576c8c07222c3df0498ae960dcf1b9b58468d4a1bff3e66dc20a0f7f3489f",
+    "sparse.py": "ff6870a3b865b92c9f19f34aee6358ca6d2ed92e1bd8271f7248ece60a5c0746",
+    "Proof.md": "26b2b1061360df2fcfd06d29af34a56ceb6c7ba6637166e850f3c86a103ff04a",
+    "IndependentCells/finite.c": "4c0a029c2f361b28c864b7269c6e16b10b0e423ec640528fa8c47ada192b5152",
+    "IndependentCells/Proof.md": "fd034a750d55e77019353286bbff700aa2624e72f18d330415a13fbd8d6e00ac",
+    "IndependentCells/replay_native.py": "d0f0952303304a5e500a025fa48b1d86ba53de64a2e3cb7470a17f94e711797d",
+    "IndependentCells/verify.py": "0e4e91c79000f668782b81a00d5418bf1b0c4087cf6ec6424de41e0f1a6eef35",
+    "Independent/Analysis.md": "ce85bb59651ee3c1bf12e8beedd5cdc9471a7ab96d8e8c2ef6f9ef215a17c75a",
+    "Independent/verify_periods.py": "48034628aaeee6eb221c204aa601dbe6bfb05dcfd9e75505d079219451a594d8"
+  },
+  "prior_six_commit": "c474aeb64f282135414310d3c28f9bfc9040f6d8",
+  "prior_leading_commit": "4f80ef28fe596eedb1f6358374224ecbb45fe20b"
+}
