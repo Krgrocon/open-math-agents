@@ -1,0 +1,29 @@
+{
+  "finite_positive_integers": 3480,
+  "tail_rows": [
+    {
+      "m": 48,
+      "sigma": 124,
+      "low": 3481,
+      "high": 6000
+    },
+    {
+      "m": 54,
+      "sigma": 120,
+      "low": 4402,
+      "high": 6534
+    },
+    {
+      "m": 64,
+      "sigma": 127,
+      "low": 6177,
+      "high": 8192
+    },
+    {
+      "m": 72,
+      "sigma": 195,
+      "low": 7813,
+      "high": 14112
+    }
+  ]
+}
