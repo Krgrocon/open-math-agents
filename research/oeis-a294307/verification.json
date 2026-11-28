@@ -1,0 +1,18 @@
+{
+  "sha256": "95743731ee5dcb9eb3f23fe571888433e89afaef5ed65e6c7253eb8175044966",
+  "bytes": 25935,
+  "files": 19,
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "theorem": "PracticalPowerTowers.infinitely_many",
+  "official_theorem": "OMA.solution",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "fresh_extraction": true,
+  "standalone_sha256": "f398092eb50ddb2c0d4a6b37d4ff02283cba9dfd21cfaffe5a6bb98525726a6e",
+  "submission_sha256": "856a1bf7ca895dc7ccc0c652f663652b450cf6d48ac3a53a805f7c1de574ab3e",
+  "replay_sha256": "62aefafcef45cb5cecff964a181ecd279ceea0eae61941dd18196c3475a2579f"
+}

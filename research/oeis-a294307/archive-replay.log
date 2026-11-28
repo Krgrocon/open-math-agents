@@ -1,0 +1,13 @@
+a=0: verified all 1 exponents, maximum target 2 bits
+a=1: verified all 2 exponents, maximum target 7 bits
+a=2: verified all 4 exponents, maximum target 26 bits
+a=3: verified all 8 exponents, maximum target 102 bits
+a=4: verified all 16 exponents, maximum target 406 bits
+a=5: verified all 32 exponents, maximum target 1624 bits
+a=6: verified all 64 exponents, maximum target 6493 bits
+Arithmetic certificates passed.
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Compiling Theorem
+'PracticalPowerTowers.infinitely_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel checked PracticalPowerTowers.infinitely_many
+Rebuilt 1 local Lean modules in isolation.
