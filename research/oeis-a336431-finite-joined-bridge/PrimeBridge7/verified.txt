@@ -1,0 +1,2 @@
+checked 7 primes, 875 bands and 22750 root phases
+seven-prime density 1049501371069/1058967640189; combined seventeen-prime density 6455141859349425757/6455162810879409757 = 99.999675429875%

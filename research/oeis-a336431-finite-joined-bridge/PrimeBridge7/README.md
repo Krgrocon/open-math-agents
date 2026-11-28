@@ -1,0 +1,23 @@
+# Seven further prime tests for Sun’s first heptagonal conjecture
+
+Let \(G(k)=k(5k-3)/2\) for signed integers \(k\) and put \(D=40n+9\). Every positive \(n\) for which \(D\) is a **nonzero** square modulo at least one of \(41,43,47,53,59,61,67\) has a positive practical remainder \(n-G(k)\). Within this union an integer has exactly one representation precisely when it occurs in Sun’s 39-term list. The union contains 38 of the 39 listed integers, omitting 2558. [Sun’s original conjecture](https://oeis.org/A336431)
+
+These seven tests alone cover natural density \(1049501371069/1058967640189\). Together with the earlier ten tests they cover \(6455141859349425757/6455162810879409757\), approximately **99.999675429875%**, including all 39 singletons. The complementary density is \(20951529984000/6455162810879409757\). The ten earlier tests permit the zero square. Each additional test accepts exactly \((p-1)/2\) classes of \(n\bmod p\), and CRT multiplies the complementary densities. [Signed ten-prime result and finite verifier](https://github.com/Krgrocon/open-math-agents/tree/d3ca56a93cb57f2161e1137446ab4c28d4bce9a7/research/oeis-a336431-ten-prime-classes)
+
+## The two roots at the auxiliary prime
+
+Write \(R=\sqrt{2n/5}\). Each certificate band \([l,h]\) comes with one or more modulus banks. In a bank \(B=2^u5^v\) with \(u\ge2\), the moduli are \(q=B2^i5^jp^t\) for \(0\le i\le a,0\le j\le b,0\le t\le1\). Each modulus is practical: start with its power of two and multiply by 5 repeatedly, then append \(p\) using the checked inequality \(p\le\sigma(B)+1\). [Practical multiplier lemma, Somu–Tran, Lemma 4](https://cs.uwaterloo.ca/journals/JIS/VOL27/Somu/somu5.pdf)
+
+Put \(L=2B2^a5^b\), so the full period of master roots is \(pL\). The polynomial \(F(k)=5k^2-3k-2n\) has one root of each parity modulo the dyadic factor, by successive lifting with odd derivative. Its linear root modulo 5 lifts uniquely. Choose one parity and fix its resulting root modulo \(L\). The identity \((10k-3)^2-D=20F(k)\) gives **two distinct roots** modulo \(p\) corresponding to \(r,-r\) with \(r^2\equiv D\pmod p\), \(r\ne0\). CRT gives two master shifts of that chosen parity. Switching between them changes the shift by \(Lj\) with \(5Lj\equiv\pm r\bmod p\).
+
+For a modulus \(q\) the checker uses all shifts \(z\) admitting an index \(k=z+2qj\), \(j\in\mathbb Z\), with \(s_q\le|k|\le l-1\), where \(s_q=0\) if \(5h^2\le2q(\sigma(q)+1)\), and otherwise
+\[
+                    s_q=1+\left\lceil\sqrt{h^2-(2/5)q(\sigma(q)+1)}\right\rceil .
+\]
+For \(l\le R\le h\) this guarantees \(0<n-G(k)\le q(\sigma(q)+1)\): the upper radius handles the linear term of \(G\), and \(G(k)\ge(5/2)(|k|-1)^2\) for \(|k|\ge1\). An integral master root gives \(q\mid n-G(k)\), hence a positive practical remainder by the multiplier lemma.
+
+On the real circle of circumference \(pL\), let \(H\) contain every shift for which all of these tests fail. The verifier constructs a conservative closed interval cover of \(H\) by subtraction on the half period and reflection. For a root phase \(r\), it calculates \(j\equiv r/(5L)\bmod p\) and checks that \(H\) is disjoint from its translate by \(Lj\). One of the two master shifts then succeeds. This argument works for each parity separately, so the two resulting indices differ. Different signed indices give different polygonal summands since \(G(i)=G(k)\) for \(i\ne k\) would force \(5(i+k)=3\).
+
+The 125 bands for each prime cover \(62500\le R\le125000\). For every band and every nonzero root phase up to sign, at least one bank passes. For dilation by \(d=2^m\), divide the actual master shifts by \(d\). Their normalized difference is \(Lj\) with \(5Lj\equiv\pm r/d\bmod p\), so the original list of certified phases still applies. The annuli themselves scale because \(\sigma(dq)+1\ge d(\sigma(q)+1)\), and their linear margins improve. This proves two-representation coverage for every \(n\ge9,765,625,000\) passing the new tests. The [archived enumeration through ten billion](https://github.com/Krgrocon/open-math-agents/tree/d3ca56a93cb57f2161e1137446ab4c28d4bce9a7/research/oeis-a336431-ten-prime-classes/finite) supplies the overlapping initial range and singleton counts.
+
+Run `python verify.py` next to `bands.json` and `wheel.json`. The standard-library replay checks 875 real bands, 22,750 root phases and all residue classes stored for the seventeen-prime wheel. It independently tests whole-circle translated interval intersections; the generating search used projections onto a shorter period. For a downstream sieve, `wheel.json` gives the accepted residues of the input \(n\) directly. Its `square_zero_allowed` field marks the ten earlier tests.
