@@ -1,0 +1,7 @@
+Use Python 3 with NumPy for the supplied programs. The two Lean modules use only Lean 4.33.1 and can run without Mathlib.
+From the extracted directory in a POSIX shell, run:
+export LEAN_PATH="$PWD"
+lean -o CatalogTriage/EventResearch/Geometry/AllSizesKernel.olean CatalogTriage/EventResearch/Geometry/AllSizesKernel.lean
+lean CatalogTriage/EventResearch/Geometry/AllSizeWitnesses.lean
+python every_size.py
+python generic_twelve.py
