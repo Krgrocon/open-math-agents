@@ -1,0 +1,196 @@
+Orders4and8 passed.
+Order5 passed.
+Orders6and10 passed.
+Order7 passed.
+All six ordinary polygonal orders passed.
+Arithmetic certificates passed.
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Compiling PracticalComplements.Defs
+Built PracticalComplements.Defs in 21.19s
+Compiling CatalogTriage.SomuTran14.Unified.Polygons
+Built CatalogTriage.SomuTran14.Unified.Polygons in 21.78s
+Compiling PracticalComplements.Prefix
+Built PracticalComplements.Prefix in 24.77s
+Compiling PracticalComplements.Core
+'PracticalComplements.practical_mul_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PracticalComplements.practical_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PracticalComplements.not_practical_rough' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built PracticalComplements.Core in 22.00s
+Compiling CatalogTriage.A373687.PentagonalLifting
+CatalogTriage\A373687\PentagonalLifting.lean:55:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Built CatalogTriage.A373687.PentagonalLifting in 22.34s
+Compiling CatalogTriage.A373687.FiniteCover
+Built CatalogTriage.A373687.FiniteCover in 21.94s
+Compiling CatalogTriage.A373687.LocalWitness
+Built CatalogTriage.A373687.LocalWitness in 38.08s
+Compiling CatalogTriage.A373687.RowWitness
+Built CatalogTriage.A373687.RowWitness in 23.48s
+Compiling CatalogTriage.A373687.ScaleCover
+'PracticalPentagonal.scale_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.A373687.ScaleCover in 22.53s
+Compiling CatalogTriage.A373687.FiniteCertified
+'PracticalPentagonal.all_to_3500000' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.A373687.FiniteCertified in 25.83s
+Compiling CatalogTriage.A373687.Theorem
+'PracticalPentagonal.all_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.A373687.Theorem in 21.53s
+Kernel checked PracticalPentagonal.all_positive
+Compiling CatalogTriage.SomuTran14.Orders6and10.Lean.Defs
+Built CatalogTriage.SomuTran14.Orders6and10.Lean.Defs in 21.16s
+Compiling CatalogTriage.SomuTran14.Orders6and10.Lean.Local
+'EvenPolygon.dyadic_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenPolygon.local_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Orders6and10.Lean.Local in 22.19s
+Compiling CatalogTriage.SomuTran14.Orders4and8.Lean.Lifting
+Built CatalogTriage.SomuTran14.Orders4and8.Lean.Lifting in 25.25s
+Compiling CatalogTriage.SomuTran14.Orders6and10.Lean.GapCore
+'EvenPolygon.gap_from_period' depends on axioms: [propext]
+Built CatalogTriage.SomuTran14.Orders6and10.Lean.GapCore in 20.16s
+Compiling CatalogTriage.SomuTran14.Orders4and8.Lean.Period
+Built CatalogTriage.SomuTran14.Orders4and8.Lean.Period in 21.28s
+Compiling CatalogTriage.SomuTran14.Orders4and8.Lean.LocalRoots
+Built CatalogTriage.SomuTran14.Orders4and8.Lean.LocalRoots in 20.20s
+Compiling CatalogTriage.SomuTran14.Orders4and8.Lean.Bounds
+Built CatalogTriage.SomuTran14.Orders4and8.Lean.Bounds in 22.30s
+Compiling CatalogTriage.SomuTran14.Orders4and8.Lean.G1Q13
+'OddCoefficientPolygon.gap_1_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Orders4and8.Lean.G1Q13 in 21.88s
+Compiling CatalogTriage.SomuTran14.Orders4and8.Lean.G1Q17
+'OddCoefficientPolygon.gap_1_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Orders4and8.Lean.G1Q17 in 21.84s
+Compiling CatalogTriage.SomuTran14.Orders4and8.Lean.G1Q29
+'OddCoefficientPolygon.gap_1_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Orders4and8.Lean.G1Q29 in 22.05s
+Compiling CatalogTriage.SomuTran14.Orders4and8.Lean.G1Q53
+'OddCoefficientPolygon.gap_1_53' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Orders4and8.Lean.G1Q53 in 24.22s
+Compiling CatalogTriage.SomuTran14.Orders4and8.Lean.G3Q29
+'OddCoefficientPolygon.gap_3_29' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Orders4and8.Lean.G3Q29 in 21.66s
+Compiling CatalogTriage.SomuTran14.Orders4and8.Lean.G3Q41
+'OddCoefficientPolygon.gap_3_41' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Orders4and8.Lean.G3Q41 in 20.64s
+Compiling CatalogTriage.SomuTran14.Orders4and8.Lean.G3Q53
+'OddCoefficientPolygon.gap_3_53' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Orders4and8.Lean.G3Q53 in 23.77s
+Compiling CatalogTriage.SomuTran14.Orders4and8.Lean.G3Q73
+'OddCoefficientPolygon.gap_3_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Orders4and8.Lean.G3Q73 in 20.67s
+Compiling CatalogTriage.SomuTran14.Orders4and8.Lean.Gaps
+Built CatalogTriage.SomuTran14.Orders4and8.Lean.Gaps in 21.02s
+Compiling CatalogTriage.SomuTran14.Orders4and8.Lean.Tails
+'OddCoefficientPolygon.squares_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCoefficientPolygon.octagonal_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Orders4and8.Lean.Tails in 20.33s
+Compiling CatalogTriage.SomuTran14.Orders4and8.Lean.TailValues
+'SomuTranFourEight.squares_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SomuTranFourEight.octagons_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Orders4and8.Lean.TailValues in 21.14s
+Compiling CatalogTriage.SomuTran14.Orders6and10.Lean.Finite
+'EvenPolygon.hexagonal_to_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenPolygon.decagonal_to_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Orders6and10.Lean.Finite in 22.42s
+Compiling CatalogTriage.SomuTran14.OtherFinite
+Built CatalogTriage.SomuTran14.OtherFinite in 20.42s
+Compiling CatalogTriage.SomuTran14.FiniteStarts.Square
+'SomuTranFinite.squares_to_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.FiniteStarts.Square in 21.86s
+Compiling CatalogTriage.SomuTran14.FiniteStarts.Oct
+'SomuTranFinite.oct_to_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.FiniteStarts.Oct in 21.81s
+Compiling CatalogTriage.SomuTran14.Orders4and8.Lean.Theorems
+'SomuTranFourEight.squares_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SomuTranFourEight.octagons_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Orders4and8.Lean.Theorems in 20.19s
+Kernel checked SomuTranFourEight.squares_all
+Kernel checked SomuTranFourEight.octagons_all
+Compiling CatalogTriage.SomuTran14.Orders6and10.Lean.Rows
+'EvenPolygon.row_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenPolygon.rows_from_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Orders6and10.Lean.Rows in 22.75s
+Compiling CatalogTriage.SomuTran14.Orders6and10.Lean.AllGaps
+'EvenPolygon.gap_2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenPolygon.gap_2_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenPolygon.gap_2_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenPolygon.gap_4_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenPolygon.gap_4_65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenPolygon.gap_4_75' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Orders6and10.Lean.AllGaps in 23.64s
+Compiling CatalogTriage.SomuTran14.Orders6and10.Lean.Tail
+'EvenPolygon.hexagonal_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenPolygon.decagonal_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Orders6and10.Lean.Tail in 20.86s
+Compiling CatalogTriage.SomuTran14.Orders6and10.Lean.Theorems
+'EvenPolygon.practical_two_hexagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenPolygon.practical_two_decagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Orders6and10.Lean.Theorems in 21.00s
+Kernel checked EvenPolygon.practical_two_hexagonal
+Kernel checked EvenPolygon.practical_two_decagonal
+Compiling CatalogTriage.SomuTran14.Unified.Five
+'SomuTran14.five_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Unified.Five in 21.12s
+Kernel checked SomuTran14.five_orders
+Compiling CatalogTriage.SomuTran14.Order7.Lean.Lifting
+'SomuTranHept.local_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Order7.Lean.Lifting in 7.61s
+Compiling CatalogTriage.SomuTran14.Order7.Lean.Rows
+'SomuTranHept.row_rep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SomuTranHept.rows_from_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Order7.Lean.Rows in 21.52s
+Compiling CatalogTriage.SomuTran14.Order7.Lean.GapCore
+'SomuTranHept.periodic_gap' depends on axioms: [propext, Quot.sound]
+Built CatalogTriage.SomuTran14.Order7.Lean.GapCore in 7.83s
+Compiling CatalogTriage.SomuTran14.Order7.Lean.AllGaps
+'SomuTranHept.U136G109P00' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.U136G109P08' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.gap_136_109' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SomuTranHept.U164G123P00' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.U164G123P08' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.U164G123P16' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.gap_164_123' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SomuTranHept.U208G151P00' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.gap_208_151' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SomuTranHept.U52G41P00' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.gap_52_41' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SomuTranHept.U296G225P00' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.U296G225P08' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.U296G225P16' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.U296G225P24' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.U296G225P32' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.gap_296_225' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SomuTranHept.U68G51P00' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.U68G51P08' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.gap_68_51' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SomuTranHept.U416G299P00' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.U416G299P08' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.gap_416_299' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SomuTranHept.U104G79P00' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.gap_104_79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SomuTranHept.U656G480P00' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.U656G480P08' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.U656G480P16' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.U656G480P24' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.U656G480P32' depends on axioms: [propext, Quot.sound]
+'SomuTranHept.gap_656_480' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Order7.Lean.AllGaps in 65.66s
+Compiling CatalogTriage.SomuTran14.Order7.Lean.Tail
+'SomuTranHept.heptagonal_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Order7.Lean.Tail in 22.52s
+Compiling CatalogTriage.SomuTran14.FiniteStarts.Hept
+'SomuTranFinite.hept_to_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+CatalogTriage\SomuTran14\FiniteStarts\Hept.lean:48:30: warning: exponent 752709 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+'SomuTranFinite.hept_to_seed_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.FiniteStarts.Hept in 22.02s
+Compiling CatalogTriage.SomuTran14.Order7.Lean.Theorem
+'SomuTranHept.heptagonal_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SomuTranHept.heptagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Order7.Lean.Theorem in 21.25s
+Kernel checked SomuTranHept.heptagonal
+Kernel checked SomuTranHept.heptagonal_bounded
+Compiling CatalogTriage.SomuTran14.Unified.Theorem
+'SomuTran14.conjecture14' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CatalogTriage.SomuTran14.Unified.Theorem in 21.23s
+Kernel checked SomuTran14.conjecture14
+Rebuilt 47 local Lean modules in isolation.

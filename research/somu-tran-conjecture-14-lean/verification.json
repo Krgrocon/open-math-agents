@@ -1,0 +1,31 @@
+{
+  "archive": "somu-tran-six-orders-lean.zip",
+  "sha256": "c2cc6dcc48a8d5f48c54e2fd7bf8eaf6f7c02118f536d4140092ab9563aa0d2e",
+  "bytes": 233996,
+  "files": 84,
+  "module_count": 47,
+  "theorems": [
+    "PracticalPentagonal.all_positive",
+    "SomuTranFourEight.squares_all",
+    "SomuTranFourEight.octagons_all",
+    "EvenPolygon.practical_two_hexagonal",
+    "EvenPolygon.practical_two_decagonal",
+    "SomuTranHept.heptagonal",
+    "SomuTranHept.heptagonal_bounded",
+    "SomuTran14.five_orders",
+    "SomuTran14.conjecture14"
+  ],
+  "final_source_sha256": "e2d49bd7f7d0ceb956b14cb3e9503594ab459703c3cfe3dad5dfb19de9462887",
+  "prior_work_sha256": "71cc792c89c1593d2567b5457abd7d6b0d75112cad18a97c3f6e70d87784d439",
+  "fresh_extraction": true,
+  "local_objects_rebuilt": true,
+  "compiler_workers": 1,
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "replay_sha256": "3d26534e2c411e909c6b7398ab7cfa16c1491422be17b2ad401a889e72d5927c"
+}
