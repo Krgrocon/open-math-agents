@@ -1,0 +1,151 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{1em}
+\newcommand{\floor}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\dig}{\operatorname{dig}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Prime witnesses for the last two digits}\\[3pt]
+{\Large\bfseries in a variable base}\\[9pt]
+{\normalsize Krgrocon \quad$\cdot$\quad November 28, 2026}
+\end{center}
+
+For an integer $k\ge1$ and a prime $p$, put
+\[
+  \dig_p(k)=(k\bmod p)+\bigl(\floor{k/p}\bmod p\bigr).
+\]
+This is the sum of the last two digits of $k$ in base $p$, with a missing digit taken as zero.
+
+\textbf{Theorem.} For every integer $k>78$ there is an odd prime $p$ with
+$\dig_p(k)\ge p$. For every $k>192$, the prime can be chosen to satisfy
+$p>\sqrt{k}$. Both cutoffs are sharp.
+
+The first statement answers a question of Alekseyev [1]. The second proves
+Kellner's Conjecture 2(i) in [2]. Bordell\`es, Luca, Moree and Shparlinski [3]
+proved an asymptotic formula for the number of witnesses larger than $\sqrt{k}$.
+We obtain an explicit cutoff from Dusart's estimates [4] and cover the finite
+range with exact integer intervals.
+
+\section*{An integer attached to each failing prime}
+Write $x=\sqrt{k}$ and $H(t)=t+k/t$. Fix an odd prime $p>x+1$ and write
+$k=pq+r$, where $0\le r<p$. Since $k<p^2$, its last two base-$p$ digits
+are $q$ and $r$. If the prime fails the test, then $q+r\le p-1$ and
+\[
+ k=pq+r\le pq+p-1-q=(p-1)(q+1).
+\]
+Consequently the integer $z_p=p+q$ satisfies
+\[
+                 H(p-1)\le z_p\le H(p).
+\]
+The right inequality follows from $q\le k/p$.
+For $t>s\ge x$ one has
+\[
+ H(t)-H(s)=(t-s)\left(1-\frac{k}{st}\right)>0.
+\]
+Distinct odd primes differ by at least two, so their closed intervals
+$[H(p-1),H(p)]$ are disjoint. For $x+1<p\le x+h$, they are contained in
+$[2x,H(x+h)]$. This interval has length $h^2/(x+h)$. Thus at most
+$h^2/(x+h)+1$ primes in $(x+1,x+h]$ fail the test. The additional interval
+$(x,x+1]$ contains at most one integer.
+
+\newpage
+\section*{An explicit analytic cutoff}
+Suppose $x\ge65536$. Set $L=\log x$, $h=x/(2L)$ and $y=x+h$.
+Dusart's Theorem 6.9, equation (6.6), gives
+\[
+ \pi(y)\ge\frac{y}{\log y-1}\quad(y\ge5393), \qquad
+ \pi(x)\le\frac{x}{\log x-1.1}\quad(x\ge60184).
+\]
+Here $\pi(t)$ counts primes at most $t$. Using
+$\log(1+1/(2L))\le 1/(2L)$ and subtracting the two bounds gives
+\begin{align*}
+ \pi(y)-\pi(x)&\ge
+ x\left(\frac{1+1/(2L)}{L-1+1/(2L)}-\frac{1}{L-1.1}\right)\\
+ &= x\frac{2/5-21/(20L)}{(L-1+1/(2L))(L-1.1)}
+   >\frac{3x}{10L^2}.
+\end{align*}
+Indeed $L\ge16\log 2>32/3>21/2$, so the numerator is greater than $3/10$.
+Both denominator factors are positive and smaller than $L$.
+The inequality $\log 2>2/3$ follows by integrating $1/t$ on $[1,2]$ and
+applying strict convexity at the midpoint.
+
+The bound on failing primes from the preceding page, including the one
+possible discarded prime, is at most $x/(4L^2)+2$. The function
+$x/(\log x)^2$ is increasing for $\log x>2$. At $65536$ its value exceeds
+$65536/16^2=256$ because $\log 2<1$. In particular
+\[
+       \frac{3x}{10L^2}-\left(\frac{x}{4L^2}+2\right)
+       =\frac{x}{20L^2}-2>0 .
+\]
+At least one odd prime in $(x,x+h]$ therefore satisfies the desired
+inequality. This proves the stronger conclusion for $k\ge 2^{32}$.
+
+\section*{Certificates for the finite interval}
+For every odd prime $p$ and every integer $2\le b\le p$, all integers in
+\[
+             I(p,b)=\bigl[b(p-1)+1,\;bp-1\bigr]
+\]
+have the same base-$p$ quotient $b-1$. Their remainders range from
+$p-b+1$ through $p-1$. Thus their two digits sum to at least $p$,
+and $k\le bp-1<p^2$ throughout the interval.
+
+The accompanying Python 3 verifier starts at $c=193$. It chooses a row
+$(p,b)$ whose interval contains $c$, checks the row and advances to $bp$.
+The coverage check uses only the primality of $p$,
+$2\le b\le p$, and $b(p-1)+1\le c\le bp-1$. Each new $c$ is the first
+untested integer. The choice of rows affects running time only.
+
+\newpage
+\section*{Finite verification and the sharp cutoffs}
+The forward certificate has 137,520 rows and uses 6,560 distinct odd
+primes, the largest being 65,717. Its last interval reaches
+4,295,032,129, which exceeds $2^{32}-1=4,294,967,295$. The verifier
+checks each distinct modulus by integer trial division up to its square
+root, independently of the sieve used to generate the rows. A second
+calculation proceeded backwards from $2^{32}-1$ and verified the same
+required range with 142,810 blocks.
+
+For $1\le k\le192$ it suffices to test odd primes at most $k$, since a
+larger base gives digit sum $k<p$. Direct integer enumeration gives
+exactly the following failures for the unrestricted odd-prime test:
+\[
+ 1,2,3,4,6,10,11,12,15,28,29,30,36,58,60,78 .
+\]
+With the additional condition $p^2>k$, the largest failure is $192$.
+The interval certificate and the analytic bound prove both parts of the theorem.
+
+\textbf{Bernoulli polynomials.}
+For $p>\sqrt{k}$ the last two digits are all the digits of $k$.
+Thus every $k>192$ has a prime factor in the product
+$D_k^+=\prod_{p>\sqrt{k},\ s_p(k)\ge p}p$, where $s_p(k)$ is the full
+base-$p$ digit sum. By Kellner's Theorem 3 [2], this also settles his
+Conjecture 1(ii). For $n\ge1$ the derivative of the Bernoulli polynomial
+$B_n(X)$ has integral coefficients exactly at
+\[
+                    n\in\{1,2,4,6,10,12,28,30,36,60\}.
+\]
+
+\textbf{Reproduction.} Run \texttt{python verify.py} to regenerate the
+compressed certificate, check every row, and print the finite exception lists.
+Run \texttt{python verify\_backwards.py} to repeat the check from the other
+end without reading the certificate. Both use only the Python 3 standard
+library. The SHA-256 hash of the uncompressed two-column file is
+{\small\ttfamily 7b1605c61f9ae4595e66751d95e81f9d2d5f0a017f6a250e03b8ecacceaf7488}.
+This computer-assisted argument and its verification scripts were developed
+with OpenAI Codex.
+
+\section*{References}
+\small
+[1] M. Alekseyev, \href{https://mathoverflow.net/questions/499750}{Existence of an odd prime $p$ such that the sum of last two base-$p$ digits is at least $p$}, MathOverflow 499750 (2025).
+
+[2] B. C. Kellner, \href{https://cs.uwaterloo.ca/journals/JIS/VOL27/Kellner/kell2.pdf}{On the finiteness of Bernoulli polynomials whose derivative has only integral coefficients}, J. Integer Seq. 27 (2024), Article 24.2.8, Conjectures 1 and 2 and Theorem 3.
+
+[3] O. Bordell\`es, F. Luca, P. Moree and I. E. Shparlinski,
+\href{https://arxiv.org/abs/1706.09804}{Denominators of Bernoulli polynomials}, Mathematika 64 (2018).
+
+[4] P. Dusart, \href{https://arxiv.org/pdf/1002.0442}{Estimates of some functions over primes without R.H.}, arXiv:1002.0442 (2010), Theorem 6.9, equation (6.6).
+\end{document}
