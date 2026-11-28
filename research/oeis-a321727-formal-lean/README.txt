@@ -1,0 +1,4 @@
+A321727: exact remaining arithmetic for Sun's Conjecture 4.5
+
+Run python replay.py --setup to replay the 21 numerical modules. Then run python remaining.py to connect the result to the registered statement. The official catalog module contains its original placeholder; both final target-negation implications use precisely the three standard Lean axioms. The sole remaining input is the signed sum over the 97,907 hard leaves, hardTotal 608981813029 8477 17 8477 = 7941.
+Lean certifies the ordinary subtotal 57, the easy subtotal 9618 (456,409 contributing pairs), the semiprime correction 17602, the small prime sum -12 and the Hall obstruction. The C replay independently gives 7941 for the remaining subtotal. The registered problem has a complete disproof once the kernel certifies this final value.
