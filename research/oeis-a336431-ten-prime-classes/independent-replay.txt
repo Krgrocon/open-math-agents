@@ -1,0 +1,4 @@
+10 primes; 1250 real radial bands; unconditional tail from n=9765625000 on this union
+exact complement density 1166400/3212440751; covered density 3211274351/3212440751 = 99.963691159140%
+all 39 published singleton inputs belong to the certified union
+{"covered_density": "3211274351/3212440751", "excluded_density": "1166400/3212440751", "interval_jumps": 301751, "primes": [3, 7, 11, 13, 17, 19, 23, 29, 31, 37]}
