@@ -1,0 +1,1145 @@
+{
+  "leading4": {
+    "prefix": "4",
+    "nonzero_cap": 20,
+    "counts": {
+      "visited": 1473757,
+      "max_depth": 54
+    },
+    "solutions": []
+  },
+  "max_second_position": 36,
+  "short_prefixes": [
+    {
+      "prefix": "11",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 2
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "14",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 2
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "17",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 2
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "101",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 3
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "104",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 3
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1070",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 4
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1074",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 4
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1077",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 4
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 4
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 4
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 213,
+        "max_depth": 14
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 5
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 5
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 641,
+        "max_depth": 22
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 6
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 6
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 885,
+        "max_depth": 25
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 7
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 7
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1133,
+        "max_depth": 29
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 8
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 8
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1689,
+        "max_depth": 34
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 9
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 9
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 2469,
+        "max_depth": 39
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 10
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 10
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 3585,
+        "max_depth": 44
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 11
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 11
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 5025,
+        "max_depth": 49
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 12
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 12
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 6969,
+        "max_depth": 54
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 13
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 13
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 9429,
+        "max_depth": 59
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 14
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 14
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 12621,
+        "max_depth": 64
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 15
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 15
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 16601,
+        "max_depth": 69
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 16
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 16
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 21637,
+        "max_depth": 74
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 17
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 17
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 27845,
+        "max_depth": 79
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 18
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 18
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 35561,
+        "max_depth": 84
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 19
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 19
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 44977,
+        "max_depth": 89
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 20
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 20
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 56513,
+        "max_depth": 94
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 21
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 21
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 70453,
+        "max_depth": 99
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 22
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 22
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 87317,
+        "max_depth": 104
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 23
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 23
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 107497,
+        "max_depth": 109
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 24
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 24
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 131629,
+        "max_depth": 114
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 25
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 25
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 160229,
+        "max_depth": 119
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 26
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 26
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 194065,
+        "max_depth": 124
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 27
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 27
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 233793,
+        "max_depth": 129
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 28
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 28
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 280329,
+        "max_depth": 134
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 29
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 29
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 334485,
+        "max_depth": 139
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 30
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 30
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 397341,
+        "max_depth": 144
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 31
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 31
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 469881,
+        "max_depth": 149
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 32
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 32
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 553365,
+        "max_depth": 154
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 33
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 33
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 648965,
+        "max_depth": 159
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 34
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 34
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 758137,
+        "max_depth": 164
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 35
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 35
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10000000000000000000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 882257,
+        "max_depth": 169
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 36
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 36
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "100000000000000000000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1022993,
+        "max_depth": 174
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000000000000000000001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 37
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000000000000000000004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 37
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1000000000000000000000000000000000007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1181941,
+        "max_depth": 179
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10711",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 21,
+        "max_depth": 9
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10714",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 5
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10717",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 5
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "107101",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 85,
+        "max_depth": 14
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "107104",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 21,
+        "max_depth": 10
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "107107",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 6
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1071001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 53,
+        "max_depth": 12
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1071004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 7
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "1071007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 7
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10710001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 8
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10710004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 8
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "10710007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 8
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "107100001",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 9
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "107100004",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 25,
+        "max_depth": 13
+      },
+      "solutions": []
+    },
+    {
+      "prefix": "107100007",
+      "nonzero_cap": 7,
+      "counts": {
+        "visited": 1,
+        "max_depth": 9
+      },
+      "solutions": []
+    }
+  ],
+  "long_1071": {
+    "prefixes": 27,
+    "terminal_mantissas": [
+      47017
+    ]
+  }
+}
