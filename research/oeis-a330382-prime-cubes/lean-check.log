@@ -1,0 +1,18 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Complete.lean:700:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Complete.lean:699:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Complete.lean:711:58: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'PrimeCubeCriterion.passes_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeCubeCriterion.excluded_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeCubeCriterion.prime_cubes' depends on axioms: [propext, Classical.choice, Quot.sound]
