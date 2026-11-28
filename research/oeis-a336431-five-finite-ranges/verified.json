@@ -1,0 +1,30 @@
+{
+  "intervals": [
+    [
+      10000000001,
+      17015625000
+    ],
+    [
+      39062500000,
+      68062500000
+    ],
+    [
+      156250000000,
+      272250000000
+    ],
+    [
+      35645440000000,
+      35796640000000
+    ],
+    [
+      142581760000000,
+      143186560000000
+    ]
+  ],
+  "integers": 908015625004,
+  "theorem": "HeptagonalAnnulus.Joined.StackExample.five_ranges",
+  "modules": 304,
+  "archive": "a336431-five-finite-ranges-lean.zip",
+  "sha256": "daf69e444d1791bbc1dfcb466918c2b22c13d447a477f560bb7e999f2e67ef6e",
+  "bytes": 903946
+}
