@@ -1,0 +1,67 @@
+name: Sun's exact singleton count and 1,232 remaining intervals
+on:
+  push:
+    branches: [research/oeis-a336431-through-2835562499999-lean-e38c7315f948]
+permissions:
+  contents: read
+jobs:
+  combined:
+    if: github.repository == 'Krgrocon/open-math-agents'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 345
+    env:
+      INSTALL: /mnt/heptagonal
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: research/oeis-a336431-through-2835562499999-lean
+      - name: Authenticate and extract all proof sources
+        run: |
+          set -euo pipefail
+          sudo mkdir -p "$INSTALL"
+          sudo chown "$(id -u):$(id -g)" "$INSTALL"
+          echo "e38c7315f9487134e838f603cbbf87069935101af51613492ec44d818031faa7  research/oeis-a336431-through-2835562499999-lean/a336431-original-through-2835562499999-lean.zip" | sha256sum -c
+          python3 -m zipfile -e research/oeis-a336431-through-2835562499999-lean/a336431-original-through-2835562499999-lean.zip "$INSTALL/proof"
+      - name: Install the pinned Lean release and fetch the locked Mathlib cache
+        run: |
+          set -euo pipefail
+          cd "$INSTALL"
+          curl -fLsS --retry 3 https://github.com/leanprover/lean4/releases/download/v4.33.1/lean-4.33.1-linux.tar.zst -o lean.tar.zst
+          echo "890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235  lean.tar.zst" | sha256sum -c
+          tar --zstd -xf lean.tar.zst
+          export PATH="$INSTALL/lean-4.33.1-linux/bin:$PATH"
+          echo "$INSTALL/lean-4.33.1-linux/bin" >> "$GITHUB_PATH"
+          git init -q fc
+          git -C fc fetch --depth 1 https://github.com/google-deepmind/formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+          git -C fc checkout -q FETCH_HEAD
+          cd fc
+          for retry in 1 2 3; do lake exe cache get && exit 0; sleep 3; done
+          exit 1
+      - name: Verify all 865 sources and the six root conclusions
+        run: |
+          set -euo pipefail
+          cd "$INSTALL/proof"
+          python3 -I -B replay.py --cache-project "$INSTALL/fc" --lean "$INSTALL/lean-4.33.1-linux/bin/lean" --save-objects "$INSTALL/objects" | tee "$GITHUB_WORKSPACE/kernel.log"
+          grep -F "Rebuilt 865 local Lean modules in isolation." "$GITHUB_WORKSPACE/kernel.log"
+      - name: Retain accepted kernel objects for future extensions
+        if: always()
+        run: |
+          if test -f "$INSTALL/objects/passed.txt"; then
+            python3 "$INSTALL/proof/object_archive.py" "$INSTALL/objects" "$GITHUB_WORKSPACE/checked-objects.zip"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: combined-evidence
+          path: kernel.log
+          if-no-files-found: warn
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: combined-objects
+          path: checked-objects.zip
+          if-no-files-found: warn
+          compression-level: 0
+          retention-days: 14
