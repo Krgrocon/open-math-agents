@@ -1,0 +1,105 @@
+{
+  "start": 752708,
+  "base_endpoint": 18817724,
+  "small_index_max": 64,
+  "small_heptagonal_max": 10144,
+  "rows": [
+    {
+      "a": 3,
+      "b": 1,
+      "c": 17,
+      "G": 109,
+      "start": 752708,
+      "end": 1101600,
+      "phases": 16,
+      "small_modulus": 136
+    },
+    {
+      "a": 2,
+      "b": 1,
+      "c": 41,
+      "G": 123,
+      "start": 955708,
+      "end": 1446480,
+      "phases": 20,
+      "small_modulus": 164
+    },
+    {
+      "a": 4,
+      "b": 1,
+      "c": 13,
+      "G": 151,
+      "start": 1435208,
+      "end": 2708160,
+      "phases": 8,
+      "small_modulus": 208
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "c": 13,
+      "G": 41,
+      "start": 2636708,
+      "end": 3949400,
+      "phases": 4,
+      "small_modulus": 52
+    },
+    {
+      "a": 3,
+      "b": 1,
+      "c": 37,
+      "G": 225,
+      "start": 3174208,
+      "end": 5061600,
+      "phases": 36,
+      "small_modulus": 296
+    },
+    {
+      "a": 2,
+      "b": 2,
+      "c": 17,
+      "G": 51,
+      "start": 4074208,
+      "end": 6640200,
+      "phases": 16,
+      "small_modulus": 68
+    },
+    {
+      "a": 5,
+      "b": 1,
+      "c": 13,
+      "G": 299,
+      "start": 5597708,
+      "end": 11007360,
+      "phases": 16,
+      "small_modulus": 416
+    },
+    {
+      "a": 3,
+      "b": 2,
+      "c": 13,
+      "G": 79,
+      "start": 9761708,
+      "end": 16926000,
+      "phases": 4,
+      "small_modulus": 104
+    },
+    {
+      "a": 4,
+      "b": 1,
+      "c": 41,
+      "G": 480,
+      "start": 14410145,
+      "end": 25623360,
+      "phases": 40,
+      "small_modulus": 656
+    }
+  ],
+  "finite": {
+    "positive_integers": 752708,
+    "practical_values": 1758,
+    "large_index_count": 550,
+    "last_small_index": 8,
+    "missing_after_one": 211391
+  }
+}

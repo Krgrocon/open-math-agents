@@ -1,0 +1,104 @@
+{
+  "4": {
+    "finite": {
+      "threshold": 127637,
+      "practical_cores": 82,
+      "certified_practical_numbers": 11330,
+      "one_summand_missing": 23909,
+      "first_indices": 358,
+      "second_indices": 10,
+      "covered_positive": 127637,
+      "practical_bitmap_sha256": "42bf30941671df4489b9c0c9df9389835823ac4bbd084c9f3427151f47aa5b34"
+    },
+    "dilation": 5,
+    "rows": [
+      {
+        "q": 13,
+        "M": 390,
+        "G": 10,
+        "maximum_j": 194,
+        "maximum_k": 300,
+        "lower": 127637,
+        "upper": 393510
+      },
+      {
+        "q": 17,
+        "M": 510,
+        "G": 12,
+        "maximum_j": 254,
+        "maximum_k": 360,
+        "lower": 194117,
+        "upper": 661470
+      },
+      {
+        "q": 29,
+        "M": 870,
+        "G": 19,
+        "maximum_j": 434,
+        "maximum_k": 570,
+        "lower": 513257,
+        "upper": 1880070
+      },
+      {
+        "q": 53,
+        "M": 1590,
+        "G": 33,
+        "maximum_j": 794,
+        "maximum_k": 990,
+        "lower": 1610537,
+        "upper": 6183510
+      }
+    ]
+  },
+  "8": {
+    "finite": {
+      "threshold": 1036621,
+      "practical_cores": 200,
+      "certified_practical_numbers": 74041,
+      "one_summand_missing": 700,
+      "first_indices": 589,
+      "second_indices": 4,
+      "covered_positive": 1036621,
+      "practical_bitmap_sha256": "bc2a072ac6cba4a9445b2975d08741f8caf7451dca7884f80b678566efa5c118"
+    },
+    "dilation": 3,
+    "rows": [
+      {
+        "q": 29,
+        "M": 870,
+        "G": 19,
+        "maximum_j": 144,
+        "maximum_k": 570,
+        "lower": 1036621,
+        "upper": 1880070
+      },
+      {
+        "q": 41,
+        "M": 1230,
+        "G": 25,
+        "maximum_j": 204,
+        "maximum_k": 750,
+        "lower": 1811941,
+        "upper": 3720750
+      },
+      {
+        "q": 53,
+        "M": 1590,
+        "G": 33,
+        "maximum_j": 264,
+        "maximum_k": 990,
+        "lower": 3148861,
+        "upper": 6183510
+      },
+      {
+        "q": 73,
+        "M": 2190,
+        "G": 41,
+        "maximum_j": 364,
+        "maximum_k": 1230,
+        "lower": 4935461,
+        "upper": 11670510
+      }
+    ]
+  }
+}
