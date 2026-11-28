@@ -1,0 +1,30 @@
+name: Verify Sun heptagonal arithmetic routes
+on:
+  push:
+    branches: ['replay/a336431-routes-1219733cb869e516']
+permissions:
+  contents: read
+jobs:
+  arithmetic:
+    if: github.repository == 'Krgrocon/open-math-agents'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/heptagonal-arithmetic
+            research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI
+      - uses: ./research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI
+      - run: python3 research/heptagonal-arithmetic/run_routes.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: signed-arithmetic-shard
+          path: |
+            research/heptagonal-arithmetic/checked-cache.zip
+            research/heptagonal-arithmetic/verdict.json
+          if-no-files-found: warn
+          retention-days: 14
+          compression-level: 0
