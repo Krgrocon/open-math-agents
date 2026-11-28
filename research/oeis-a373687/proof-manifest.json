@@ -1,0 +1,18 @@
+{
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "root_module": "Theorem",
+  "theorem": "PracticalPentagonal.all_positive",
+  "modules": [
+    "PracticalComplements.Defs",
+    "PracticalComplements.Prefix",
+    "PracticalComplements.Core",
+    "PentagonalLifting",
+    "FiniteCover",
+    "LocalWitness",
+    "RowWitness",
+    "ScaleCover",
+    "FiniteCertified",
+    "Theorem"
+  ]
+}
