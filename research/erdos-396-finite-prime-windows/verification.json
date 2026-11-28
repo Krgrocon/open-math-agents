@@ -1,0 +1,66 @@
+{
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "registered_reduction": "Erdos396.erdos_396.R1.H2.R1.H2.R1.H2",
+  "scope": "All primes up to any fixed bound and any prescribed finite prime family.",
+  "sources": {
+    "Prescribed.lean": {
+      "sha256": "76563705d10a2f839742f3df1a5f9abf6787642ab194c653ff4d89b3cb7f848a",
+      "axiom_log": [
+        "'PrescribedCarries396.prescribed_local' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "kernel_run": {
+        "file": "Prescribed.lean",
+        "seconds": 11.78,
+        "returncode": 0,
+        "peak_working_set_bytes": 1039163392,
+        "peak_commit_bytes": 2295230464,
+        "lane": "regular-light"
+      }
+    },
+    "Simultaneous.lean": {
+      "sha256": "8bdafe5421e954b30607b1cd1584fde642db5f61a9094c0331f2cfcbe9ac08f9",
+      "axiom_log": [
+        "'PrescribedCarries396.registered_finite' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "kernel_run": {
+        "file": "Simultaneous.lean",
+        "seconds": 10.28,
+        "returncode": 0,
+        "peak_working_set_bytes": 1071136768,
+        "peak_commit_bytes": 2342170624,
+        "lane": "extra-light"
+      }
+    },
+    "FiniteWindow.lean": {
+      "sha256": "4bc30bc64b18401f261b14199016854099fdddcc7f864eb1dd74f2fcb8c16488",
+      "axiom_log": [
+        "'PrescribedCarries396.finite_prime_window' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "kernel_run": {
+        "file": "FiniteWindow.lean",
+        "seconds": 10.53,
+        "returncode": 0,
+        "peak_working_set_bytes": 1053904896,
+        "peak_commit_bytes": 2295050240,
+        "lane": "extra-light"
+      }
+    },
+    "CarryWindow396.lean": {
+      "sha256": "68b583942632fee640c48571ee90285979b2d4bb272a03e22c55f2a691c43eff",
+      "axiom_log": [
+        "'PrescribedCarries396.prescribed_local' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'PrescribedCarries396.registered_finite' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'PrescribedCarries396.finite_prime_window' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "kernel_run": {
+        "file": "CarryWindow396.lean",
+        "seconds": 11.78,
+        "returncode": 0,
+        "peak_working_set_bytes": 1091678208,
+        "peak_commit_bytes": 2347864064,
+        "lane": "extra-light"
+      }
+    }
+  }
+}
