@@ -1,0 +1,2 @@
+'SunPrimePermutation.disproof_of_one_exact_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SunPrimePermutation.disproof_of_leaf_totals' depends on axioms: [propext, Classical.choice, Quot.sound]
