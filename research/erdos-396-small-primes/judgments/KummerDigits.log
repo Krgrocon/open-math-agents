@@ -1,0 +1,3 @@
+'Erdos396SmallPrimes.kummer_residue_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396SmallPrimes.no_carry_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396SmallPrimes.digit_lt_half' depends on axioms: [propext, Classical.choice, Quot.sound]

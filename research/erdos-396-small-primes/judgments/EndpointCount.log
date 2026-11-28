@@ -1,0 +1,2 @@
+'Erdos396SmallPrimes.centralBinom_endpoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396SmallPrimes.shifted_simple_obstruction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
