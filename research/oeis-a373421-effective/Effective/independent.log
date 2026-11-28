@@ -1,0 +1,10 @@
+Direct ordinary-pentagonal enumeration checked 117 local root gaps
+p=5: 512 CRT-root signatures passed
+p=7: 43008 CRT-root signatures passed
+p=11,q=13: all discriminant-root pairs passed
+p=11,q=17: all discriminant-root pairs passed
+p=11,q=19: all discriminant-root pairs passed
+p=11,q=23: all discriminant-root pairs passed
+p=13,q=17: all discriminant-root pairs passed
+p=13,q=19: all discriminant-root pairs passed
+Complement density 5092056/37182145; exact exceptions within union [10, 15, 22, 27, 103, 114, 244, 494]

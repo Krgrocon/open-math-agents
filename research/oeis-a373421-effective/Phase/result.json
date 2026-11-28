@@ -1,0 +1,47 @@
+{
+  "n": 10609425251,
+  "pentagonal_index": 84101,
+  "ordinary_indices_checked": 84101,
+  "second_branch_exponent_pairs": 198,
+  "pairs_with_index": 89,
+  "minimum_ratio": "4843/3851",
+  "minimizing_index": 64418,
+  "smooth_divisor": 39366,
+  "divisor_sum": 88572,
+  "remainder": 4384939374,
+  "representation": {
+    "index": 2,
+    "practical_remainder": 10609425246,
+    "factorization": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        17,
+        2
+      ],
+      [
+        97,
+        1
+      ],
+      [
+        9011,
+        1
+      ]
+    ],
+    "row_with_extra_prime_5": {
+      "index": 25126,
+      "M": 163840,
+      "multiplier": 58975
+    }
+  }
+}
