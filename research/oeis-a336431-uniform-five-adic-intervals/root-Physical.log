@@ -1,0 +1,25 @@
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Physical.lean:15:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Physical.lean:16:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Physical.lean:20:55: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Physical.lean:21:55: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Physical.lean:25:56: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Physical.lean:26:56: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Physical.lean:30:55: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Physical.lean:31:55: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LaterCells.Oct8.physical' depends on axioms: [propext, Classical.choice, Quot.sound]

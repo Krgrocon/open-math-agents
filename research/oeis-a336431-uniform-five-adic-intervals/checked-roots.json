@@ -1,0 +1,24 @@
+{
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "source_modules": 67,
+  "roots": [
+    {
+      "theorem": "HeptagonalAnnulus.Joined.LaterCells.Oct8.physical",
+      "source": "Physical.lean",
+      "sha256": "cd63813cf4db53ff1d057d2d5272142bcf8dd60fdb176f504f7efb80c1889453",
+      "compiler_log_sha256": "2b2615abce21c39cf034f46b16c813331dbf2f3fdc6f588a5686a213a5051fcf"
+    },
+    {
+      "theorem": "HeptagonalAnnulus.Joined.LaterCells.Uniform.every_octave",
+      "source": "Uniform/Theorem.lean",
+      "sha256": "2404e342989dd774e8ac5690e9637538fcf46c95f1286d4d9607016116711846",
+      "compiler_log_sha256": "2f2dfc499b475d854a844436f3ea09ae9c664af174f38559d18b35b12b0d4fe4"
+    }
+  ],
+  "package_sha256": "58ed3cd29413c65da4d64783132bfbd72ef8c657286b070a55387d1ddd36f1f6",
+  "kernel_status": "Both public roots recompiled independently from extracted sources against the pinned external dependencies and SHA-256 audited prerequisite objects.",
+  "fresh_transitive_source_replay": "Pending. All 67 modules are being compiled from the source in an isolated initially empty local object directory.",
+  "arithmetic_sha256": "b3ad548a700326c510b8cdf64d2b91c808a5a2762f7cbd5d8b369b4ad8086cf8",
+  "environment_sha256": "92d90534304897894f60ae3efa8da3f39d8d9a6d0793e7d5e4c7addb03995d99"
+}

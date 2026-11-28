@@ -1,0 +1,158 @@
+'HeptagonalAnnulus.Joined.LaterCells.Uniform.mark0' does not depend on any axioms
+'HeptagonalAnnulus.Joined.Depth.UniBand64000_64200.bank_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HeptagonalAnnulus.Joined.LaterCells.Uniform.valid1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptagonalAnnulus.Joined.Depth.UniBand102400_102720.bank_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HeptagonalAnnulus.Joined.LaterCells.Uniform.valid2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptagonalAnnulus.Joined.Depth.UniBand81920_82176.bank_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HeptagonalAnnulus.Joined.LaterCells.Uniform.valid3' depends on axioms: [propext, Classical.choice, Quot.sound]
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:359:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:362:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:365:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:378:37: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:380:80: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:382:80: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:422:37: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:378:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:380:80: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:382:80: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:422:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:372:43: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:374:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:380:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:380:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:380:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:382:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:382:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:382:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:392:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:394:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:394:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:394:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:394:76: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:396:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:396:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:396:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:396:76: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:404:57: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:407:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:409:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:409:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:409:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:409:76: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:411:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:411:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:411:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:411:76: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:419:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:424:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:424:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:424:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:424:76: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:426:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:426:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:426:63: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:426:76: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+CatalogTriage\A336431\Closure\JoinedLean\LaterCells\Uniform\Theorem.lean:434:61: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LaterCells.Uniform.every_octave' depends on axioms: [propext, Classical.choice, Quot.sound]

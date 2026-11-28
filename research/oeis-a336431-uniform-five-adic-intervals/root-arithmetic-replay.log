@@ -1,0 +1,65 @@
+{
+  "lower": 1048576000000000,
+  "upper": 1055139840000000,
+  "counts": [
+    {
+      "source": "projected",
+      "stage": 0,
+      "zero_holes": 16,
+      "one_holes": 661,
+      "checkpoint_rows": 2
+    },
+    {
+      "source": "projected",
+      "stage": 1,
+      "zero_holes": 13,
+      "one_holes": 11,
+      "checkpoint_rows": 2
+    },
+    {
+      "source": "projected",
+      "stage": 2,
+      "zero_holes": 13,
+      "one_holes": 9,
+      "checkpoint_rows": 4
+    },
+    {
+      "source": "projected",
+      "stage": 3,
+      "zero_holes": 22,
+      "one_holes": 28,
+      "checkpoint_rows": 0
+    },
+    {
+      "source": "original",
+      "stage": 0,
+      "zero_holes": 16,
+      "one_holes": 661,
+      "checkpoint_rows": 2
+    },
+    {
+      "source": "original",
+      "stage": 1,
+      "zero_holes": 56,
+      "one_holes": 1789,
+      "checkpoint_rows": 2
+    },
+    {
+      "source": "original",
+      "stage": 2,
+      "zero_holes": 48,
+      "one_holes": 1513,
+      "checkpoint_rows": 4
+    },
+    {
+      "source": "original",
+      "stage": 3,
+      "zero_holes": 40,
+      "one_holes": 1104,
+      "checkpoint_rows": 0
+    }
+  ]
+}
+Uniform original banks verified: 20, 40, 160, 0 distinct segments.
+Uniform projected banks verified: 20, 40, 160, 0 distinct segments.
+Arithmetic certificates passed.
