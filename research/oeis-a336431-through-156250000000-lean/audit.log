@@ -1,0 +1,121 @@
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:16:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:17:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LowOctaves.S21.rawPhysical0' depends on axioms: [propext, Classical.choice, Quot.sound]
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:29:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:30:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LowOctaves.S21.rawPhysical1' depends on axioms: [propext, Classical.choice, Quot.sound]
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:46:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:47:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LowOctaves.S22.rawPhysical0' depends on axioms: [propext, Classical.choice, Quot.sound]
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:59:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:60:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LowOctaves.S22.rawPhysical1' depends on axioms: [propext, Classical.choice, Quot.sound]
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:76:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:77:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LowOctaves.S23.rawPhysical0' depends on axioms: [propext, Classical.choice, Quot.sound]
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:89:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:90:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LowOctaves.S23.rawPhysical1' depends on axioms: [propext, Classical.choice, Quot.sound]
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:106:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:107:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LowOctaves.S24.rawPhysical0' depends on axioms: [propext, Classical.choice, Quot.sound]
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:119:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:120:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LowOctaves.S24.rawPhysical1' depends on axioms: [propext, Classical.choice, Quot.sound]
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:136:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:137:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LowOctaves.S25.rawPhysical0' depends on axioms: [propext, Classical.choice, Quot.sound]
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:149:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:150:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LowOctaves.S25.rawPhysical1' depends on axioms: [propext, Classical.choice, Quot.sound]
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:166:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:167:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LowOctaves.S26.rawPhysical0' depends on axioms: [propext, Classical.choice, Quot.sound]
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:179:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:180:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LowOctaves.S26.rawPhysical1' depends on axioms: [propext, Classical.choice, Quot.sound]
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:196:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:197:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LowOctaves.S27.rawPhysical0' depends on axioms: [propext, Classical.choice, Quot.sound]
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:209:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:210:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LowOctaves.S27.rawPhysical1' depends on axioms: [propext, Classical.choice, Quot.sound]
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:226:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:227:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LowOctaves.S28.rawPhysical0' depends on axioms: [propext, Classical.choice, Quot.sound]
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:239:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+SunPrimeRaceEasy\Compact\..\..\CatalogTriage\A336431\Closure\JoinedLean\LowRaw\Link21.lean:240:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'HeptagonalAnnulus.Joined.LowOctaves.S28.rawPhysical1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptagonalAnnulus.Joined.LowOctaves.Through28.scale0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptagonalAnnulus.Joined.LowOctaves.Through28.scale1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptagonalAnnulus.Joined.LowOctaves.Through28.both_octaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HeptagonalAnnulus.Joined.LowOctaves.Through28.exact_from_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HeptagonalAnnulus.Joined.LowOctaves.Through28.singleton_inputs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

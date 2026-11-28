@@ -1,0 +1,1157 @@
+{
+  "theorem": "HeptagonalAnnulus.Joined.LowOctaves.Through28.both_octaves",
+  "entry": "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Link21",
+  "closed_interval": [
+    10000000001,
+    156250000000
+  ],
+  "number_of_inputs": 146250000000,
+  "finite_pieces": [
+    [
+      10000000001,
+      10400625000
+    ],
+    [
+      10400625000,
+      11055625000
+    ],
+    [
+      11055625000,
+      11730625000
+    ],
+    [
+      11730625000,
+      12425625000
+    ],
+    [
+      12425625000,
+      13140625000
+    ],
+    [
+      13140625000,
+      13875625000
+    ],
+    [
+      13875625000,
+      15405625000
+    ],
+    [
+      15405625000,
+      16200625000
+    ],
+    [
+      16200625000,
+      17015625000
+    ],
+    [
+      17015625000,
+      17850625000
+    ],
+    [
+      17850625000,
+      18275625000
+    ],
+    [
+      18275625000,
+      18705625000
+    ],
+    [
+      18705625000,
+      19580625000
+    ],
+    [
+      19580625000,
+      20475625000
+    ],
+    [
+      20475625000,
+      21390625000
+    ],
+    [
+      21390625000,
+      22325625000
+    ],
+    [
+      22325625000,
+      23280625000
+    ],
+    [
+      23280625000,
+      24255625000
+    ],
+    [
+      24255625000,
+      24750625000
+    ],
+    [
+      24750625000,
+      25250625000
+    ],
+    [
+      25250625000,
+      26265625000
+    ],
+    [
+      26265625000,
+      27300625000
+    ],
+    [
+      27300625000,
+      28355625000
+    ],
+    [
+      28355625000,
+      29430625000
+    ],
+    [
+      29430625000,
+      30525625000
+    ],
+    [
+      30525625000,
+      32775625000
+    ],
+    [
+      32775625000,
+      35105625000
+    ],
+    [
+      35105625000,
+      37057656250
+    ],
+    [
+      37057656250,
+      39062500000
+    ],
+    [
+      39062500000,
+      41602500000
+    ],
+    [
+      41602500000,
+      44222500000
+    ],
+    [
+      44222500000,
+      46922500000
+    ],
+    [
+      46922500000,
+      49702500000
+    ],
+    [
+      49702500000,
+      52562500000
+    ],
+    [
+      52562500000,
+      55502500000
+    ],
+    [
+      55502500000,
+      61622500000
+    ],
+    [
+      61622500000,
+      64802500000
+    ],
+    [
+      64802500000,
+      68062500000
+    ],
+    [
+      68062500000,
+      71402500000
+    ],
+    [
+      71402500000,
+      73102500000
+    ],
+    [
+      73102500000,
+      74822500000
+    ],
+    [
+      74822500000,
+      78322500000
+    ],
+    [
+      78322500000,
+      81902500000
+    ],
+    [
+      81902500000,
+      85562500000
+    ],
+    [
+      85562500000,
+      89302500000
+    ],
+    [
+      89302500000,
+      93122500000
+    ],
+    [
+      93122500000,
+      97022500000
+    ],
+    [
+      97022500000,
+      99002500000
+    ],
+    [
+      99002500000,
+      101002500000
+    ],
+    [
+      101002500000,
+      105062500000
+    ],
+    [
+      105062500000,
+      109202500000
+    ],
+    [
+      109202500000,
+      113422500000
+    ],
+    [
+      113422500000,
+      117722500000
+    ],
+    [
+      117722500000,
+      122102500000
+    ],
+    [
+      122102500000,
+      131102500000
+    ],
+    [
+      131102500000,
+      140422500000
+    ],
+    [
+      140422500000,
+      148230625000
+    ],
+    [
+      148230625000,
+      156250000000
+    ]
+  ],
+  "audit": "'HeptagonalAnnulus.Joined.LowOctaves.Through28.both_octaves' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "emitted_olean_sha256": "1522acdf7100140bc2a157e254cc4d5d66a21732f2bd6292d2ff293860bd1ce6",
+  "original_theorem": "HeptagonalAnnulus.Joined.LowOctaves.Through28.exact_from_one",
+  "original_interval": [
+    1,
+    156250000000
+  ],
+  "singleton_count": 39,
+  "singleton_count_theorem": "HeptagonalAnnulus.Joined.LowOctaves.Through28.singleton_inputs",
+  "audits": {
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Link21": "'HeptagonalAnnulus.Joined.LowOctaves.Through28.both_octaves' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "extra_audits": {
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Link21": [
+      "'HeptagonalAnnulus.Joined.LowOctaves.Through28.exact_from_one' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'HeptagonalAnnulus.Joined.LowOctaves.Through28.singleton_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "modules": {
+    "CatalogTriage.A336431.Closure.JoinedLean.HighBatch.Core.Arithmetic": "2bf03740d1b4106928062b23b1c4d9a9582e4d888ae642a077af72b4ce937722",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Core": "8aa6c153e24bb3f8d79e80b7722a5cffe222274a51ebb074c59eeea3859d3c3a",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Buckets": "c60e174a167ccf32d6a03c9d32e1eb0a3c654667b7528d34be117f6427f7e38b",
+    "CatalogTriage.A336431.Closure.JoinedLean.LiftGeometry": "b41ef99946bd2a9c887b6d5b78083c186dc5cb40b2a36fc24a065397d8287731",
+    "CatalogTriage.A336431.Closure.JoinedLean.FastClips": "e8febffe4553db232d88abf7344c3d29eaff9654b443370b706d9dd495d23efd",
+    "CatalogTriage.A336431.Closure.JoinedLean.Strip": "b8260c04ab4f5132bddf9da7bedd72ce558b3d0d55da181faab5817ef0a604f5",
+    "CatalogTriage.A336431.Closure.JoinedLean.IndexedGeometry": "a6bce6684bb160466bca8f5dc290ec5d965d26b7bbec9c504143af6485294a46",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.BucketSound": "35eca5144e4111b22da653ab1497c52a128df7e4d845f1c65310576c4fbe99e3",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Bucket21": "0e05054901b85a8a0bea97763c6ea8e0a3b5687a709ea54cfb5366cd56dc9691",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Bucket22": "1fc2e366544b1a031a9383979fa44d057cc87a7e79f952ff6f007c53b724859c",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Bucket23": "0857b47df2516648ed8d9ee059d827712dea42a9b4b02e1e3579b77e77e4e100",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Bucket24": "69c9c5d5b23df5f44b261ba76e14d0e64d5b8f81af7eb7cb14c6a41a0d9eaa23",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Bucket25": "c7fafff98103dfe61b39003d0e059b12c9959cdab84e16dfbb67e8caa883cc4f",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Bucket26": "5305784c9045413f3d8d9a77bb5d274c279c4098348f066d5522f24e0d0177b1",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Bucket27": "f799b9a1159c641875a69b453ddc3091d8a4c273ff10ea7e1df2b853ec9a3021",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Bucket28": "35b36e6b0cf39d90294eda3abefbcadcb79f9a6222b5cb6235e6e38f303eabfb",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Group21": "49f50f4218ff434707fc595a56fa4bf5e8229afc490edc58500c22f8b33bd66e",
+    "CatalogTriage.A336431.Closure.UniversalTail.Arc": "0673feae91ab08146591353793cdb8769eb2c68f059898c5aa09844f61004dba",
+    "PracticalComplements.Defs": "48d81c008409476836f55af6817bd4d8028286e5efd69b057cf1b247ea407d03",
+    "PracticalComplements.Prefix": "41ee53dca908efad3cbf3b7165df613cd3ed185e9ce3694c0473110eb9c48508",
+    "PracticalComplements.Core": "2efca199e0dab8e0a082d5776a7c79dbd27510be849597c62d40479d1390ee36",
+    "CatalogTriage.A373687.PentagonalLifting": "0eeceda80942ef06b8df2c6cb721f3db4695de540c78854cffdfa8bda903c627",
+    "CatalogTriage.A336431.Closure.Lean.AnnulusCore": "d3f0f1aa7a3665dbca3deed777cffdea7ba3a9e666345f10eefb044cd784cde4",
+    "CatalogTriage.A336431.Closure.Lean.AnnulusRoots": "2f5307de916adea591e750e60b4d3d6cb3d0bea44646a66b576da0d76608f665",
+    "CatalogTriage.A336431.Closure.UniversalTail.Arithmetic": "93e715526a2ea1f8d6b8df2c5835707fb992545cf48e60a61aea59c87066b276",
+    "CatalogTriage.A336431.Closure.JoinedLean.Capacity": "87994c54ba0e8db525e918a4d3565a52fc85c903c409bb2fcfb9b8609d4d3336",
+    "CatalogTriage.A336431.Closure.JoinedLean.Roots": "053a95938b536338b30377d25317749f404cc7532d24448989938c3577897d7b",
+    "CatalogTriage.A336431.Closure.Lean.Eventual": "9802d119212e25cc5ffc9630f63d846955277201e9f99360f37d37834ee8fc81",
+    "CatalogTriage.A336431.Closure.JoinedLean.Elimination": "51324bf775e10100d70ad837d9f59c14f9385909eb30d876652562b158e1aed1",
+    "CatalogTriage.A336431.Closure.JoinedLean.Bank": "c6134348a068f772e9199fee3da1089ebce75451aca8c8dfe954de6a10298b8e",
+    "CatalogTriage.A336431.Closure.JoinedLean.Repairs": "56ef37e614d9fb2ec0cb0cb1d718b2748410a32c4182b0eb6fd1ed8c3a251116",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Filter": "3c135932d64dab05b6d8148d95c0e1a51c48fc2e33e7798a80fd3336a7ca5033",
+    "CatalogTriage.A336431.Closure.PrimeFormal.PrimeMask": "07b914b8e81aad3de5ef5eb280c8516b8b83e157679a514c2873336c2ac22ca5",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRepairs": "a85e31ec86059b2974db4e93a1a1100a52b2d76e1b295a308549fabb9820f00e",
+    "CatalogTriage.A336431.Closure.JoinedLean.Progressions": "dc39e32fba6b3243706b43459a57970a66d6a8c48c5a5c78bcf513be1aaa9cc4",
+    "CatalogTriage.A336431.Closure.JoinedLean.InitialRows": "352712e54c31237408ca3e0a080222d0aebe69bc611349de620179c8ee6041d2",
+    "CatalogTriage.A336431.Closure.JoinedLean.LiftRows": "668798319ece887c97073cbcad5ad0b48a9121da6e427a8ecedd8f1fdab7ff50",
+    "CatalogTriage.A336431.Closure.JoinedLean.FastLift": "e1b287b914caadf4125ea7beaf664301bdee845f914756b0086ba1b133bb2903",
+    "CatalogTriage.A336431.Closure.JoinedLean.DepthTape": "3ca3e9c4d8ba67598f7b0da4da2ccd6c9112dd8cae9fef95e4a094012b428cc2",
+    "CatalogTriage.A336431.Closure.JoinedLean.HoleList": "f16fa80e80153910b3592af54827f1124dfd16f6542ceec6b938e53dac3ca859",
+    "CatalogTriage.A336431.Closure.JoinedLean.BankRows": "64965d200fcaa6037a9e66c11e2174a13002c64ff667f50aedd1fa79faba256e",
+    "CatalogTriage.A336431.Closure.JoinedLean.Finish": "f284ccf53bdb3ed4987fcf3bebb8bcf6e9af22b9006026b666d13326d74b8a7b",
+    "CatalogTriage.A336431.Closure.JoinedLean.FromDepth": "46db17eb1829b92a804095dccf271c8975eb53006caf9f3bae4b0cef11ea843e",
+    "CatalogTriage.A336431.Closure.JoinedLean.Geometry": "ddfc9e8a887336192910e9fc33a679c50f1d73c4fb9db6a391f749546269de03",
+    "CatalogTriage.A336431.Closure.JoinedLean.FastContinuation": "58a5a3ac430d85f40d95acbce8e3b4ab753948884342165a371ebbf0c72cb144",
+    "CatalogTriage.A336431.Closure.JoinedLean.FastReach": "acd00429c944e3ccc6004ffb5e2a81868ed88636047131646e6c5444ba43060f",
+    "CatalogTriage.A336431.Closure.JoinedLean.StreamInitial": "5960a0ec69f9c506c6ca08dfb89bc3f576d86ffc5a38d09514fc939f0eec6983",
+    "CatalogTriage.A336431.Closure.JoinedLean.Unlifted": "40f6a30a517f9dfff0cfcdade0c0e66c7914ad9260f589621414e73fcbedc176",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Bridge": "8c782b6b9aadf434efa67d974f9230cd46bd75700daa8f95df14e463a2f2afdf",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Core": "229be1719e522bc757d4b0a0c1a1a4a5b515d7d5456d8e3ff493b482d993f946",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Sound": "2a76b33a63dbe48c358b243e76bf909fa08b5a4e9ef0056b5db99c091076b526",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Packed": "1344d9b63c8e76a24960425f473cd0b3db87427dc3cb1f13941dc0039454df64",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B102500_104500": "fce056f2f88afdb958cc65ac3a40fa29dc56f2eefbe2f00c3614a560b5fd46a2",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B104500_106500": "942257565b5fe390eba81dc19747ef162c18d3ccc60a84041692856bbf8bab3e",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B106500_108500": "8012d23f1fe80cd542510b35ace727477164ecc09aa4fd89fe7f8177d5c14b2a",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B108500_110500": "52d2115bc497dc3c8595b3c764469c6a5ca52e052086a02d09588f3f8b5801c3",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B110500_114500": "a6e5fb3c2a2060280d548db0589a4997fa2cb5cd9f0a18826671eb4087678f50",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B114500_118500": "efbfd7451f129688c6aed61687da1d6f58bfafd4b3c8ce79cc8902c7c03cd1c5",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B118500_121750": "8af31620fca003c1ec920f552bd754057c98ac5561d536e195abfc8ede4dd8ed",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B121750_125000": "84be31e0b4f5cbb90984bff08be6585f8d440237c3335dd2580d6365318a2abd",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowBatch.Shared21": "6329c86dd6954394eae62f72141163161daa48e6c56a8f458f23764ca2fa1b7d",
+    "CatalogTriage.A336431.Closure.PrimeFormal.TableCertificates": "6b2ad839b913c7883b887eb11817aeedd1989eb6ed11846fce896f22c892aa75",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Bank": "0bbb5002dadcec1c016a4e7e3b1eefca3fe156946d4f6eebd1e5684f9664f586",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Roots": "ed0c8c47b67d72340127e76f1daa44f06e8d770a9713b333d65cc635975be82e",
+    "CatalogTriage.A336431.Closure.PrimeFormal.UseBank": "213b9330a1228dd9301ad907542a54a46995630b6c7349f609ba034a89e2c129",
+    "CatalogTriage.A336431.Closure.PrimeFormal.SecondRoot": "b2250b8e19a2e18e7071cb2ee7d8c907b9fc768ef33f7f4901d6aac2a8de4fc9",
+    "CatalogTriage.A336431.Closure.PrimeFormal.NormalizedRoots": "26108a85943e4040e2960c634716abbafdb6c824e0cb85b90fb92bc5530cc55f",
+    "CatalogTriage.A336431.Closure.PrimeFormal.TwoPhase": "905b023abb660c34f37ad2c2d677edc6c30a786f233addc9296e3cb95d8aed10",
+    "CatalogTriage.A336431.Closure.PrimeFormal.PairedOctave": "6c08be9759800a1abce122e54befd56b2f671c2d9ba9233ac5ac651b02d15eec",
+    "CatalogTriage.A336431.Closure.UniversalTail.SweepCore": "3b7756e379db4dece70a357d43c46a575a866449092fa161557aaa7ff682d77a",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Geometry": "5d4f9b2947ec68378b2bfc71031418b244458e53f68854302f650e063f3a1770",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Paired": "49501173452b2cccfc42fb9465682351d6a1fb985ade22893410d464bf4929a1",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Masks": "bd16d913b809a0999fcf96eb6a37dd9c4ac517712f1d51e3f0a4b591649d0d94",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Seven": "3e51934f66b65afe628b776d0ef9caaa00f54f955e666e36bb1328dd87da7c12",
+    "CatalogTriage.A336431.Closure.PrimeFormal.SevenBatch.Prime41": "3224b097beb074f7c6edba3233d9b51325605d37b9d2deb1915f5c547ccaae53",
+    "CatalogTriage.A336431.Closure.PrimeFormal.SevenBatch.Prime43": "d0e5a904a12fd1824e0bf1ea5d4db00c1f44d9c3bd58a79ed6629e0b6660b23e",
+    "CatalogTriage.A336431.Closure.PrimeFormal.SevenBatch.Prime47": "352a4cc1e4f75c2165fee86cd456b792d9cd805e279f052eedae76b15000cace",
+    "CatalogTriage.A336431.Closure.PrimeFormal.SevenBatch.Prime53": "e63909a19ec0ceaefdefcb5d9531419cfdfa0d8c26943ebc314ba13afaeb7984",
+    "CatalogTriage.A336431.Closure.PrimeFormal.SevenBatch.Prime59": "18bcafe94924015e534cc71fe6ae28394594475d3a623524b4a08c130d9e0661",
+    "CatalogTriage.A336431.Closure.PrimeFormal.SevenBatch.Prime61": "b0fb7717f8734db3ee02b3fe96044cc5c172c522ccee62d437a5dcda4f2727b8",
+    "CatalogTriage.A336431.Closure.PrimeFormal.SevenBatch.Prime67": "de31fb579c90b07980a3f204d424820c55401aa29c02c36c0e4dda7d2c9ef9f2",
+    "CatalogTriage.A336431.Closure.PrimeFormal.SevenBatch.All": "faa64a9966bfee32b62ef9d94ca064caf28c1d99b6023b68492e5f7989713da6",
+    "CatalogTriage.A336431.Closure.PrimeFormal.OnePrime": "9eadfdd403fa8a9cca2ca651683a838718534233e2bb569c30a4c4e5c20fa908",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Octave": "574e222f121a5fcab306ecfdb6b5e55b46880f7c1027f1a8a9f9d26330807afa",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime3Block00": "a82fba1f64426be76f449225e23641af3d52393ce523bb5390aaeeeb1298584c",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime3Full": "a58ab4d3b03d803855d59c6d378b4190ad2f59b1707d14cff014d712f40d7f1b",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime7Block00": "1d168109b810b8b0f73a756a3f534f031a2afc7a28a447facb5f36d1d3b77c65",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime7Full": "68e5bbf526fe6fec3de27febe42021dc693dfd7bf316d63c66625a3524071c1f",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime11Block00": "495cb505aa367c56f1918f5afa18b0ba297e9afb1eb515712baf2b36466df90a",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime11Block01": "b1ccc1a03e092dfa5a8fea491bacb510be5b3f060807afee1fc726a066728e80",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime11Full": "7f74c73038665a1d07c240ebffaade209a4c3bdb8caf691e9eb2299db9ea425f",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime13Block00": "471277252a03f10eb4c872b990c6eb8bb543736ec195b4df9153b10644c283c1",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime13Full": "6f5ec1669b4dc9195ec087e1fed6782a043d12b1ef814ade5e8f854f1db6875a",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime17Block00": "f1bdc09bf6c2cd0f7033a8069da9206f39fe60dbf0e9bb7003184eeaf3eadd6d",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime17Full": "04ea49fe59efb7b095f2576baf6c27bc7442c8b0262a06f90221f75ed2524efa",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime19Block00": "daee6823b1f0fb34a91a345c5fa7c4edb50dd2d1f4923be58fef42ec814cc7a1",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime19Full": "e1e5200104422d4375d91ce053dc9b517fed7eed0a65d431d3e3c1c7e02caad3",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime23Block00": "b7978d6bc549d7546d482158cbdb3a0cf6d4fad464cf241696304cbf5177bba6",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime23Full": "4a4c864783ade9cdd1c88c2efac8cd7e239c81de6ea318f08b71b465f636c7d5",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime29Block00": "43003ff25102fa8ede2ef8212b2773dc6a5bb9befd85bf67e4f02e0c015e3a23",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime29Full": "bb23fa436c1b852c6e919145e0b0e3d5a0519f3172412bf34e191d6a0fc27100",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime31Block00": "1eb4d61299232f78e689340acafd831e133b47cccbd2b8da20e7032dcee010ed",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime31Block01": "f49d2d8b49ccff156dae142c17f88e87a6197e6594953228b77693feb2325894",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime31Full": "1e244f6ed26ce641bbbe67793c1c373e63caa680eb9f4ccf1c2b250fc85bf693",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Levels": "a6f6fb773cad89fd4b3d18917dca5bce67ca8892122854cb80bf93f9a2778a21",
+    "CatalogTriage.A336431.Closure.PrimeFormal.LevelsTest": "98b956b99016d4c0454345b0c0f6473b43e7b562f4f8df2cf02216e33a8a515c",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime37Block00": "77cae23dd440178c39319713d77235b46602efaf036832ceb021491180e2c983",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime37Block01": "8471efb7f8603713c7fadfc90c5efe80cfe950ba28c54f71c2ac8f461865dffc",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Ten.Prime37Full": "366366dd4f42473a02ca27957b319251c55f8e7daf3a8eae4eaf2cdcf3091854",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AllPrimes": "48d64b086971133a773d7d9ea9e6a64c03f49fd850362887b8dd62473eb203d3",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Window15": "9b419ac0908d8eea8cb982fba2bb9e9b516788f8f28e8297879540b3dd074c00",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Window16": "362f31c90b4b471b6311ca18a88137779830827caee2a82ce12eb7548411b7a6",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Window17": "7fe081c5ca0273eff0e9699049b3e8b7a5d7ff1055dc7819cee39d146eff4066",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Window18": "0f8f6de08bd743730d0615b8046ee1ad952da15f6fb337f4cbb6babefc12d8f3",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Window19": "8d8058a99881cc81ffb39262dea9743736015f370e9c9082d243fed3488edfc8",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Window20": "0f4a51e193f8a15cd7d137907387828d57f327da5a8034be347c21dac0ba68f8",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Group15": "358295a376008c6912f974adf261405816e2f03a9daa43c68054f5524c48be67",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B92500_94500": "0d64c7304a733b17aa2b7df619039c3fbb09c45e5dba20c329673b7078040019",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B94500_96500": "bb8ef8ccb01b5e3bc67be75ba6dec1329aabfaeb02d0f5531eb71b1e1f2b7d58",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B96500_98500": "bf75652ce7c7667c7bbdf3578443c94c67ede36f989bafa39122d8a83e98ca0a",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B98500_99500": "2c49dae06f44088ad8c01afa0159376e6faefa0882174bf51f741bc3a3a7f42a",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B99500_100500": "89a3fe3384817f32a15306b3b799f9346323cc6bbfa04428a1d17a786a5aacb0",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B100500_102500": "b7b9dcc8e2acffed86366b6603efdf34831ec3a0e5f6d096a1027d1658294a06",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowBatch.Shared15": "aaae15b312aa78f92a146b823732ab678a99c6601f3d7fad0a52a4f0a295292c",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Window09": "a788e4f7e3d6d858d5c9b65493415e2d1f08c60ac00802c4a915f3d417024abd",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Window10": "77323e6e5f01f5ddbffd4a82d4d6d3a446413a3287a1e5ff876db6bab3182570",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Window11": "5a3f0167580ebd7b244d7c0e253897a69912a8747a376f96a85ac0b3ec17d32e",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Window12": "e5927e6f17360b4012b0ec69bb7f4f6c0db044a0bb4ecbbf7c40e4a69e4b46ac",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Window13": "519a2f103ffec90d60822f61eb27e8904a7a61464b1180da147cef799fcbfcb4",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Window14": "b6b3ecc31b4fede8653711c54186658e6478291e98bcd9e124cd9c63529e770e",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Group09": "ec1de828bcf29f4d28aa1906d492645344f02c60fc63e145c1fcd3812ba07d04",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B82500_84500": "62dc273662544a556312d85e81de21123617132738e9dc26716652ecf1f5d48c",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B84500_85500": "e85bf4a175fc8d3060a8bc91cbbcc6a99bc0180cf3d94b86b4de44125c1a0e42",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B85500_86500": "b21f629dd5c8dea5ba2deff52e660be84d35d9016772cd2edfe38cfc8ac8c926",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B86500_88500": "158bb9b058cba03728f8e2c51bf80e7f49f2df0b6a77df25ae4c280692003e76",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B88500_90500": "940b819670fd622066bbfa28d54573572970d914a30ea85eb94400b499a18b0b",
+    "CatalogTriage.A336431.Closure.JoinedLean.RawGeometry.Banks.B90500_92500": "ea7fcbca77fec2b2e656fbfe9f0d9bdd4779fd1c40a40f5d298dbfa058bf29fc",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowBatch.Shared09": "653c805b6e73080d85119582be130c9ff0f1e98c94113ce210437dad4c0f161e",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Group03": "265ffd447794c8bc39352faec240d8164f1753017a3caf259223644359a440db",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowBatch.Band03": "97bc3306c5ed613a8904c88252b4ae1bffe1c71096dd049903d7b73831348827",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowBatch.Band04": "16331c6c01e384f08343af5f0fcdd0450dec5953999c2edbc156727187bce650",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowBatch.Band05": "54986e334ef3e79014726fd21d652ab862a47a23a627f047acfab16b0855dbce",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowBatch.Band06": "cd1c613c7aa554146b803deb4630301fac9beac3db81d706e887e4eaabde9f4c",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowBatch.Band07": "2cc3d7a449a483186f3007722599d24182a15d5d95a0f998e62aa5a1826e18d8",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowBatch.Band08": "e0454d38f18f8226bab34294c7c3e0dbfc01e6adfce9a546f93dedf96bbba3f7",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowBatch.Shared03": "14cc133191aa9c525d15bccd7362013de347dc12509ffc05e189816109e9886d",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowBatch.Band00": "c76db5c910ebfb000638ab91e4755ad3d210ffd1cbb863fd31261b614349680a",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowBatch.Band00Geometry": "820fec4d29afa225cbb8d6da412d4a24b86b63be125dd98b575f0b805dff8de4",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowBatch.Band01": "972c318f915a779cf61ecc335dbb22abe3fb345129192ea928bacf00a48eab49",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowBatch.Band01Geometry": "b5cffee00d9950bfb8abd3ae402593959d58abd2994c7703e948b43722a54a2d",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowBatch.Band02": "acdf767b6e62534df5747b3fb5841ff5806a6d556d3dc096923caea0ca8edfcf",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowBatch.Band02Geometry": "b954d915ef3cd1f9c43381e13e7cfe66b0f9a782c676ac1a484ac6a968452789",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Link03": "2256d30bed61900eac1af0262c15b3b44e3b6786bb8bcb9ccf28c1dfdb4011ed",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Link09": "d9f7431338d695675195d8a2a6e9b9b28bf68d14455f948fb2768f8b93cc0c26",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Link15": "53eb3438af544bf803dd625e5051c18465db6d3bbc53d167d2b4091da86c46bf",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelBare": "f9f9188cffe9c4bf46527dd4ad77fe559d443108b9a0d90c44fba01b08f27fce",
+    "CatalogTriage.A336431.Closure.LowJoin.Bare": "62541eace3522c8b06fb5cb97b7e51cbaeffbbe7ea188a54dc965e8a890b2690",
+    "CatalogTriage.A336431.Closure.ResidualPairs.Bare": "31155be66d84476340865aea77a669fd6200befb81500be0f4ebd22b785eaa45",
+    "CatalogTriage.A336431.Closure.ResidualPairs.Data": "25d581b56cb5dfdf29313ac9eface9dcc49d811cff4011b4529329e41da36160",
+    "CatalogTriage.A336431.Closure.LowJoin.Data": "d757558c8374a0563b088a6136e58f970e729b1e4e01bc4eb67c7e8bd9b2c33e",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelBits": "9c19e2c807f91bfad9a5cc16be0cdf0fbf887dc55264f745046e82b65058bb73",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelSound": "2d210171aaf61cc142f5e01224702936fbf1af792b4c3970f1a0fd223c29a1de",
+    "CatalogTriage.A336431.Closure.LowJoin.RangeKernel": "88dcadd83d89b2be8ca92985f7fc9c23bbcf0576e3c9ec9ce9e208867b23701e",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block000": "649a8639159dad22627fdfab0e5d612c137432403ec0965f8480bc7e637b6ffe",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block001": "112e13cadb05fd7c9472789f8478e624ce5acf6ce884b05c6adac58ccc204cfb",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block002": "219c0181bdd101635d3c1b0198f81bf6584679b79138ac8c1d24815862d76063",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block003": "779c1284abf7f180229b16086bb021c50f65836deaf4d01e0f78acbe5c4b3876",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block004": "8358ffbf9c0202ce54c3c0d58fa813d392a089df23b0dda2f8c3fb27ee790cd6",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block005": "ef9b4bab91956d3b640d1bb5f2844a226218c5c11def88f4bb716665517f2255",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block006": "9f1830c0cd65d96c9d5ec8320d1ea5774a9f27878410e7f9633a332c56eb7325",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block007": "d0c6b46bc1fcfe244c0c411d39bda71a01374cf256e21c6387eaa831ddad47c3",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block008": "876379fc2f60970914978d6782123dca4f157f9560a4f05e2c4e1994de0f64be",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block009": "2953ed3f0f340b3f3d698289553a8ddfea3db4fff6dd7d38121604ab82dc28ad",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block010": "3931b6b07db446a4b15b13a2efb178c4fa206c3214e164823f26ea94e14f9f45",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block011": "482c8bf37692223f4e4cbf38030c2342ec6088ef5ac769f184be23880d14b2a1",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block012": "c296bcd10d1a6a4d005303a575b89d65b3d609cd6d7db801cca867e15fec6039",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block013": "e67f30ee951224f212a610b32f04f66e2a8a27cf51a72032455ba6f626776185",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block014": "3e2ba725a6a8ae2965a26a2596a6a83f35f2f1a679248f7ba1737b8e31059e8f",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block015": "b7154c2a93dac034085c5bc695de91cd547fdb2f65fb366c279a0971b43e95f5",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block016": "252669636953246c0d84eef25c676406d3638d4e1770bdaef47030009259e890",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block017": "7e6d8d27e3688f4b8223a00f3bcc00407085332518e477c801b1ee64848587c5",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block018": "8e47cfb1d7e8d8d8fe595c4a55fe48d753c0cc7282440768a3115bf1f314f83f",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block019": "8eabe399f15cb614120b1ceb376e6f42e10007e7a3b54d528230451a6b030bd2",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block020": "bf1272cc4173aba32c86c536cd2a0b72005101c562ad65fa3d72286c8aeefa07",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block021": "4a73c48a485bbb82491914bc78e0ed924efeda5f76d0aba37412534d6b656312",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block022": "35478ae2bdf869ac1941818c32d428b262ea78655e45d06e1905966f89ec20e5",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block023": "19f3d8968c3b46fd93813171e886f255afb01c6a9c2401617f64c43a1a854cc7",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block024": "fd2fe750b8672ff6865e13793bb011608d9d24cbb44caac02097df6d66458f0e",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block025": "54c5b058d09a2181ddee1555a181d40e5a27803e3ffbd51586977e0461523553",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block026": "c21eafd6e8acf69cb1cdc1b05d147ac39a425dbd591809ab3267e27fb3e57219",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block027": "db8a28e946292acfbc63b695d15526eca90b6ac8fdd63ad1039910b7cb81b07b",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block028": "cde68e5af9cf3b8035b4342135b4c382f20f981a42e8642ed33474b356ad8f33",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block029": "7053fe23c38b653f55be27e233cf7e5b8004998793fb971a5ddfc077b0500245",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block030": "45424781ccc3302fda8cf0158c4b7f874724908fa5e17596977c821081dfe791",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block031": "d023bed1d1806676c8c6bd86c9d1f9d385ed1fc3d7bc2877a4738179a2fc4aba",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block032": "385856afe9faead5ce98961f425ed1c5cd1a445e6621add443a06cd81878c059",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block033": "a0c1eb44a296fe225d2324e40c73dd4c5deef0a6ff4c3798f3faa3fe2cced3e8",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block034": "004e6d3ffe7039c571609bfe534e466043df690e54095b9dbe9095da6c26666a",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block035": "2092c51f53d3e7b2427e5e0951ffd941cafc8838414abe391cd4a15841a25b62",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block036": "1420864f9e05f5c1225652edc31088d9ddac1ea9773bee685b91668185018dcc",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block037": "d457d71967283244cd97de4752fc87dfdc0cacc14fdda401988867c7c89ef26a",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block038": "ad4ee9b7182c845b90af2c7e72e89d867456e1733728f910ea9b3d5ba559cd7a",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block039": "da5f36b8853a14d990da33ac5cc210d893a793d794992beb005edf7d6acb8580",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block040": "762abeb3b178775be8c483218adeaa79e6278cdfba3da2370e81c17ab3a52b12",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block041": "c31ff6303859b30076cefee14fb0ebbe13a59264493ee315b7aad90b73f9d9d7",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block042": "9d77de99e3bc512462fcd5a0e483abcf00981035beda5f91f6e17cd18d1d6efd",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block043": "b941234dbe4a71707651150137a9a5b06b65d2e8e9daa23ade03d827728f6fba",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block044": "609c4236b2b2da5acf55c96e7b6d4a4acdd7590e98985dadb00d4461d7b5357e",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block045": "dde25f0b352b183e220f344fdcd9e3d2c2d0f8751fbdbfab92d8e832e95df753",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block046": "4fbd4446b29796bfab4c0cae384eb8b9d60d554645a60fe3f2fa0ce04d075564",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block047": "913152c80b4b3bf8537f8f7f1aa287f395c8cdad3174123a6c980f3fc97ceeaa",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block048": "c7c497659c9eec74e2affb1eb9cc4794c2b65fab6694588681ebda150d3f6bf0",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block049": "c42a80cd74fe13ac5d38cc8047b4afc3c845a3cb860cde471c1fed75e129cc13",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block050": "82df0f72a41e053686a6bd5b243b2c57be664f6d81cd8994788126b4848229dc",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block051": "6647d2a8f7dbcb5a24e5d5808bd299c3da2bf5b4b371bb5d5b7d7eb68eb0fd31",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block052": "bacebbad7dc92945349d33e9459fcb5c160c06b201173d3d31c5397e894187dc",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block053": "3da8549d10e87f45a8249ee51d224de7fce234b1ad775fe53005e325570a24a0",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block054": "bd6f909181fc443d0816ff2fb1c9a4a340929f56667288c64ec81019b783083b",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block055": "82745cb70e02b5d481888436c282b3420740ef69c31e5d7b42d4db8364f35141",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block056": "9eea00565f585045b592e08fc2751d8d0d67ddec708c3f58fc10a1cdf3aa17ea",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block057": "d75ed45ea8540a3373a2c86b30fc7f08955556370e82dc45e0d237944c9766fb",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block058": "c341a409c2f90e0348660aec449892f67907629fd51e5d90e8e978a7b41040cc",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block059": "8882985da252c2ced657e0c1df092d3b2f0d3538e25865691cb208c8ff47a964",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block060": "82716418cf51b34fe91a7854b9ee28b70a1967858a63de006fdac86e57f356c1",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block061": "101f367cad25381e5377012552e2ff8e61538145dc21317232b8ee3237cd815e",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block062": "7f7010f100a6344a42b5b52eff85acd06d169b2a426a4ab80a87878053382da1",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block063": "4d9a3cbfd5495421a203811cd1971518f7f61b00a6257b8d95514954e0ef6467",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block064": "f37eae4d4b78fc9c5893f9de6314a17be3e61718a2a5984042fc307de145e099",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block065": "7402c9c235fda54a4915baeb4b4613248712ede277ec7dd970cba271faee409e",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block066": "6ec68965843f9a5ba8b32550433c12ff140248b1ba64447d2c63471104d69412",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block067": "90f63f3cc1facc5bb4e63e08b26e8c79a65e231685b2d5ea8abe88a5b471d927",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block068": "8ed74e2d9975d285b97895fe716005b64386d3bd828ca24c88c7dbdbd3ad7770",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block069": "48545c1e8601993b015961529e8df3951408252f36c76c71dbe1906f43c6bacb",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block070": "d40247c5742b626311f15d4de45fa39fe2b54f1ee4047d915d3a4db29a5dca4e",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block071": "1e7d1d4dc71e24efacb5ac5148e4ab00bce65a39cef81683f3e13c3a14e2fc36",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block072": "8aad054b8cb76bc387a52b365c45bffd137c2dcf68dec4469b8e613db6139642",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block073": "b005e363ce6651e2b1843c39eb2eb2b5aa1599613e2d2e53744ea2246cc3590b",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block074": "538e85f26cb22fe34dfea1cf45510d0352ed9cdf9dbce2bc28247965d53a2c7f",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block075": "b32326b7eb4e6c537d73f0d67492f93a125016d62306004da98ed77e580ffacd",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block076": "370b6e9721ab3b6f4c6dc85dc20b4613c9e622be41b1e2e29cc82aee8832b9fb",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block077": "eff187d646e4be0abb1ec8eb067f13edb9d59f31df7e864f5edf35116a51a008",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block078": "fe3ef7a81a895afa1d0a1df8790818bd2cb3a969b827c36795ae7da06ed68dba",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block079": "2be22c4aa7ed281ee8562430bed8a2315633d570fcb988af20f3f4416666a8be",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block080": "23494c3e5d1e1ae59f801afe3d51f3cda92a904f0d10b72e801095a85f9dd667",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block081": "8b740af6995006f0961967b3d199c708dbaea092d7771790b614c7b7e5aa072c",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block082": "e3cfd9503365c54d72d7ea548c465b056d891545773f05bebbd76241fffbb2be",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.WheelData.Block083": "f71594d986c7a03095660715ce06a408f84adfa1da91337695819efda22e3a3c",
+    "CatalogTriage.A336431.Closure.LowJoin.WheelAll": "4912b503d06d3a79f3efff1581afed6432a5c4408f70cf8967154b1db32eaaf0",
+    "CatalogTriage.A336431.Closure.PrimeFormal.SelectedPhase": "6d96f0d947f6c578757ece0d6b7104e88edf99e178db0b31ac6da3cb8ebf729c",
+    "CatalogTriage.A336431.Closure.PrimeFormal.LocalAtlas": "8f6d018eebc314b68a7f1673a315236cf845ec7c19ebbfa3236771be7dbaf83e",
+    "PracticalTriples.Multiplier": "e85b02d201b5fa5b3554b05a9f38779e2fe742c28331d943203fc3b71779e6a4",
+    "CatalogTriage.A336431.Closure.ResidualPairs.Certified": "0730c8fd158f911cf77f79199e30495c5f607966c9cf68785125b290e4b21335",
+    "CatalogTriage.A336431.Closure.LowJoin.MaskSound": "b7bca92d0531fb8b96c3886f90b5c586b0c8dd95934f0a522ffd53051ee7717b",
+    "PracticalComplements.FiniteCore": "d0bf14482b49ac0d811350a7c0f6751c12be2e125d2436956fd3a79d417e1d8d",
+    "OMAStatements.S_oeis_a336431": "14819a18501e841a8612f64473ed6876f8321177a132894aee518a2a3c9f56b3",
+    "CatalogTriage.A336431.Closure.Singletons.Core": "b23c29774bf5fc59e4db50b5f43c24aff08aaee5fcd48eef9310a1a98c7b2f4f",
+    "CatalogTriage.A336431.Closure.Singletons.Listed": "7b31923782d2d7627c2ab4d13bf970f228be7bd2da6bea8f55d1e1ed4d51b84a",
+    "CatalogTriage.A336431.Closure.UniversalTail.Sound": "43589826551f5404099c537fdd96437dabc358329dae5529d5a875e40261a2e5",
+    "CatalogTriage.A336431.Closure.UniversalTail.Octave": "ca06b20ec3b05caa44b9e43048adec9ecdb1c39fadcfed10a73c5c52557eaf0e",
+    "CatalogTriage.A336431.Closure.UniversalTail.Count": "e520f8d09a3e68827df3b61bcdea9783057f12daa2bd8e439f0edbe1b16a2560",
+    "CatalogTriage.A336431.Closure.Singletons.PositiveCore": "02f46f8fbc945c08c9e8794d8738a41250f70ea690814451eee88a484cbc6168",
+    "CatalogTriage.A336431.Closure.Singletons.Positive": "48fa81e7b5f557a3096eb1b40c8f663d065dbc8becba865ac9789af26775c7bb",
+    "CatalogTriage.A336431.Closure.Singletons.Small": "3419c064103eb47cc7b825a653547766f54b51a4c4f93279f1bf84d1239c6931",
+    "CatalogTriage.A336431.Closure.SmallExtension.Progressions": "796b788530ce7d768ca8f37a4a3ba965845e1436a5a2f3c11df00a3eefb49839",
+    "CatalogTriage.A336431.Closure.SmallExtension.Through100000": "9e3dbc64c6da600a6c3981359c26ba580ff54c360ccff906152c598bea4a69a6",
+    "CatalogTriage.A336431.Closure.SmallExtension.WindowBare": "546c28ad629af9b574e503a02c5c92282b1b5ae2c489c6c9c422fafca119e135",
+    "CatalogTriage.A336431.Closure.SmallExtension.Window": "91afff05fefc6732f038eb680d81e03d183b323342128bbdc7fc250d7e7b7aa5",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Data": "a3ff9151407c0e5184f815c3df507a012e3bf45eb93812bd4804efc44c5a166a",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q00": "afa5830e22655a30e4587e1694fbbe13dd85937a265b6343c56dae5c91aecf30",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q01": "498bae8f64cc89fef59017ebe6d7a76afc6dfd5766553ed13188a7d09b3df3d8",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q02": "11ef396246d1026434b7636476e22955b5e5cb2906f00703f65c930f2f654d3e",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q03": "a915a290a760363e22cf6897141b337cfd83507c7e56eb979cb146230409010b",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q04": "cdae19335bafc942bdee250e21a10d3e2238b83e0d0d13e7f18d4826ee0cc6d1",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q05": "978a13203c4d12d7042c7ff31d63eab1af9642d33fb6d2dc7bf803395dfd9780",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q06": "a446778b0132a86535beabf775098cbef602a2b5adb6a237b0b3cc2c7e19feb3",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q07": "a3d7d336da4795d36cacc75e1c2fc03c48f5a68fdf7a9bdae8e6ba8897abe56c",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q08": "938d22061a6adfdcb8b89185faeb12ff95425504ebd076fdf487f4a4849159d3",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q09": "dd9e4d173a6c29e67c0a9bf3bdb5348ee56ce8df7275e2cf31b443399a45da19",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q10": "02e07d046b1b4df2fb0253fd9a7f747b24c2c7ac3df7cac401295d37cf1de970",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q11": "2c8ba2b4feca68db28399225c7544fafcdf56dc0679cd2327601b42e3ca49d36",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q12": "5bbeb69f4c5174fcae31526cbf0fe14bd8ca47603456ac040c68658ae60ff3d7",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q13": "863982af6ee21666d13504248c746534dad500f43f7e1e146181d31baf3bd3f3",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q14": "d7a4502a4f6cb2ee80600624ffb8bc2f732c5a7e0a8344c69c55b4220a760c68",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q15": "7c5ea197d5c12276701863a969b66d4490842155fbdb43a3eaddcaa642639501",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q16": "73ae30ef0f5392f333b9bbe8ce979a08dbb06d36cbfa24de6865bc98c92d579b",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Q17": "f651e5a7e89e29df3a417a29a5446b54fb266d3b745ceb4c7e7dbc087eb2c92d",
+    "CatalogTriage.A336431.Closure.SmallExtension.W1000000Checked": "b6377b4c74741ae47194199b54ca7c47acc0cbc3d924c5b1ef01c3632540e387",
+    "CatalogTriage.A336431.Closure.SmallExtension.OneMillion": "bdab52d688f728fab46001db98c3ff7fb956f3feac052d90d0c3f2971654d073",
+    "CatalogTriage.A336431.Closure.LowJoin.RangeSound": "b4e45bea4b7155b0de4a57c1d25af000203b04a47069021b5774fd3304e54eff",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Data": "ea630297c4c742c348214bb57ee632929a43fb12af274573b4969b9bb16eff72",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands00_00": "6cb1f4455852d18935c02480e5f694d8b38757d09d1397e061416740f0b9f5fc",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands01_08": "ff50ca44aa9171bb49c0602ec8fe70cb2d878d8f195a3cc1059069ecee69df26",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands09_13": "2e4641db218bb26a84c9ccfd89ee0859efcc914902190aed610d77654cca3ab8",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands14_17": "dbd061a1a10d6ddb28f2a319ce6f0994e4ec2b86b8a9f541f57c8c861d77e1ed",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands18_21": "bd9ce9fd3672827f301fe629e0eaa9625bd3c68921e7ec40cab43f795b908b81",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands22_24": "47af4df39ce52041bf4de843d3f019ebca5ca38ca367d3a2597dd58b1488da6b",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands25_26": "807988b6fd311b515aa3d49357e8e0b849b0447809798d195d73d3a25734f904",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands27_28": "a6ae4f1e893fa8e7b64daf73858be54dacde800c5afd33e12e502cb5f40ce8f0",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands29_31": "e3384fcf32de8d305855e8ef9ecb20feada911ec0a17ca8d6beac937e7c62930",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands32_33": "7392ba2323ef92895bc8053519a00cb2ae85543dae83cccf2bede6702dcb7766",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands34_34": "441078bebf1ae9eaefaf317b0213847c835586947ddd9de5c85ee0a86b351548",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands35_36": "b162258f1e2b874fe27a07634451759a9ec29cae7c3b8128b72e31a9467fbbbe",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands37_42": "890ae75799702313da89798bcb8d8edd65a3e9df36ec47a172743f31bae2965c",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands43_49": "8a1545e67c9b173021be5f957c108113942ab2b126219456a64778f459cd9bc3",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands50_55": "25506fe5869ff4ee2eb3b28609bbb2682e0ad3de4be31c2e45148f2f5c5a11be",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands56_61": "92b2f5dbcba535cb29a88b9704bff44c9e2d153d8940c41541f22b1f08a0c462",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands62_70": "b379db453a368142153979fe32d5b11dd520a2df986a07811e21562aaea00d23",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.Bands71_76": "d055514f32b16128d49edcdd467e7f27e1171c84e4c4dc503856e8936f30fca4",
+    "CatalogTriage.A336431.Closure.PrimeFormal.AtlasBatch.All": "1ab6abfa17a78397cead25a2ba17b24286e50625b5f35b1649bb3755515115f7",
+    "CatalogTriage.A336431.Closure.LowJoin.AtlasAll": "38d8775fb2aff8b5da47309c92604bf36c4ee724911b422e4af8f27f2f2d183c",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Single11": "a134d72dfa6745c45f69f6f6cba1dd1203e62022c40cf74d9715f46c5adaf8ba",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Single13": "156a3087de4670d07854c38791f68a62e0f7aed3b1eb2eb22cefde28cf92267e",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Single17": "8787fb633c4fe0c595aae2cdceafba27e498b2bbf51eba186c4731a7a4814a7a",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Single19": "cb783f50a076eac06a93776d9803511029f3b205e74466d4efa4e132e2ea961e",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Single23": "c8ee4da13cbbb1aa8053b3ab9be1beec10dd2ded21f7366b0d4d31d1adf0d47d",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Single29": "ae7019e5c6c593ba29091f9b06dbcf3c55f8d0dd1c5a40e739e2b26df6fb56d9",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Single3": "9c3f9bfde8259858ef0eaead3f7227faedff727844304a59ef0d12774e0482db",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Single31": "245506447adce7c3f211726b48595765c55faf89066e1fedb731d3e67eb26e54",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Single7": "8a901f9fda5f0ecba9ccd6864e5b1dd3daef887a036fc13b63ee5ab410f280c6",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Paired11": "ca3f372de837c134bb2ff4e487415702234f15620da69ba6d338168b22a6f848",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Paired13": "fbada805d0acece0a04e1f138687f10aaa609a66f9e5e21e965ab20ae437ddb4",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Paired17": "d52899946ede1bb36ca308cfa77c91bc5a9d3f608a81995cb76ada4edf1cf7e5",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Paired19": "a1dd83e598ee012fce6d4ae3ad2d833fbfa5cbd9cb836bde892f626e2cdf51e9",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Paired23": "d3aefbd485f3c5355333b119f3077cba8a0474018cda87943fbe8f01bb0507ba",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Paired29": "7f6ce5fc32c8e7801bf7b21c0e9799adae13319f4d7f4f517a54e837232cdecd",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Paired3": "a43546cc2caa24f8c92073b1f8f07d49255aecbf1669cb7ac89a3120d58f2fb7",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Paired31": "6af275d21db1f1998d984af2bc625205c581293b8d7f5aeaee7d5862148f6247",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Paired37": "30a9177d5696c92b89e5ad29b00ea557660d134135edff79658b7b546110a510",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Paired43": "84c2882d3f1437c4cb5c42e6382f1009ff2b55e708b4225c272185a7147e7259",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Paired53": "d1e28f2ace9fbb01309bf71821fe4ae1442fe8f129cf1391418e4c504ce91b1e",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Paired61": "36f722353e56e69a30607b9d42f5946ec0d01e736c35551cbc54e170c429eed9",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Paired67": "eda4c4a2a0ff3b782d37b41a42eb32a20b560bcc3f4734ae264ab3f3854d8c47",
+    "CatalogTriage.A336431.Closure.PrimeFormal.Low.Paired7": "a1826f330574532cd74608923a6a8cc9c72f4ee4daec4a6719a1928609932ad7",
+    "CatalogTriage.A336431.Closure.LowJoin.Policies": "cfe5944fb886512b0a5667c076582361b3b094829e360f59c3fbe04d47cb83e2",
+    "CatalogTriage.A336431.Closure.LowJoin.TenBillion": "5f907c466598378d830c4ea51f649d4fe2f768aa89e26e30a9d5bf48a52853f2",
+    "CatalogTriage.A336431.Closure.JoinedLean.OriginalIntervals.Core": "bbaf87b7a66103fe4c73dc11e2cbee93aba5afc577e09ae46dadef686ddc88b7",
+    "CatalogTriage.A336431.Closure.JoinedLean.LowRaw.Link21": "c546b5d4582b7998cb7f323f5d47ca5e8e38a353cf66e8cc460bc41de772ad47"
+  },
+  "local_kernel": {
+    "Unlifted": {
+      "file": "Unlifted.lean",
+      "seconds": 40.08,
+      "returncode": 0,
+      "peak_working_set_bytes": 3597139968,
+      "peak_commit_bytes": 8353202176
+    },
+    "LowRepairs": {
+      "file": "LowRepairs.lean",
+      "seconds": 42.08,
+      "returncode": 0,
+      "peak_working_set_bytes": 3597611008,
+      "peak_commit_bytes": 8348315648
+    },
+    "LowRaw/Core": {
+      "file": "Core.lean",
+      "seconds": 1.53,
+      "returncode": 0,
+      "peak_working_set_bytes": 297181184,
+      "peak_commit_bytes": 533594112
+    },
+    "LowRaw/Buckets": {
+      "file": "Buckets.lean",
+      "seconds": 1.54,
+      "returncode": 0,
+      "peak_working_set_bytes": 297844736,
+      "peak_commit_bytes": 534093824
+    },
+    "LowRaw/BucketSound": {
+      "file": "BucketSound.lean",
+      "seconds": 9.32,
+      "returncode": 0,
+      "peak_working_set_bytes": 940781568,
+      "peak_commit_bytes": 2124898304
+    },
+    "LowRaw/Bucket21": {
+      "file": "Bucket21.lean",
+      "seconds": 20.8,
+      "returncode": 0,
+      "peak_working_set_bytes": 881467392,
+      "peak_commit_bytes": 1119191040,
+      "lane": "regular-light"
+    },
+    "LowRaw/Bucket22": {
+      "file": "Bucket22.lean",
+      "seconds": 21.05,
+      "returncode": 0,
+      "peak_working_set_bytes": 735887360,
+      "peak_commit_bytes": 969342976,
+      "lane": "regular-light"
+    },
+    "LowRaw/Bucket23": {
+      "file": "Bucket23.lean",
+      "seconds": 22.6,
+      "returncode": 0,
+      "peak_working_set_bytes": 682950656,
+      "peak_commit_bytes": 917778432,
+      "lane": "regular-light"
+    },
+    "LowRaw/Bucket24": {
+      "file": "Bucket24.lean",
+      "seconds": 21.55,
+      "returncode": 0,
+      "peak_working_set_bytes": 736284672,
+      "peak_commit_bytes": 970387456,
+      "lane": "regular-light"
+    },
+    "LowRaw/Bucket25": {
+      "file": "Bucket25.lean",
+      "seconds": 29.58,
+      "returncode": 0,
+      "peak_working_set_bytes": 840863744,
+      "peak_commit_bytes": 1053802496,
+      "lane": "regular-light"
+    },
+    "LowRaw/Bucket26": {
+      "file": "Bucket26.lean",
+      "seconds": 30.31,
+      "returncode": 0,
+      "peak_working_set_bytes": 1075224576,
+      "peak_commit_bytes": 1325174784,
+      "lane": "regular-light"
+    },
+    "LowRaw/Bucket27": {
+      "file": "Bucket27.lean",
+      "seconds": 12.05,
+      "returncode": 0,
+      "peak_working_set_bytes": 573681664,
+      "peak_commit_bytes": 812392448,
+      "lane": "extra-light"
+    },
+    "LowRaw/Bucket28": {
+      "file": "Bucket28.lean",
+      "seconds": 17.55,
+      "returncode": 0,
+      "peak_working_set_bytes": 593063936,
+      "peak_commit_bytes": 827899904,
+      "lane": "regular-light"
+    },
+    "LowRaw/Group21": {
+      "file": "Group21.lean",
+      "seconds": 8.54,
+      "returncode": 0,
+      "peak_working_set_bytes": 944865280,
+      "peak_commit_bytes": 2189938688,
+      "lane": "regular"
+    },
+    "LowRaw/Bridge": {
+      "file": "Bridge.lean",
+      "seconds": 39.07,
+      "returncode": 0,
+      "peak_working_set_bytes": 3584524288,
+      "peak_commit_bytes": 8348991488
+    },
+    "RawGeometry/Core": {
+      "file": "Core.lean",
+      "seconds": 1.77,
+      "returncode": 0,
+      "peak_working_set_bytes": 311058432,
+      "peak_commit_bytes": 524664832
+    },
+    "RawGeometry/Sound": {
+      "file": "Sound.lean",
+      "seconds": 40.83,
+      "returncode": 0,
+      "peak_working_set_bytes": 3606351872,
+      "peak_commit_bytes": 8359018496
+    },
+    "RawGeometry/Packed": {
+      "file": "Packed.lean",
+      "seconds": 1.52,
+      "returncode": 0,
+      "peak_working_set_bytes": 305016832,
+      "peak_commit_bytes": 519958528
+    },
+    "RawGeometry/Banks/B102500_104500": {
+      "file": "B102500_104500.lean",
+      "seconds": 34.37,
+      "returncode": 0,
+      "peak_working_set_bytes": 578703360,
+      "peak_commit_bytes": 790945792,
+      "lane": "extra-light"
+    },
+    "RawGeometry/Banks/B104500_106500": {
+      "file": "B104500_106500.lean",
+      "seconds": 29.82,
+      "returncode": 0,
+      "peak_working_set_bytes": 556105728,
+      "peak_commit_bytes": 799404032,
+      "lane": "regular-light"
+    },
+    "RawGeometry/Banks/B106500_108500": {
+      "file": "B106500_108500.lean",
+      "seconds": 31.33,
+      "returncode": 0,
+      "peak_working_set_bytes": 578105344,
+      "peak_commit_bytes": 793362432,
+      "lane": "extra-light"
+    },
+    "RawGeometry/Banks/B108500_110500": {
+      "file": "B108500_110500.lean",
+      "seconds": 30.31,
+      "returncode": 0,
+      "peak_working_set_bytes": 577212416,
+      "peak_commit_bytes": 795701248,
+      "lane": "extra-light"
+    },
+    "RawGeometry/Banks/B110500_114500": {
+      "file": "B110500_114500.lean",
+      "seconds": 25.56,
+      "returncode": 0,
+      "peak_working_set_bytes": 539099136,
+      "peak_commit_bytes": 789409792,
+      "lane": "regular-light"
+    },
+    "RawGeometry/Banks/B114500_118500": {
+      "file": "B114500_118500.lean",
+      "seconds": 25.31,
+      "returncode": 0,
+      "peak_working_set_bytes": 546156544,
+      "peak_commit_bytes": 789114880,
+      "lane": "regular-light"
+    },
+    "RawGeometry/Banks/B118500_121750": {
+      "file": "B118500_121750.lean",
+      "seconds": 25.81,
+      "returncode": 0,
+      "peak_working_set_bytes": 544206848,
+      "peak_commit_bytes": 789213184,
+      "lane": "regular-light"
+    },
+    "RawGeometry/Banks/B121750_125000": {
+      "file": "B121750_125000.lean",
+      "seconds": 23.32,
+      "returncode": 0,
+      "peak_working_set_bytes": 549441536,
+      "peak_commit_bytes": 789876736,
+      "lane": "extra-light"
+    },
+    "LowBatch/Shared21": {
+      "file": "Shared21.lean",
+      "seconds": 49.84,
+      "returncode": 0,
+      "peak_working_set_bytes": 4064149504,
+      "peak_commit_bytes": 8897245184
+    },
+    "LowRaw/Window15": {
+      "file": "Window15.lean",
+      "seconds": 61.64,
+      "returncode": 0,
+      "peak_working_set_bytes": 1337667584,
+      "peak_commit_bytes": 1588416512,
+      "lane": "regular-light"
+    },
+    "LowRaw/Window16": {
+      "file": "Window16.lean",
+      "seconds": 57.37,
+      "returncode": 0,
+      "peak_working_set_bytes": 1083830272,
+      "peak_commit_bytes": 1332748288,
+      "lane": "extra-light"
+    },
+    "LowRaw/Window17": {
+      "file": "Window17.lean",
+      "seconds": 56.89,
+      "returncode": 0,
+      "peak_working_set_bytes": 961527808,
+      "peak_commit_bytes": 1203912704,
+      "lane": "regular-light"
+    },
+    "LowRaw/Window18": {
+      "file": "Window18.lean",
+      "seconds": 78.94,
+      "returncode": 0,
+      "peak_working_set_bytes": 999849984,
+      "peak_commit_bytes": 1243643904,
+      "lane": "extra-light"
+    },
+    "LowRaw/Window19": {
+      "file": "Window19.lean",
+      "seconds": 112.74,
+      "returncode": 0,
+      "peak_working_set_bytes": 1063145472,
+      "peak_commit_bytes": 1327255552,
+      "lane": "regular-light"
+    },
+    "LowRaw/Window20": {
+      "file": "Window20.lean",
+      "seconds": 82.41,
+      "returncode": 0,
+      "peak_working_set_bytes": 1015885824,
+      "peak_commit_bytes": 1293225984,
+      "lane": "regular-light"
+    },
+    "LowRaw/Group15": {
+      "file": "Group15.lean",
+      "seconds": 1.51,
+      "returncode": 0,
+      "peak_working_set_bytes": 251281408,
+      "peak_commit_bytes": 508792832,
+      "lane": "extra-light"
+    },
+    "RawGeometry/Banks/B92500_94500": {
+      "file": "B92500_94500.lean",
+      "seconds": 38.83,
+      "returncode": 0,
+      "peak_working_set_bytes": 609370112,
+      "peak_commit_bytes": 820350976,
+      "lane": "regular-light"
+    },
+    "RawGeometry/Banks/B94500_96500": {
+      "file": "B94500_96500.lean",
+      "seconds": 39.84,
+      "returncode": 0,
+      "peak_working_set_bytes": 606744576,
+      "peak_commit_bytes": 849584128,
+      "lane": "regular-light"
+    },
+    "RawGeometry/Banks/B96500_98500": {
+      "file": "B96500_98500.lean",
+      "seconds": 38.63,
+      "returncode": 0,
+      "peak_working_set_bytes": 589922304,
+      "peak_commit_bytes": 832376832,
+      "lane": "extra-light"
+    },
+    "RawGeometry/Banks/B98500_99500": {
+      "file": "B98500_99500.lean",
+      "seconds": 42.6,
+      "returncode": 0,
+      "peak_working_set_bytes": 582586368,
+      "peak_commit_bytes": 821784576,
+      "lane": "regular-light"
+    },
+    "RawGeometry/Banks/B99500_100500": {
+      "file": "B99500_100500.lean",
+      "seconds": 40.83,
+      "returncode": 0,
+      "peak_working_set_bytes": 600018944,
+      "peak_commit_bytes": 830627840,
+      "lane": "extra-light"
+    },
+    "RawGeometry/Banks/B100500_102500": {
+      "file": "B100500_102500.lean",
+      "seconds": 40.36,
+      "returncode": 0,
+      "peak_working_set_bytes": 553091072,
+      "peak_commit_bytes": 843157504,
+      "lane": "regular-light"
+    },
+    "LowBatch/Shared15": {
+      "file": "Shared15.lean",
+      "seconds": 70.67,
+      "returncode": 0,
+      "peak_working_set_bytes": 4148678656,
+      "peak_commit_bytes": 8981008384
+    },
+    "LowRaw/Window09": {
+      "file": "Window09.lean",
+      "seconds": 48.33,
+      "returncode": 0,
+      "peak_working_set_bytes": 1050304512,
+      "peak_commit_bytes": 1299976192,
+      "lane": "regular-light"
+    },
+    "LowRaw/Window10": {
+      "file": "Window10.lean",
+      "seconds": 55.35,
+      "returncode": 0,
+      "peak_working_set_bytes": 1032110080,
+      "peak_commit_bytes": 1278025728,
+      "lane": "regular-light"
+    },
+    "LowRaw/Window11": {
+      "file": "Window11.lean",
+      "seconds": 79.38,
+      "returncode": 0,
+      "peak_working_set_bytes": 1029398528,
+      "peak_commit_bytes": 1271705600,
+      "lane": "regular-light"
+    },
+    "LowRaw/Window12": {
+      "file": "Window12.lean",
+      "seconds": 66.63,
+      "returncode": 0,
+      "peak_working_set_bytes": 1300373504,
+      "peak_commit_bytes": 1547337728,
+      "lane": "extra-light"
+    },
+    "LowRaw/Window13": {
+      "file": "Window13.lean",
+      "seconds": 44.09,
+      "returncode": 0,
+      "peak_working_set_bytes": 947851264,
+      "peak_commit_bytes": 1170485248,
+      "lane": "regular-light"
+    },
+    "LowRaw/Window14": {
+      "file": "Window14.lean",
+      "seconds": 48.34,
+      "returncode": 0,
+      "peak_working_set_bytes": 1359249408,
+      "peak_commit_bytes": 1600184320,
+      "lane": "regular-light"
+    },
+    "LowRaw/Group09": {
+      "file": "Group09.lean",
+      "seconds": 1.77,
+      "returncode": 0,
+      "peak_working_set_bytes": 247320576,
+      "peak_commit_bytes": 504508416,
+      "lane": "regular-light"
+    },
+    "RawGeometry/Banks/B82500_84500": {
+      "file": "B82500_84500.lean",
+      "seconds": 40.08,
+      "returncode": 0,
+      "peak_working_set_bytes": 574521344,
+      "peak_commit_bytes": 822726656,
+      "lane": "regular-light"
+    },
+    "RawGeometry/Banks/B84500_85500": {
+      "file": "B84500_85500.lean",
+      "seconds": 43.82,
+      "returncode": 0,
+      "peak_working_set_bytes": 618430464,
+      "peak_commit_bytes": 845578240,
+      "lane": "extra-light"
+    },
+    "RawGeometry/Banks/B85500_86500": {
+      "file": "B85500_86500.lean",
+      "seconds": 44.58,
+      "returncode": 0,
+      "peak_working_set_bytes": 618172416,
+      "peak_commit_bytes": 861204480,
+      "lane": "extra-light"
+    },
+    "RawGeometry/Banks/B86500_88500": {
+      "file": "B86500_88500.lean",
+      "seconds": 40.59,
+      "returncode": 0,
+      "peak_working_set_bytes": 614961152,
+      "peak_commit_bytes": 830189568,
+      "lane": "regular-light"
+    },
+    "RawGeometry/Banks/B88500_90500": {
+      "file": "B88500_90500.lean",
+      "seconds": 45.33,
+      "returncode": 0,
+      "peak_working_set_bytes": 597028864,
+      "peak_commit_bytes": 818384896,
+      "lane": "extra-light"
+    },
+    "RawGeometry/Banks/B90500_92500": {
+      "file": "B90500_92500.lean",
+      "seconds": 45.08,
+      "returncode": 0,
+      "peak_working_set_bytes": 603287552,
+      "peak_commit_bytes": 835952640,
+      "lane": "regular-light"
+    },
+    "LowBatch/Shared09": {
+      "file": "Shared09.lean",
+      "seconds": 60.64,
+      "returncode": 0,
+      "peak_working_set_bytes": 4143042560,
+      "peak_commit_bytes": 8982245376
+    },
+    "LowRaw/Group03": {
+      "file": "Group03.lean",
+      "seconds": 243.44,
+      "returncode": 0,
+      "peak_working_set_bytes": 1390190592,
+      "peak_commit_bytes": 1621041152
+    },
+    "LowBatch/Band03": {
+      "file": "Band03.lean",
+      "seconds": 38.32,
+      "returncode": 0,
+      "peak_working_set_bytes": 4313210880,
+      "peak_commit_bytes": 5493858304
+    },
+    "LowBatch/Band04": {
+      "file": "Band04.lean",
+      "seconds": 38.56,
+      "returncode": 0,
+      "peak_working_set_bytes": 4236959744,
+      "peak_commit_bytes": 5407670272
+    },
+    "LowBatch/Band05": {
+      "file": "Band05.lean",
+      "seconds": 42.33,
+      "returncode": 0,
+      "peak_working_set_bytes": 4116160512,
+      "peak_commit_bytes": 5301907456
+    },
+    "LowBatch/Band06": {
+      "file": "Band06.lean",
+      "seconds": 38.82,
+      "returncode": 0,
+      "peak_working_set_bytes": 3820773376,
+      "peak_commit_bytes": 4982128640
+    },
+    "LowBatch/Band07": {
+      "file": "Band07.lean",
+      "seconds": 44.32,
+      "returncode": 0,
+      "peak_working_set_bytes": 4822052864,
+      "peak_commit_bytes": 5992824832
+    },
+    "LowBatch/Band08": {
+      "file": "Band08.lean",
+      "seconds": 47.09,
+      "returncode": 0,
+      "peak_working_set_bytes": 4657381376,
+      "peak_commit_bytes": 5826813952
+    },
+    "LowBatch/Shared03": {
+      "file": "Shared03.lean",
+      "seconds": 55.87,
+      "returncode": 0,
+      "peak_working_set_bytes": 4103155712,
+      "peak_commit_bytes": 8913989632
+    },
+    "LowBatch/Band00": {
+      "file": "Band00.lean",
+      "seconds": 51.14,
+      "returncode": 0,
+      "peak_working_set_bytes": 5481136128,
+      "peak_commit_bytes": 6641254400
+    },
+    "LowBatch/Band00Geometry": {
+      "file": "Band00Geometry.lean",
+      "seconds": 228.16,
+      "returncode": 0,
+      "peak_working_set_bytes": 5701922816,
+      "peak_commit_bytes": 10555887616
+    },
+    "LowBatch/Band01": {
+      "file": "Band01.lean",
+      "seconds": 43.59,
+      "returncode": 0,
+      "peak_working_set_bytes": 4766896128,
+      "peak_commit_bytes": 5935767552
+    },
+    "LowBatch/Band01Geometry": {
+      "file": "Band01Geometry.lean",
+      "seconds": 99.19,
+      "returncode": 0,
+      "peak_working_set_bytes": 4907585536,
+      "peak_commit_bytes": 9689010176
+    },
+    "LowBatch/Band02": {
+      "file": "Band02.lean",
+      "seconds": 42.84,
+      "returncode": 0,
+      "peak_working_set_bytes": 4675715072,
+      "peak_commit_bytes": 5834878976
+    },
+    "LowBatch/Band02Geometry": {
+      "file": "Band02Geometry.lean",
+      "seconds": 98.14,
+      "returncode": 0,
+      "peak_working_set_bytes": 5128335360,
+      "peak_commit_bytes": 9920978944
+    },
+    "LowRaw/Link03": {
+      "file": "Link03.lean",
+      "seconds": 43.59,
+      "returncode": 0,
+      "peak_working_set_bytes": 3632840704,
+      "peak_commit_bytes": 8517222400
+    },
+    "LowRaw/Link09": {
+      "file": "Link09.lean",
+      "seconds": 47.1,
+      "returncode": 0,
+      "peak_working_set_bytes": 3658350592,
+      "peak_commit_bytes": 8671600640
+    },
+    "LowRaw/Link15": {
+      "file": "Link15.lean",
+      "seconds": 36.83,
+      "returncode": 0,
+      "peak_working_set_bytes": 3675213824,
+      "peak_commit_bytes": 8780079104
+    },
+    "LowRaw/Link21": {
+      "file": "Link21.lean",
+      "seconds": 49.1,
+      "returncode": 0,
+      "peak_working_set_bytes": 3724320768,
+      "peak_commit_bytes": 8967376896
+    }
+  }
+}
