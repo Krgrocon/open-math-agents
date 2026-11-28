@@ -1,0 +1,21 @@
+{
+  "commit": "185d0ce1395ecd519999fa646a5e0cceacb1d1ec",
+  "branch": "research/oeis-a336431-conjecture-2-58d989e692da",
+  "paper": "https://github.com/Krgrocon/open-math-agents/blob/185d0ce1395ecd519999fa646a5e0cceacb1d1ec/research/oeis-a336431-conjecture-2/Conjecture2.md",
+  "files": "https://github.com/Krgrocon/open-math-agents/tree/185d0ce1395ecd519999fa646a5e0cceacb1d1ec/research/oeis-a336431-conjecture-2",
+  "signed": true,
+  "sha256": {
+    "Conjecture2.md": "0eba0f9c0ace33e8b88bed977324d0ac2b27b988fa72e259d04d8a9833d47fdf",
+    "A336431ConjectureTwo.lean": "72bbff21b1bacf73de1b65627e93078b4393818e7ecf66811a6b8fe1c9198bde",
+    "Conjecture2.lean": "9a4a73e8241595f0d6f70d2e9550cac9663029fae07f5ae10a099c9232e13fe4",
+    "Tail.lean": "e10d4dda8641a756c5b2fd2f49d6a2758691a64b67d2676b1763e7c847e70d93",
+    "Witnesses.lean": "a1325bc7fbd2431852fbfaee624296b8539a2ac74762986790df3e67d7d712a7",
+    "verify_pentagonal.py": "d8d3c99f949625e93cce70614f25055bfc82b8ba1b2faf66e3a6672a207fd29f",
+    "replay.py": "c0cb7e0c8b4830ac98b2e07e24e03417d69144942a75a8498d7c18ddb36ae398",
+    "pentagonal-certificate.json": "62bd1d591b6d63985668c7aa9337922f2e275758319bb7ea69587a0dcd63bf09",
+    "Conjecture2.log": "5cc433588c77b5a86e4d1ccd80e1e14e0f4c07102f984316daee2290563d5a59",
+    "README.md": "8ec9b46a5aa07fd1156b257fda554024631319827a8f4f1e472c5b565ea8615e",
+    "manifest.json": "7383092cce5ba8378836868a574d5a511ea7a7c2a3da7804574e0c63902c5411",
+    "SHA256SUMS.txt": "58d989e692da6d6d85077fa5327f1fb0f748dcbe8fb5ccd3a3c763706ebf34fe"
+  }
+}

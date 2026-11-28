@@ -1,0 +1,20 @@
+{
+  "commit": "1a467d814b6eb0070787c5d62579e475cdd59fca",
+  "branch": "research/oeis-a336431-heptagonal-tail-10-to-23-eb88f709cb20",
+  "paper": "https://github.com/Krgrocon/open-math-agents/blob/1a467d814b6eb0070787c5d62579e475cdd59fca/research/oeis-a336431-heptagonal-tail-10-to-23/Tail.md",
+  "files": "https://github.com/Krgrocon/open-math-agents/tree/1a467d814b6eb0070787c5d62579e475cdd59fca/research/oeis-a336431-heptagonal-tail-10-to-23",
+  "signed": true,
+  "sha256": {
+    "Tail.md": "cdf5735950a5f1640ab099b58988144b48c5f74ba99f48c327147b6dbf78290c",
+    "single.py": "1083de151351959dac57c93c9e0bdd988dd49b9f01a51148a52187948f0e7882",
+    "sweep.py": "271d099b60f2dbf17436541ecc3cd1303d3e25d65111e21a904707b10500bc71",
+    "verify.py": "2c602a6f76fa78bbb08f2f883a093fc7547433aad2978de10e7f2179b9f856e6",
+    "pack_sweep.py": "7be59214075cae32b978ee4cb3414a3fc18c924b3f9f5f915b6a4411292563de",
+    "upper200.json": "9e5760df88fc1cf27b64564932a968f6956c970444d679c1f91f3b3e75f9a237",
+    "upper200.bin": "688efe7a5ac107facf62f85d06cc4a8a2fb97241e8d0aa1d427a65b44b26dbc6",
+    "upper200-offsets.json": "92fd63ca878de79e8e0cee3492e7e73103a14235e87d4e03ac465852ed9e4b6f",
+    "SHA256SUMS": "84824083c3e0caee1f3b9ec431784e2d1d00f08be041b9d89bed21cf51ac32c4",
+    "heptagonal-tail-1e23.zip": "1e20f1e2c5b7bd73d2a4060a25a96d1d2186c230115bc66c23d9cb74ddd19f35",
+    "SHA256SUMS.txt": "eb88f709cb2096fd03c05fda067e2f0d428023639d53d629997182aeec3328e4"
+  }
+}
