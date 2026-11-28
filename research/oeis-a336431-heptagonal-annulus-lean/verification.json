@@ -1,0 +1,19 @@
+{
+  "archive": "heptagonal-annulus-lean.zip",
+  "sha256": "fe1acde52479d3f79e02cc51d84d77e2de0002d48147f1dca152f3c3a7878881",
+  "bytes": 18667,
+  "fresh_extraction": true,
+  "modules": 6,
+  "theorems": [
+    "HeptagonalAnnulus.annulus_witnesses",
+    "HeptagonalAnnulus.distinct_complements"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "archive_replay_sha256": "3b796e97e629caaacc8717cb217556aa5e608c2222d435079612b69cf699dd3f"
+}

@@ -1,0 +1,45 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "lock_sha256": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+  "modules": [
+    {
+      "module": "PracticalComplements.Defs",
+      "source_sha256": "48d81c008409476836f55af6817bd4d8028286e5efd69b057cf1b247ea407d03",
+      "seconds": 24.56
+    },
+    {
+      "module": "PracticalComplements.Prefix",
+      "source_sha256": "41ee53dca908efad3cbf3b7165df613cd3ed185e9ce3694c0473110eb9c48508",
+      "seconds": 33.59
+    },
+    {
+      "module": "PracticalComplements.Core",
+      "source_sha256": "2efca199e0dab8e0a082d5776a7c79dbd27510be849597c62d40479d1390ee36",
+      "seconds": 31.84
+    },
+    {
+      "module": "CatalogTriage.A373687.PentagonalLifting",
+      "source_sha256": "0eeceda80942ef06b8df2c6cb721f3db4695de540c78854cffdfa8bda903c627",
+      "seconds": 29.77
+    },
+    {
+      "module": "CatalogTriage.A336431.Closure.Lean.AnnulusCore",
+      "source_sha256": "d3f0f1aa7a3665dbca3deed777cffdea7ba3a9e666345f10eefb044cd784cde4",
+      "seconds": 33.27
+    },
+    {
+      "module": "CatalogTriage.A336431.Closure.Lean.AnnulusRoots",
+      "source_sha256": "2f5307de916adea591e750e60b4d3d6cb3d0bea44646a66b576da0d76608f665",
+      "seconds": 32.8
+    }
+  ],
+  "theorems": [
+    "HeptagonalAnnulus.annulus_witnesses",
+    "HeptagonalAnnulus.distinct_complements"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
