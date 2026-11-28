@@ -1,0 +1,23 @@
+[
+  {
+    "name": "ranges",
+    "sha256": "daf69e444d1791bbc1dfcb466918c2b22c13d447a477f560bb7e999f2e67ef6e",
+    "subdir": ".",
+    "modules": 304,
+    "url": "https://raw.githubusercontent.com/Krgrocon/open-math-agents/3a48e28e6ba27322ec2bdd5c9f9f79235e623687/research/oeis-a336431-five-finite-ranges/a336431-five-finite-ranges-lean.zip"
+  },
+  {
+    "name": "cardinality",
+    "sha256": "788261229d48e79e236cc315f3f7e447b48de210a60fa84684d483142c07904d",
+    "subdir": "cardinality",
+    "modules": 79,
+    "url": "https://raw.githubusercontent.com/Krgrocon/open-math-agents/be7c8349adb829930f936a73c6b52ed1962b3434/research/oeis-a336431-finite-cardinality/a336431-middle-lean.zip"
+  },
+  {
+    "name": "partition",
+    "sha256": "2280f986acc408393de5282c34318806637675c199ab32ea63584325c35f6cf9",
+    "subdir": ".",
+    "modules": 84,
+    "url": "https://raw.githubusercontent.com/Krgrocon/open-math-agents/16f53f8a7ee40806fe37bac2504dad55b2937715/research/oeis-a336431-finite-partition/a336431-finite-partition.zip"
+  }
+]

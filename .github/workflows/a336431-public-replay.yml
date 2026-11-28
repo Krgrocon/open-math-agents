@@ -1,0 +1,62 @@
+name: Replay published finite-range proofs
+on:
+  push:
+    branches: [replay/a336431-public-6045d536e9de]
+permissions:
+  contents: read
+jobs:
+  public-proof:
+    if: github.repository == 'Krgrocon/open-math-agents'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        proof: [ranges, cardinality, partition]
+    env:
+      PROOF_NAME: ${{ matrix.proof }}
+      ARCHIVES: research/heptagonal-public-replay/archives.json
+      INSTALL: /mnt/heptagonal
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: research/heptagonal-public-replay
+      - name: Fetch the signed archive and verify its SHA-256
+        run: |
+          set -euo pipefail
+          sudo mkdir -p "$INSTALL"
+          sudo chown "$(id -u):$(id -g)" "$INSTALL"
+          url=$(jq -r '.[] | select(.name==env.PROOF_NAME) | .url' "$ARCHIVES")
+          sum=$(jq -r '.[] | select(.name==env.PROOF_NAME) | .sha256' "$ARCHIVES")
+          curl -fLsS --retry 3 "$url" -o "$INSTALL/proof.zip"
+          echo "$sum  $INSTALL/proof.zip" | sha256sum -c
+          python3 -m zipfile -e "$INSTALL/proof.zip" "$INSTALL/proof"
+      - name: Install the pinned Lean release and fetch the locked Mathlib cache
+        run: |
+          set -euo pipefail
+          cd "$INSTALL"
+          curl -fLsS --retry 3 https://github.com/leanprover/lean4/releases/download/v4.33.1/lean-4.33.1-linux.tar.zst -o lean.tar.zst
+          echo "890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235  lean.tar.zst" | sha256sum -c
+          tar --zstd -xf lean.tar.zst
+          export PATH="$INSTALL/lean-4.33.1-linux/bin:$PATH"
+          echo "$INSTALL/lean-4.33.1-linux/bin" >> "$GITHUB_PATH"
+          git init -q fc
+          git -C fc fetch --depth 1 https://github.com/google-deepmind/formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+          git -C fc checkout -q FETCH_HEAD
+          cd fc
+          for retry in 1 2 3; do lake exe cache get && exit 0; sleep 3; done
+          exit 1
+      - name: Rebuild every packaged Lean module and check its theorem axioms
+        run: |
+          set -euo pipefail
+          subdir=$(jq -r '.[] | select(.name==env.PROOF_NAME) | .subdir' "$ARCHIVES")
+          modules=$(jq -r '.[] | select(.name==env.PROOF_NAME) | .modules' "$ARCHIVES")
+          cd "$INSTALL/proof/$subdir"
+          python3 -I -B replay.py --cache-project "$INSTALL/fc" --lean "$INSTALL/lean-4.33.1-linux/bin/lean" | tee "$GITHUB_WORKSPACE/kernel.log"
+          grep -F "Rebuilt $modules local Lean modules in isolation." "$GITHUB_WORKSPACE/kernel.log"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kernel-${{ matrix.proof }}
+          path: kernel.log
