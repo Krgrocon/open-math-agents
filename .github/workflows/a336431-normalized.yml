@@ -1,0 +1,31 @@
+name: A336431 normalized window proofs
+on:
+  push:
+    branches: [replay/a336431-normalized-266419e01453]
+permissions:
+  contents: read
+jobs:
+  geometry:
+    if: github.repository == 'Krgrocon/open-math-agents'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: research/heptagonal-kernel
+      - name: Install the pinned Lean 4.33.1 release
+        run: |
+          set -eu
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 https://github.com/leanprover/lean4/releases/download/v4.33.1/lean-4.33.1-linux.tar.zst -o lean.tar.zst
+          echo "890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235  lean.tar.zst" | sha256sum -c
+          tar --zstd -xf lean.tar.zst
+          echo "$RUNNER_TEMP/lean-4.33.1-linux/bin" >> "$GITHUB_PATH"
+      - name: Reconstruct each source and check it in the kernel
+        run: python3 research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/linux_banks.py --jobs 3
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: normalized-bank-verdicts
+          path: research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/bank-verdicts.json
