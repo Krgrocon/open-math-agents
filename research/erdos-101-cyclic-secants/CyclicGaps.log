@@ -1,0 +1,2 @@
+'Erdos101Secants.compress' depends on axioms: [propext, Quot.sound]
+'Erdos101Secants.arc_sum' depends on axioms: [propext, Quot.sound]
