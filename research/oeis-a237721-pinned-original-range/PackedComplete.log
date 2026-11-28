@@ -1,0 +1,1 @@
+'A237721Lite.complete' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'QuarticPrimeCounts.PinnedOriginalRange.finite_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarticPrimeCounts.PinnedOriginalRange.original_through' depends on axioms: [propext, Classical.choice, Quot.sound]

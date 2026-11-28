@@ -1,0 +1,13 @@
+{
+  "module": "../OriginalRange433",
+  "source_sha256": "3cf7a5152e7d899287ec3850aea8ed3aa0fa3a7d37840c8eda56e52930b0da2a",
+  "log_sha256": "4f3f2d1ed3b066a4324d7f48d722f16c45d59b68a6fe00f6d5a47c31350e706a",
+  "olean_sha256": "cf130210f2fe25659e99a4e957335076fc710be198c972282fdb0741ec5cc3b6",
+  "local_imports": {
+    "QuarticPrimeCounts.RangeGeometry": "8164dc39f6be037a9e1cb6b50089c962bc2613191f3be26dbc79fc4c6bb3e764",
+    "QuarticPrimeCounts.Compact.PackedComplete": "d26ca84ebcabda6793dfdc46971d1d2d6aefe2f5c4a8cbcc426d22a7e3bbacf5"
+  },
+  "jobs": 1,
+  "seconds": 24.23,
+  "peak_mib": 8029
+}
