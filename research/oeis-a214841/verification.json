@@ -1,0 +1,18 @@
+{
+  "sha256": "04d1b5d0a0592ae7ec83a74186d64e7fbcae76cd42b134ee81c3e1f2d16b7a0b",
+  "bytes": 37741,
+  "files": 23,
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "theorem": "SunHalfPractical.all",
+  "official_theorem": "OMA.solution",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "fresh_extraction": true,
+  "standalone_sha256": "261ca8e49c8b65596b081e9d5c211af6d3c730922696b9f3b0b4b097b5083dc1",
+  "submission_sha256": "87d2b0f5968dcfd5ace9b9f7b12a0f79ee8cc8ffb4a1f87f33a41fc0334b3c63",
+  "replay_sha256": "28bb470ec7702a1412605cdf70b0524ccc75621bcc870fb4fe5ae177cfa0907f"
+}

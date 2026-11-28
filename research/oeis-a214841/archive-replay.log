@@ -1,0 +1,14 @@
+Finite base: 9596 witnesses in [5,9600], CSV sha256 925f662c1de6d855242dffe1c1f38fa6ef2106ad014c2899d3ef528584603816
+P= 80   [9601,12800]
+P= 88   [11617,15488]
+P=100   [15001,20000]
+P=112   [18817,25088]
+P=128   [24577,32768]
+P=140   [29401,39200]
+All scales cover [9601,39200]
+Arithmetic certificates passed.
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Compiling Theorem
+'SunHalfPractical.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+Kernel checked SunHalfPractical.all
+Rebuilt 1 local Lean modules in isolation.
