@@ -1,0 +1,138 @@
+{
+  "adapter": "Adapters",
+  "backend": "baseline",
+  "cells": {
+    "104": [
+      134
+    ],
+    "264": [
+      336
+    ],
+    "31": [
+      44,
+      45
+    ],
+    "36": [
+      50
+    ],
+    "420": [
+      537
+    ],
+    "69": [
+      87
+    ],
+    "83": [
+      106
+    ],
+    "89": [
+      112
+    ]
+  },
+  "parent": "205cc5b3c29946fce6d445e1a86ba6e4c8a9f1d4",
+  "reuse": {
+    "artifact_id": 15286204744,
+    "artifact_sha256": "9654cbf2a6d499ce746300b1668a4a69fb7284ed97bf7399b877eb0076a90806",
+    "cache_sha256": "507b60e91107fee433de01f047b4bcababdab2a5ca709852519093ad0844e6e8",
+    "commit": "e805d52cbfa98882c4c8ee1c6442cd70febef130"
+  },
+  "routes": [
+    264,
+    420,
+    36,
+    69,
+    104,
+    89,
+    31,
+    83
+  ],
+  "schema": 1,
+  "source_zip_sha256": "47919038a1f48a8d305d7ed93c6bf87c936ff29a7fbfb67202b0df8e7bc41d26",
+  "sources": {
+    "CatalogTriage/A336431/Closure/JoinedLean/LaterCells/Plain.lean": "674fa1e57e88a55c038de41870ebfc1c207c059646db77529990abe70df591b4",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Acceptance.lean": "68f10396d2f0816c90bc6b26722178eb4c9ad3e67162502a259c06d8e767bc15",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Adapters/R0031.lean": "fb250be8577eb31c768f72c73129b83af9d2da627b387083d43af32b3275897a",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Adapters/R0036.lean": "9e9551ab08ac3af34222f60f8fe45fc71f29a75c5f939fd3bc0961ed6336d9cc",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Adapters/R0069.lean": "846b0085eaebe15352ab2f93e3907cbe7d9e068feb1b901c25859b5be955ad14",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Adapters/R0083.lean": "55115bed7055ac1c4fcb8fa61f63f503ddf8dae1044b45909234c0253088de7e",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Adapters/R0089.lean": "ea5b2567d880d966eaeeee54ca33e6aaef960ca976f47326609c125c29ee98ea",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Adapters/R0104.lean": "2886b6e20bff2e3c26dfd742df95e1f57562f8466b1da71cb502b24d40e5ba10",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Adapters/R0264.lean": "479c355a8e9cd0ede7ce3b780218f0a3b3ca9b3d9af9e73a01c255bd993b6cc9",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Adapters/R0420.lean": "d8ad6ccca1cdf39c0b674c56dd02826f7ffdb168a9a9b9faa8a598a620d96b3b",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Model.lean": "c82141dedf90b60dba7bcc231a427c187c728adcd1f2b4117bb7a5cd6187992b",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Numerical/R0031.lean": "c6a3bfd734058cefb01e72e8be2c48dec2c048d254c516c1edf53cb15c8c287c",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Numerical/R0036.lean": "233f109041331c3d19e3e2a4e19956d8eb84f047cae8eef0ff975a95344c2662",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Numerical/R0069.lean": "2265ab852f38577cde834cb82990dae571a78794d72fd467cf675e01038f3fc8",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Numerical/R0083.lean": "7abe1920515e5e735bc19b7b61938b6651c672e3b8294e4b0e39b62085468c7a",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Numerical/R0089.lean": "cdd62703360a2b6a1656f7caef4a7fe31544bcbd1545fa4d6a53e73fd6dbbcf0",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Numerical/R0104.lean": "eb687d9408efafb281c3587934bdbee8609de27908f1f9ebc2093a93f2b4b629",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Numerical/R0264.lean": "612986e32f98c1eb15c764c8040d14aef17217f3c8fea49cb1344f5388b30b74",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Numerical/R0420.lean": "7ff98832a38704186431a06fecd9142417a139992056a52298f7384a2a488fcf",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Plan.lean": "9a7bac1f47235015919c62225fe4d95f0f98dbf41cb92bbe2cad396959a5ce4c",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D00.lean": "491ca3c08aa870a3626709b3b5e718e84c4c8c45de9693d3d62d9af3632ebb4d",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D01.lean": "2929d0b72f240f6fb0c5b37db4cf296f89c620d470755f3c88044239b8857ad8",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D02.lean": "1f98e62a93eed754f12539ef7715fc7b4c9dddddba56731b458737876dc7f8c6",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D03.lean": "36a5d52a13531bf0d48c4f26daf16c7a1d2c113e5ad2b88262d5ff6c43de7745",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D04.lean": "5285d3b56f7d0975f1cbf932debe0108a7bdb5b5800673c4c7ea2cd934388da6",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D05.lean": "b6b58f308df330830e80712e59d93e343f9eb13fe8bbb5d1008bea9cec7e4bd3",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D06.lean": "2b5a9493a8aeee044ea3f0f1a93db2297e44bae74d36092b220a0e7dca56f7c1",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D07.lean": "4c2c2587f39010a51a35fe482fccfef624aa358e0920509b5d60cccd5bbd34cb",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D08.lean": "329876781666226b2512aa34f87062ce0abc441b6ba5bd3f49ae66be13fcdabc",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D09.lean": "b19339edcac43a76b6f066e3e089ebbcc78031e69d0702e087e61b5c6ee92ddd",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D10.lean": "92fd3821f0eca004e4ebf99499fb3b177a244b1e835f9ff2b3266b36d814965e",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D11.lean": "5eae84b67788f3eff38e737cdc731e02aa416fd0d1756b24e67a8450a7d76d70",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D12.lean": "9638fbcff178126f9fb0679429178f6ac7c312a54f49c325eb45e87e9b3ec1da",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D13.lean": "677630bc9cff58ab98733cdcb78565bdebc23a0fd3ef817a9f87f6a02b93a505",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D14.lean": "e30ce93c2b15d34215d7eca7b8cc46a0f1c37395556d0f22f4e989687988cca6",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D15.lean": "6f0f74c14ca31b1a09e12b003044d91a642dbf8f106acdb170fb9ce09a85af08",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D16.lean": "54979de91e3d1013db65fefd839651458bbbcff95242008dfe0701d6af56bd93",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D17.lean": "dd2cb4e1c69fb5b2495edb361f21b859da584e1358980626ef9f6734a8e2d1ad",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D18.lean": "d8898f5bb82afc7a5537c35f7522bc8c1d501f2420edb92e45e39bc8667921c1",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D19.lean": "ede0fe3432435cfd1b377117806fb6da28bf82270301ce0681575bf61843022b",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D20.lean": "7529cff27d1097f41350c988bbdf7ca4d6f800e15aa323d27fadfb27d8bf898f",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D21.lean": "8eb00af19c99b088760dadfed8b80299ef9e9074c129ddbee7cccb695894ac02",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D22.lean": "48d7698be17a9926f4677020251ab79103d987958ca367a246d45b5f67bb8973",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D23.lean": "78ca400d6bf86da0d41e9b67be565fd028f210d88d821a1d23073f5439835181",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D24.lean": "23d5e50c5a965478f3de89333ef602380d199594e9250b9fc39709eb6b2ecb15",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D25.lean": "99c731139c1ad8360d29398d30a05695fde118caaabbce3e5c1fbf6618a9950b",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D26.lean": "fdb78890a1c01af226ef2a53cc10b355fe13f6eaa627b242f0d331f467c124cf",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D27.lean": "808493f4da86477551a3a3660a973c7738d1dfe5032d00a8016d9cdc11b8ac3c",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D28.lean": "73b67d877450fe768b45c7fd6da4353847548a76f769f2364a58ff83876d5cac",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D29.lean": "f7cacf30a8c92202ca59c67efc1b4b7893cdfe34f345a7ea86e0bdd33798157a",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D30.lean": "f37bc252486f6c0ce12cdae4b472ae4f5fc2116c9eef6e65a2c8241b31bfb5ec",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D31.lean": "621792fe90430c077baf39a32e9ec72627110b51c7266d20733f1e1351196728",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D32.lean": "825bcb7427f1b3bffe3a3ef3c3f48fdd6425fb72a8f794cef2e49bdd9801e056",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D33.lean": "2775984f77666a8c32ed7282ee46ff833c271432f0eb6d8dc038d66b45b3644b",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D34.lean": "633ad135d9a6f7b60b4ad308e0fb460a5ac1ba7ba3620bb8c77e9cf440a3e3b6",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D35.lean": "1d40c41f54d22f48d1cea2ec4f4fc1b4f8eb059d00a4f08c56da60c80c7204b8",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D36.lean": "abf33279e1af8c98ac23583a24a5122204f4687fef3cdf91f6d0753ffeadc578",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D37.lean": "1868526fab7ed8c754d202ba79442c9f7937770887efedbb68a0836a96709655",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D38.lean": "65e65c70bfc5efff207be6337488fdeb01a37daa07e1ed75a1cb413a37de756f",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D39.lean": "1e243dca2f4ee86207d8697006637849a1f4dd232c32d2bb20c566e16b67a6e5",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D40.lean": "ce4d86d42386bb61975898a65483ee7e1df517a95aae3e9c08a1c615dfd70a39",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D41.lean": "56249d7adb8e29338d996ce049903f07abb5c399d832c7297e90bcb004572666",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D42.lean": "75441a8c3ce389e15df33591a5c48791632909b1da93d2f91ed33bc7572ac176",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D43.lean": "ba261208796e809c8958ecf5d8900b3fdbfeb4358e41d56127339f7cdcb69dbd",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D44.lean": "4cd230f7e4ddd226a23606c9c31af27df5d693cacc137dc56b6c9a07154d1cc4",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D45.lean": "4cfa7c862547be475004dd2ca00322f5aca385d9975fedfb0647f022e5258e10",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D46.lean": "d545b92d309ba0a08ab998adbf98dbc67878f2a8f815a9ea3a8420467d7a3118",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D47.lean": "94ffd61743b51b49af824176ba6fa989a4a9aecb175571c84f14c621e942a890",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D48.lean": "c9c5691d4c69dcd297e02fe2a967aef9a79c254209bd9239fc8757f387cb7e08",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryBlocks/D49.lean": "49f059d6bb72a60426d9a10cd19c6ba0ffd200422874953ed246c4c9edfbd408",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCodec.lean": "c1eeeb1204b9016843401b4347724e383809497da7756493b6ef233898099b4e",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryData.lean": "8c93b6f4f982c62e4a121b6771fcb750a535e4eff911b93389904dcea3334fe9",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RouteData/R0031.lean": "ef37b51acac4e51046aa2a5ab366455ab701b853fbb0452c36d8bbf8838e5a60",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RouteData/R0036.lean": "62ff6e46abe06807a380286e6b9f5d6ef07e8f89f018bb82745f6af8bc4add21",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RouteData/R0069.lean": "d5c49e032edd4444855cb4f416ec399520381b6127f740be064a877bf8d03026",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RouteData/R0083.lean": "386a1c2a5a8dc54e7746c9007ce5968494046b855de86ac2474144adc0241dd9",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RouteData/R0089.lean": "7396600971c5a56f7abe3547eb3bf7b8f822785f7abe23daf5d97d982d5df101",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RouteData/R0104.lean": "c94c5fa77a1feda3bfe99fc0fa3c837a7aad253d6dfa38efc4621795b4be035b",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RouteData/R0264.lean": "b1b9b6212124cbd61e8464c11be0ab8a65ff9a31807448d0fda25bafc544f1d9",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RouteData/R0420.lean": "5530efa1d06f1dedec16930f46113d8b9d0a7f8ba0ade530dabb6a01b48338cf",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Routes.lean": "ce3e3420810b17af00fe61783bc8c85a57a2a2b1459cc8e9dfe43ced4bf92f5b",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/Shards.lean": "446fcbe829b97d3e0c74263e7b806661d79cbba10320d65e950eeaf91d7edc4b",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/plan.json": "cc61b2b5b18868f3aa0960d3f3f67991da209a77fd273b976a77edc83c76ddfa",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/replay_routes.py": "f8b1db52f254fc0ca9c275ecfa3b2910c2c105c84722e371d1a2b84266234707",
+    "CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/CoreOps.lean": "6080a885b5e6a053e4031e0adc6252fdfd04c8535980adc5fcd7a430de10ea16"
+  },
+  "timeout": 600
+}

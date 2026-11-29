@@ -1,0 +1,45 @@
+name: Verify Sun heptagonal arithmetic routes
+on:
+  push:
+    branches: ['replay/a336431-routes-7185a323c0c7df87']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  arithmetic:
+    if: github.repository == 'Krgrocon/open-math-agents'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            research/heptagonal-arithmetic
+            research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI
+      - uses: ./research/heptagonal-kernel/CatalogTriage/A336431/Closure/JoinedLean/RawGeometry/BatchKernel/RegistryCI
+      - name: Restore the previous immutable Lean arithmetic cache
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd research/heptagonal-arithmetic
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15286204744/zip" > prior.zip
+          echo "9654cbf2a6d499ce746300b1668a4a69fb7284ed97bf7399b877eb0076a90806  prior.zip" | sha256sum --check --status
+          unzip -p prior.zip checked-cache.zip > cache.zip
+          echo "507b60e91107fee433de01f047b4bcababdab2a5ca709852519093ad0844e6e8  cache.zip" | sha256sum --check --status
+          mkdir -p cache
+          unzip -q cache.zip -d cache
+          rm prior.zip cache.zip
+
+      - run: python3 research/heptagonal-arithmetic/run_routes.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: signed-arithmetic-shard
+          path: |
+            research/heptagonal-arithmetic/checked-cache.zip
+            research/heptagonal-arithmetic/verdict.json
+          if-no-files-found: warn
+          retention-days: 14
+          compression-level: 0
